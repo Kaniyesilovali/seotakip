@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-01T21:06:21.739Z",
+  "guncelleme": "2026-12-03T02:04:01.384Z",
   "ozet": {
     "toplamSite": 5,
     "ortalamaSeoPuan": 92,
-    "toplamKirikLink": 3,
+    "toplamKirikLink": 49,
     "acilUyari": 0
   },
   "siteler": [
@@ -85,14 +85,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 1788,
-        "sonKontrol": "2026-12-01T20:32:07.616Z",
-        "medyanMs": 471
+        "yanitMs": 1319,
+        "sonKontrol": "2026-12-03T01:43:27.863Z",
+        "medyanMs": 338
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-13",
-        "kalanGun": 74
+        "kalanGun": 72
       },
       "sayfalar": {
         "taranan": 86,
@@ -245,11 +245,313 @@
         "/tr/blog/cam-kese-tirtili": "2026-11-20",
         "/en/blog/pine-processionary-caterpillar": "2026-11-20"
       },
-      "kirikLinkler": [],
+      "kirikLinkler": [
+        {
+          "kaynak": "/tr",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hakkimizda",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/iletisim",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/gizlilik",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/genel-muayene",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/asilama",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/cerrahi",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/dis-bakimi",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/radyoloji",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/acil-hizmet",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/laboratuvar",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/pet-kuafor",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/beslenme-danismanligi",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kopek-asi-takvimi",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedilerde-dis-bakimi",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/yaz-sicaginda-evcil-hayvan",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/acil-veteriner-belirtileri",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/yavru-kedi-asi-takvimi",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/farmina-nd-mama-rehberi",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedilerde-idrar-tikanikligi",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/zehirli-yiyecekler-ve-bitkiler",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedi-kopek-otitis-eksterna",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kopeklerde-leishmaniasis",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kopeklerde-kene-hastaliklari",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedi-kopek-kisirlastirma",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedilerde-kronik-bobrek-hastaligi",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedi-kopek-mama-cesitleri",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kibris-veteriner-klinigi-secimi",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kan-tahlili-neden-gerekli",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/topallama-rontgen-ne-zaman",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/nd-quinoa-neutered-kopek-mamasi",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/nd-prime-tahilsiz-mama",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/nd-ancestral-grain-az-tahilli-mama",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/nd-pumpkin-balkabakli-mama",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/nd-tropical-meyveli-mama",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kucuk-hayvan-cerrahisi",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/nd-ocean-balikli-mama",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/mesane-tasi-sistotomi",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedi-kopek-kusma-ishal",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/cam-kese-tirtili",
+          "hedef": "https://animare.vet/tr/hizmetler/beslenme-danismanligi",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        }
+      ],
       "kirikOzet": {
         "ic": 0,
         "dis": 0,
-        "dogrulanmamis": 0
+        "dogrulanmamis": 43
       },
       "eksikMeta": {
         "title": 0,
@@ -296,7 +598,7 @@
       "sitemap": {
         "varMi": true,
         "urlSayisi": 86,
-        "erisilemez": 0,
+        "erisilemez": 1,
         "dosyalar": [
           "https://animare.vet/sitemap.xml"
         ]
@@ -533,13 +835,13 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 90,
-        "masaustuPuan": 98,
-        "lcp": 2.7,
-        "inp": 19,
+        "mobilPuan": 83,
+        "masaustuPuan": 94,
+        "lcp": 3.5,
+        "inp": 63,
         "cls": 0,
         "erisilebilirlik": 95,
-        "enIyiUygulama": 96,
+        "enIyiUygulama": 100,
         "lighthouseSeo": 100,
         "kaynak": "lab"
       },
@@ -549,7 +851,7 @@
         "aksiyonGereken": 13,
         "kontrolEdilen": 86,
         "toplamSayfa": 86,
-        "dususVar": true,
+        "dususVar": false,
         "nedenler": [
           {
             "neden": "Gönderildi ve indekslendi",
@@ -651,7 +953,7 @@
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2026-12-01T20:52:20.243Z"
+        "tarih": "2026-12-03T01:57:57.063Z"
       },
       "aiBotlar": null,
       "geo": {
@@ -664,28 +966,21 @@
           "kelime": "nöbetçi veteriner lefkoşa",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 13,
-          "tik": 5
+          "gosterim": 20,
+          "tik": 6
         },
         {
           "kelime": "nöbetçi veteriner kktc",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 35,
+          "gosterim": 33,
           "tik": 4
         },
         {
           "kelime": "veteriner",
           "pozisyon": 8,
           "onceki": 8,
-          "gosterim": 220,
-          "tik": 2
-        },
-        {
-          "kelime": "kktc nöbetçi veteriner",
-          "pozisyon": 2,
-          "onceki": 3,
-          "gosterim": 6,
+          "gosterim": 212,
           "tik": 2
         },
         {
@@ -697,23 +992,16 @@
         },
         {
           "kelime": "ancestral grain ne demek",
-          "pozisyon": 7,
+          "pozisyon": 6,
           "onceki": 6,
-          "gosterim": 103,
+          "gosterim": 99,
           "tik": 1
         },
         {
           "kelime": "kktc veteriner",
           "pozisyon": 6,
           "onceki": 7,
-          "gosterim": 55,
-          "tik": 1
-        },
-        {
-          "kelime": "animare",
-          "pozisyon": 6,
-          "onceki": 7,
-          "gosterim": 24,
+          "gosterim": 58,
           "tik": 1
         },
         {
@@ -721,6 +1009,13 @@
           "pozisyon": 2,
           "onceki": 3,
           "gosterim": 22,
+          "tik": 1
+        },
+        {
+          "kelime": "animare",
+          "pozisyon": 6,
+          "onceki": 7,
+          "gosterim": 18,
           "tik": 1
         },
         {
@@ -738,10 +1033,17 @@
           "tik": 1
         },
         {
+          "kelime": "kktc nöbetçi veteriner",
+          "pozisyon": 2,
+          "onceki": 3,
+          "gosterim": 5,
+          "tik": 1
+        },
+        {
           "kelime": "nöbetci veteriner",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 5,
+          "gosterim": 4,
           "tik": 1
         },
         {
@@ -770,32 +1072,14 @@
       "kanibalizasyon": [],
       "icerikBoslugu": [
         {
-          "kelime": "cat dental care",
-          "hacim": 104,
-          "rakipPoz": 26,
-          "tip": "firsat"
-        },
-        {
           "kelime": "animare prime",
-          "hacim": 23,
+          "hacim": 22,
           "rakipPoz": 8,
           "tip": "firsat"
         },
         {
           "kelime": "anima vet",
-          "hacim": 18,
-          "rakipPoz": 9,
-          "tip": "firsat"
-        },
-        {
-          "kelime": "cat dental cleaning",
-          "hacim": 18,
-          "rakipPoz": 27,
-          "tip": "firsat"
-        },
-        {
-          "kelime": "animare veteriner kliniği",
-          "hacim": 16,
+          "hacim": 17,
           "rakipPoz": 9,
           "tip": "firsat"
         },
@@ -806,18 +1090,24 @@
           "tip": "firsat"
         },
         {
+          "kelime": "animare veteriner kliniği",
+          "hacim": 14,
+          "rakipPoz": 10,
+          "tip": "firsat"
+        },
+        {
           "kelime": "bladder stone surgery in dogs",
           "hacim": 8,
           "rakipPoz": 25,
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-01",
+      "siralamaTarih": "2026-12-03",
       "siralamaPencere": {
-        "baslangic": "2026-11-01",
-        "bitis": "2026-11-28"
+        "baslangic": "2026-11-03",
+        "bitis": "2026-11-30"
       },
-      "hizTarih": "2026-12-01",
+      "hizTarih": "2026-12-03",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
@@ -862,14 +1152,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 958,
-        "sonKontrol": "2026-12-01T20:33:42.358Z",
-        "medyanMs": 258
+        "yanitMs": 634,
+        "sonKontrol": "2026-12-03T01:44:49.363Z",
+        "medyanMs": 195
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-01-31",
-        "kalanGun": 61
+        "kalanGun": 60
       },
       "sayfalar": {
         "taranan": 116,
@@ -1062,11 +1352,32 @@
       },
       "kirikLinkler": [
         {
+          "kaynak": "/en/blog",
+          "hedef": "https://magusapsikoloji.com/en/blog/child-psychologist.html",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/en/blog/parent-counselling.html",
+          "hedef": "https://magusapsikoloji.com/en/blog/child-psychologist.html",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
           "kaynak": "/en/kvkk.html",
           "hedef": "https://www.kvkk.gov.tr",
           "kod": 0,
           "ic": false,
           "sayilir": true
+        },
+        {
+          "kaynak": "/blog/cocuk-psikologu-magusa.html",
+          "hedef": "https://magusapsikoloji.com/en/blog/child-psychologist.html",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
         },
         {
           "kaynak": "/kvkk.html",
@@ -1079,7 +1390,7 @@
       "kirikOzet": {
         "ic": 0,
         "dis": 2,
-        "dogrulanmamis": 0
+        "dogrulanmamis": 3
       },
       "eksikMeta": {
         "title": 0,
@@ -1121,7 +1432,7 @@
       "sitemap": {
         "varMi": true,
         "urlSayisi": 116,
-        "erisilemez": 0,
+        "erisilemez": 1,
         "dosyalar": [
           "https://magusapsikoloji.com/sitemap.xml"
         ]
@@ -1345,11 +1656,11 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 85,
-        "masaustuPuan": 96,
-        "lcp": 1,
-        "inp": 572,
-        "cls": 0.03,
+        "mobilPuan": 97,
+        "masaustuPuan": 78,
+        "lcp": 0.9,
+        "inp": 162,
+        "cls": 0.04,
         "erisilebilirlik": 96,
         "enIyiUygulama": 100,
         "lighthouseSeo": 100,
@@ -1432,7 +1743,7 @@
             "cozum": "Kalite sorunu: içerik ince/kopya. Derinleştir, özgünleştir, iç link ver."
           }
         ],
-        "tarih": "2026-12-01T20:56:24.078Z"
+        "tarih": "2026-12-03T01:58:04.388Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -1441,8 +1752,15 @@
           "kelime": "mağusa psikolog",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 57,
-          "tik": 4
+          "gosterim": 54,
+          "tik": 3
+        },
+        {
+          "kelime": "kktc psikolog",
+          "pozisyon": 36,
+          "onceki": 15,
+          "gosterim": 4,
+          "tik": 1
         },
         {
           "kelime": "ögrenciyim",
@@ -1454,57 +1772,57 @@
         {
           "kelime": "developmental trauma treatment cyprus",
           "pozisyon": 15,
-          "onceki": 16,
-          "gosterim": 89,
+          "onceki": 17,
+          "gosterim": 106,
           "tik": 0
         },
         {
           "kelime": "childhood trauma treatment cyprus",
           "pozisyon": 20,
           "onceki": 18,
-          "gosterim": 50,
-          "tik": 0
-        },
-        {
-          "kelime": "anksiyete nedir",
-          "pozisyon": 61,
-          "onceki": 75,
-          "gosterim": 46,
+          "gosterim": 71,
           "tik": 0
         },
         {
           "kelime": "complex trauma treatment cyprus",
           "pozisyon": 19,
-          "onceki": 40,
-          "gosterim": 37,
+          "onceki": 39,
+          "gosterim": 48,
+          "tik": 0
+        },
+        {
+          "kelime": "anksiyete nedir",
+          "pozisyon": 58,
+          "onceki": 73,
+          "gosterim": 44,
           "tik": 0
         },
         {
           "kelime": "mental health treatment cyprus",
-          "pozisyon": 14,
-          "onceki": 13,
-          "gosterim": 31,
+          "pozisyon": 15,
+          "onceki": 11,
+          "gosterim": 38,
+          "tik": 0
+        },
+        {
+          "kelime": "emotional trauma treatment cyprus",
+          "pozisyon": 39,
+          "onceki": 45,
+          "gosterim": 34,
           "tik": 0
         },
         {
           "kelime": "gazimağusa psikolog",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 28,
-          "tik": 0
-        },
-        {
-          "kelime": "emotional trauma treatment cyprus",
-          "pozisyon": 40,
-          "onceki": 47,
-          "gosterim": 26,
+          "gosterim": 30,
           "tik": 0
         },
         {
           "kelime": "complex ptsd treatment cyprus",
-          "pozisyon": 46,
+          "pozisyon": 47,
           "onceki": 53,
-          "gosterim": 17,
+          "gosterim": 21,
           "tik": 0
         },
         {
@@ -1517,29 +1835,22 @@
         {
           "kelime": "panik atak belirtileri",
           "pozisyon": 55,
-          "onceki": 56,
-          "gosterim": 16,
-          "tik": 0
-        },
-        {
-          "kelime": "depresyon nedir",
-          "pozisyon": 80,
-          "onceki": 79,
-          "gosterim": 13,
-          "tik": 0
-        },
-        {
-          "kelime": "kaygı bozukluğu nedir",
-          "pozisyon": 55,
-          "onceki": 79,
-          "gosterim": 11,
+          "onceki": 57,
+          "gosterim": 15,
           "tik": 0
         },
         {
           "kelime": "online ψυχοθεραπεία κύπρος",
-          "pozisyon": 42,
+          "pozisyon": 43,
           "onceki": 47,
-          "gosterim": 11,
+          "gosterim": 13,
+          "tik": 0
+        },
+        {
+          "kelime": "depresyon nedir",
+          "pozisyon": 78,
+          "onceki": 79,
+          "gosterim": 12,
           "tik": 0
         }
       ],
@@ -1548,44 +1859,44 @@
       "icerikBoslugu": [
         {
           "kelime": "developmental trauma treatment cyprus",
-          "hacim": 89,
+          "hacim": 106,
           "rakipPoz": 15,
           "tip": "firsat"
         },
         {
           "kelime": "childhood trauma treatment cyprus",
-          "hacim": 50,
+          "hacim": 71,
           "rakipPoz": 20,
           "tip": "firsat"
         },
         {
           "kelime": "complex trauma treatment cyprus",
-          "hacim": 37,
+          "hacim": 48,
           "rakipPoz": 19,
           "tip": "firsat"
         },
         {
           "kelime": "mental health treatment cyprus",
-          "hacim": 31,
-          "rakipPoz": 14,
+          "hacim": 38,
+          "rakipPoz": 15,
           "tip": "firsat"
         },
         {
           "kelime": "emotional trauma treatment cyprus",
-          "hacim": 26,
-          "rakipPoz": 40,
+          "hacim": 34,
+          "rakipPoz": 39,
           "tip": "firsat"
         },
         {
           "kelime": "complex ptsd treatment cyprus",
-          "hacim": 17,
-          "rakipPoz": 46,
+          "hacim": 21,
+          "rakipPoz": 47,
           "tip": "firsat"
         },
         {
           "kelime": "online ψυχοθεραπεία κύπρος",
-          "hacim": 11,
-          "rakipPoz": 42,
+          "hacim": 13,
+          "rakipPoz": 43,
           "tip": "firsat"
         },
         {
@@ -1595,12 +1906,12 @@
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-01",
+      "siralamaTarih": "2026-12-03",
       "siralamaPencere": {
-        "baslangic": "2026-11-01",
-        "bitis": "2026-11-28"
+        "baslangic": "2026-11-03",
+        "bitis": "2026-11-30"
       },
-      "hizTarih": "2026-12-01",
+      "hizTarih": "2026-12-03",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
@@ -1762,14 +2073,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 1421,
-        "sonKontrol": "2026-12-01T20:35:38.935Z",
-        "medyanMs": 444
+        "yanitMs": 1200,
+        "sonKontrol": "2026-12-03T01:46:36.114Z",
+        "medyanMs": 351
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-14",
-        "kalanGun": 75
+        "kalanGun": 74
       },
       "sayfalar": {
         "taranan": 200,
@@ -2580,9 +2891,9 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 74,
-        "masaustuPuan": 98,
-        "lcp": 7.4,
+        "mobilPuan": 87,
+        "masaustuPuan": 99,
+        "lcp": 3.9,
         "inp": 0,
         "cls": 0,
         "erisilebilirlik": 96,
@@ -2611,7 +2922,7 @@
           }
         ],
         "sorunlu": [],
-        "tarih": "2026-12-01T21:00:39.153Z"
+        "tarih": "2026-12-03T02:00:04.598Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -2620,14 +2931,14 @@
           "kelime": "lefke taksi",
           "pozisyon": 3,
           "onceki": 3,
-          "gosterim": 44,
+          "gosterim": 40,
           "tik": 2
         },
         {
           "kelime": "güzelyurt taksi",
           "pozisyon": 12,
           "onceki": 12,
-          "gosterim": 72,
+          "gosterim": 68,
           "tik": 1
         },
         {
@@ -2639,8 +2950,8 @@
         },
         {
           "kelime": "гюзельюрт",
-          "pozisyon": 9,
-          "onceki": 9,
+          "pozisyon": 10,
+          "onceki": 10,
           "gosterim": 6,
           "tik": 1
         },
@@ -2648,35 +2959,42 @@
           "kelime": "bostancı sınır kapısı",
           "pozisyon": 5,
           "onceki": 5,
-          "gosterim": 110,
+          "gosterim": 136,
           "tik": 0
         },
         {
           "kelime": "altınkum plajı kktc",
-          "pozisyon": 44,
-          "onceki": 23,
-          "gosterim": 59,
+          "pozisyon": 50,
+          "onceki": 22,
+          "gosterim": 60,
           "tik": 0
         },
         {
           "kelime": "ercan airport",
           "pozisyon": 15,
           "onceki": 13,
-          "gosterim": 44,
+          "gosterim": 49,
           "tik": 0
         },
         {
           "kelime": "ercan havalimanı girne arası kaç km",
           "pozisyon": 75,
           "onceki": 73,
-          "gosterim": 35,
+          "gosterim": 36,
           "tik": 0
         },
         {
           "kelime": "famagouste au départ de larnaca",
-          "pozisyon": 16,
-          "onceki": 17,
-          "gosterim": 21,
+          "pozisyon": 17,
+          "onceki": 14,
+          "gosterim": 18,
+          "tik": 0
+        },
+        {
+          "kelime": "de larnaca a famagusta",
+          "pozisyon": 25,
+          "onceki": 26,
+          "gosterim": 16,
           "tik": 0
         },
         {
@@ -2687,37 +3005,30 @@
           "tik": 0
         },
         {
-          "kelime": "de larnaca a famagusta",
-          "pozisyon": 25,
-          "onceki": 26,
-          "gosterim": 14,
-          "tik": 0
-        },
-        {
           "kelime": "enver taksi lefke",
           "pozisyon": 8,
           "onceki": 8,
-          "gosterim": 14,
-          "tik": 0
-        },
-        {
-          "kelime": "famagusta bay",
-          "pozisyon": 10,
-          "onceki": 11,
-          "gosterim": 11,
+          "gosterim": 12,
           "tik": 0
         },
         {
           "kelime": "bülent taksi lefke",
           "pozisyon": 6,
           "onceki": 8,
-          "gosterim": 10,
+          "gosterim": 11,
           "tik": 0
         },
         {
           "kelime": "deryneia border crossing",
           "pozisyon": 76,
           "onceki": 81,
+          "gosterim": 10,
+          "tik": 0
+        },
+        {
+          "kelime": "ercan havalimanı girne ulaşım",
+          "pozisyon": 23,
+          "onceki": 23,
           "gosterim": 10,
           "tik": 0
         }
@@ -2727,65 +3038,53 @@
       "icerikBoslugu": [
         {
           "kelime": "güzelyurt taksi",
-          "hacim": 72,
+          "hacim": 68,
           "rakipPoz": 12,
           "tip": "firsat"
         },
         {
-          "kelime": "altınkum plajı kktc",
-          "hacim": 59,
-          "rakipPoz": 44,
-          "tip": "firsat"
-        },
-        {
           "kelime": "ercan airport",
-          "hacim": 44,
+          "hacim": 49,
           "rakipPoz": 15,
           "tip": "firsat"
         },
         {
           "kelime": "famagouste au départ de larnaca",
-          "hacim": 21,
-          "rakipPoz": 16,
+          "hacim": 18,
+          "rakipPoz": 17,
           "tip": "firsat"
         },
         {
           "kelime": "de larnaca a famagusta",
-          "hacim": 14,
+          "hacim": 16,
           "rakipPoz": 25,
           "tip": "firsat"
         },
         {
           "kelime": "enver taksi lefke",
-          "hacim": 14,
+          "hacim": 12,
           "rakipPoz": 8,
           "tip": "firsat"
         },
         {
-          "kelime": "famagusta bay",
-          "hacim": 11,
-          "rakipPoz": 10,
-          "tip": "firsat"
-        },
-        {
           "kelime": "ercan havalimanı girne ulaşım",
-          "hacim": 9,
-          "rakipPoz": 16,
+          "hacim": 10,
+          "rakipPoz": 23,
           "tip": "firsat"
         },
         {
-          "kelime": "fastest way to get to the airport",
-          "hacim": 9,
-          "rakipPoz": 9,
+          "kelime": "famagusta bay",
+          "hacim": 10,
+          "rakipPoz": 10,
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-01",
+      "siralamaTarih": "2026-12-03",
       "siralamaPencere": {
-        "baslangic": "2026-11-01",
-        "bitis": "2026-11-28"
+        "baslangic": "2026-11-03",
+        "bitis": "2026-11-30"
       },
-      "hizTarih": "2026-12-01",
+      "hizTarih": "2026-12-03",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
@@ -2967,14 +3266,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 776,
-        "sonKontrol": "2026-12-01T20:39:26.844Z",
-        "medyanMs": 249
+        "yanitMs": 621,
+        "sonKontrol": "2026-12-03T01:49:52.893Z",
+        "medyanMs": 195
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-26",
-        "kalanGun": 86
+        "kalanGun": 85
       },
       "sayfalar": {
         "taranan": 187,
@@ -3891,10 +4190,10 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 69,
-        "masaustuPuan": 89,
-        "lcp": 6.3,
-        "inp": 64,
+        "mobilPuan": 83,
+        "masaustuPuan": 95,
+        "lcp": 4.3,
+        "inp": 134,
         "cls": 0,
         "erisilebilirlik": 100,
         "enIyiUygulama": 100,
@@ -3902,16 +4201,16 @@
         "kaynak": "lab"
       },
       "indeks": {
-        "indeksli": 149,
-        "indekssiz": 1,
-        "aksiyonGereken": 1,
+        "indeksli": 150,
+        "indekssiz": 0,
+        "aksiyonGereken": 0,
         "kontrolEdilen": 150,
         "toplamSayfa": 150,
         "dususVar": false,
         "nedenler": [
           {
             "neden": "Gönderildi ve indekslendi",
-            "adet": 149,
+            "adet": 150,
             "sorun": false,
             "cozum": "",
             "ornekler": [
@@ -3919,25 +4218,10 @@
               "/koleksiyon.html",
               "/canli-cekim.html"
             ]
-          },
-          {
-            "neden": "Bulundu — şu anda indekslenmedi",
-            "adet": 1,
-            "sorun": true,
-            "cozum": "Tarama bütçesi zayıf: iç linkleme artır, sitemap'i temizle, sunucuyu hızlandır.",
-            "ornekler": [
-              "/en/product/coach-tabby-signature-bordo"
-            ]
           }
         ],
-        "sorunlu": [
-          {
-            "yol": "/en/product/coach-tabby-signature-bordo",
-            "neden": "Bulundu — şu anda indekslenmedi",
-            "cozum": "Tarama bütçesi zayıf: iç linkleme artır, sitemap'i temizle, sunucuyu hızlandır."
-          }
-        ],
-        "tarih": "2026-12-01T21:02:16.360Z"
+        "sorunlu": [],
+        "tarih": "2026-12-03T02:04:01.382Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -3946,21 +4230,14 @@
           "kelime": "kıbrıs ta çanta nereden alınır",
           "pozisyon": 6,
           "onceki": 5,
-          "gosterim": 20,
+          "gosterim": 22,
           "tik": 1
         },
         {
           "kelime": "coach outlet cyprus",
-          "pozisyon": 8,
+          "pozisyon": 9,
           "onceki": 8,
-          "gosterim": 11,
-          "tik": 1
-        },
-        {
-          "kelime": "kıbrıs ta marka çantalar",
-          "pozisyon": 4,
-          "onceki": 7,
-          "gosterim": 8,
+          "gosterim": 9,
           "tik": 1
         },
         {
@@ -3981,55 +4258,55 @@
           "kelime": "tory burch cyprus",
           "pozisyon": 8,
           "onceki": 8,
-          "gosterim": 47,
+          "gosterim": 46,
           "tik": 0
         },
         {
           "kelime": "how do i protect a designer bag from salt air at the beach?",
           "pozisyon": 5,
           "onceki": 4,
-          "gosterim": 28,
+          "gosterim": 30,
           "tik": 0
         },
         {
           "kelime": "jw pei cyprus",
           "pozisyon": 9,
           "onceki": 10,
-          "gosterim": 28,
-          "tik": 0
-        },
-        {
-          "kelime": "coach bags cyprus",
-          "pozisyon": 10,
-          "onceki": 10,
-          "gosterim": 22,
+          "gosterim": 26,
           "tik": 0
         },
         {
           "kelime": "coach bileklik",
           "pozisyon": 4,
           "onceki": 4,
-          "gosterim": 16,
+          "gosterim": 15,
           "tik": 0
         },
         {
           "kelime": "girne çanta mağazaları",
           "pozisyon": 8,
           "onceki": 9,
-          "gosterim": 16,
-          "tik": 0
-        },
-        {
-          "kelime": "coach bag cyprus",
-          "pozisyon": 9,
-          "onceki": 9,
-          "gosterim": 7,
+          "gosterim": 15,
           "tik": 0
         },
         {
           "kelime": "coach cyprus",
-          "pozisyon": 8,
+          "pozisyon": 9,
           "onceki": 8,
+          "gosterim": 9,
+          "tik": 0
+        },
+        {
+          "kelime": "kıbrıs ta marka çantalar",
+          "pozisyon": 5,
+          "onceki": 7,
+          "gosterim": 8,
+          "tik": 0
+        },
+        {
+          "kelime": "coach bags cyprus",
+          "pozisyon": 10,
+          "onceki": 10,
           "gosterim": 7,
           "tik": 0
         },
@@ -4037,14 +4314,21 @@
           "kelime": "kıbrıs çanta",
           "pozisyon": 8,
           "onceki": 11,
-          "gosterim": 7,
+          "gosterim": 6,
           "tik": 0
         },
         {
           "kelime": "michael kors cyprus",
-          "pozisyon": 17,
-          "onceki": 10,
-          "gosterim": 7,
+          "pozisyon": 10,
+          "onceki": 12,
+          "gosterim": 6,
+          "tik": 0
+        },
+        {
+          "kelime": "kujten cyprus",
+          "pozisyon": 3,
+          "onceki": 3,
+          "gosterim": 5,
           "tik": 0
         }
       ],
@@ -4053,35 +4337,41 @@
       "icerikBoslugu": [
         {
           "kelime": "tory burch cyprus",
-          "hacim": 47,
+          "hacim": 46,
           "rakipPoz": 8,
           "tip": "firsat"
         },
         {
           "kelime": "jw pei cyprus",
-          "hacim": 28,
+          "hacim": 26,
           "rakipPoz": 9,
           "tip": "firsat"
         },
         {
-          "kelime": "coach bags cyprus",
-          "hacim": 22,
-          "rakipPoz": 10,
+          "kelime": "girne çanta mağazaları",
+          "hacim": 15,
+          "rakipPoz": 8,
           "tip": "firsat"
         },
         {
-          "kelime": "girne çanta mağazaları",
-          "hacim": 16,
-          "rakipPoz": 8,
+          "kelime": "coach outlet cyprus",
+          "hacim": 9,
+          "rakipPoz": 9,
+          "tip": "firsat"
+        },
+        {
+          "kelime": "coach cyprus",
+          "hacim": 9,
+          "rakipPoz": 9,
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-01",
+      "siralamaTarih": "2026-12-03",
       "siralamaPencere": {
-        "baslangic": "2026-11-01",
-        "bitis": "2026-11-28"
+        "baslangic": "2026-11-03",
+        "bitis": "2026-11-30"
       },
-      "hizTarih": "2026-12-01",
+      "hizTarih": "2026-12-03",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
@@ -4326,14 +4616,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 501,
-        "sonKontrol": "2026-12-01T20:41:59.841Z",
-        "medyanMs": 452
+        "yanitMs": 375,
+        "sonKontrol": "2026-12-03T01:52:14.955Z",
+        "medyanMs": 326
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-27",
-        "kalanGun": 88
+        "kalanGun": 87
       },
       "sayfalar": {
         "taranan": 200,
@@ -5014,9 +5304,9 @@
       "hiz": {
         "mobilPuan": 99,
         "masaustuPuan": 100,
-        "lcp": 1.7,
+        "lcp": 1.5,
         "inp": 0,
-        "cls": 0,
+        "cls": 0.04,
         "erisilebilirlik": 96,
         "enIyiUygulama": 100,
         "lighthouseSeo": 100,
@@ -5334,7 +5624,7 @@
             "cozum": "Tarama bütçesi zayıf: iç linkleme artır, sitemap'i temizle, sunucuyu hızlandır."
           }
         ],
-        "tarih": "2026-12-01T21:06:21.739Z"
+        "tarih": "2026-12-03T02:04:01.384Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -5343,14 +5633,14 @@
           "kelime": "sigorta bilgi merkezi kktc",
           "pozisyon": 5,
           "onceki": 6,
-          "gosterim": 277,
+          "gosterim": 273,
           "tik": 1
         },
         {
           "kelime": "limasol sigorta",
-          "pozisyon": 8,
+          "pozisyon": 7,
           "onceki": 13,
-          "gosterim": 30,
+          "gosterim": 31,
           "tik": 1
         },
         {
@@ -5378,14 +5668,14 @@
           "kelime": "kksbm",
           "pozisyon": 9,
           "onceki": 5,
-          "gosterim": 333,
+          "gosterim": 359,
           "tik": 0
         },
         {
           "kelime": "kktc sigorta bilgi merkezi",
           "pozisyon": 5,
-          "onceki": 6,
-          "gosterim": 143,
+          "onceki": 5,
+          "gosterim": 146,
           "tik": 0
         },
         {
@@ -5396,10 +5686,17 @@
           "tik": 0
         },
         {
+          "kelime": "creditwest pert",
+          "pozisyon": 9,
+          "onceki": 10,
+          "gosterim": 36,
+          "tik": 0
+        },
+        {
           "kelime": "ascan sigorta",
           "pozisyon": 7,
           "onceki": 7,
-          "gosterim": 28,
+          "gosterim": 32,
           "tik": 0
         },
         {
@@ -5410,38 +5707,31 @@
           "tik": 0
         },
         {
+          "kelime": "anadolu sigorta kktc",
+          "pozisyon": 19,
+          "onceki": 54,
+          "gosterim": 23,
+          "tik": 0
+        },
+        {
           "kelime": "kktc sigorta şirketleri",
           "pozisyon": 10,
           "onceki": 10,
-          "gosterim": 24,
-          "tik": 0
-        },
-        {
-          "kelime": "creditwest pert",
-          "pozisyon": 9,
-          "onceki": 10,
           "gosterim": 22,
-          "tik": 0
-        },
-        {
-          "kelime": "anadolu sigorta kktc",
-          "pozisyon": 27,
-          "onceki": 13,
-          "gosterim": 17,
           "tik": 0
         },
         {
           "kelime": "axa sigorta kktc",
           "pozisyon": 14,
           "onceki": 14,
-          "gosterim": 12,
+          "gosterim": 14,
           "tik": 0
         },
         {
-          "kelime": "commercial insurance",
-          "pozisyon": 46,
-          "onceki": 38,
-          "gosterim": 10,
+          "kelime": "capital sigorta kktc",
+          "pozisyon": 7,
+          "onceki": 7,
+          "gosterim": 11,
           "tik": 0
         }
       ],
@@ -5450,7 +5740,13 @@
       "icerikBoslugu": [
         {
           "kelime": "kksbm",
-          "hacim": 333,
+          "hacim": 359,
+          "rakipPoz": 9,
+          "tip": "firsat"
+        },
+        {
+          "kelime": "creditwest pert",
+          "hacim": 36,
           "rakipPoz": 9,
           "tip": "firsat"
         },
@@ -5461,26 +5757,20 @@
           "tip": "firsat"
         },
         {
+          "kelime": "anadolu sigorta kktc",
+          "hacim": 23,
+          "rakipPoz": 19,
+          "tip": "firsat"
+        },
+        {
           "kelime": "kktc sigorta şirketleri",
-          "hacim": 24,
+          "hacim": 22,
           "rakipPoz": 10,
           "tip": "firsat"
         },
         {
-          "kelime": "creditwest pert",
-          "hacim": 22,
-          "rakipPoz": 9,
-          "tip": "firsat"
-        },
-        {
-          "kelime": "anadolu sigorta kktc",
-          "hacim": 17,
-          "rakipPoz": 27,
-          "tip": "firsat"
-        },
-        {
           "kelime": "axa sigorta kktc",
-          "hacim": 12,
+          "hacim": 14,
           "rakipPoz": 14,
           "tip": "firsat"
         },
@@ -5491,24 +5781,18 @@
           "tip": "firsat"
         },
         {
-          "kelime": "commercial insurance",
-          "hacim": 10,
-          "rakipPoz": 46,
-          "tip": "firsat"
-        },
-        {
           "kelime": "anadolu sigorta hakkında",
-          "hacim": 8,
-          "rakipPoz": 14,
+          "hacim": 10,
+          "rakipPoz": 12,
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-01",
+      "siralamaTarih": "2026-12-03",
       "siralamaPencere": {
-        "baslangic": "2026-11-01",
-        "bitis": "2026-11-28"
+        "baslangic": "2026-11-03",
+        "bitis": "2026-11-30"
       },
-      "hizTarih": "2026-12-01",
+      "hizTarih": "2026-12-03",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
