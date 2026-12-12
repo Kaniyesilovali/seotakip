@@ -911,7 +911,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/nd-ancestral-grain-pet-food": {
-      "t": "2026-12-05T11:48:23.967Z",
+      "t": "2026-12-12T18:02:13.371Z",
       "denetlenen": "https://animare.vet/en/blog/nd-ancestral-grain-pet-food/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -924,7 +924,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/nd-ancestral-grain-az-tahilli-mama": {
-      "t": "2026-12-05T11:48:17.114Z",
+      "t": "2026-12-12T18:02:05.919Z",
       "denetlenen": "https://animare.vet/tr/blog/nd-ancestral-grain-az-tahilli-mama/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -937,7 +937,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/nd-pumpkin-balkabakli-mama": {
-      "t": "2026-12-05T11:48:16.726Z",
+      "t": "2026-12-12T18:02:06.349Z",
       "denetlenen": "https://animare.vet/tr/blog/nd-pumpkin-balkabakli-mama/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -950,7 +950,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/nd-pumpkin-pet-food": {
-      "t": "2026-12-05T11:48:08.321Z",
+      "t": "2026-12-12T18:01:58.664Z",
       "denetlenen": "https://animare.vet/en/blog/nd-pumpkin-pet-food/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -989,7 +989,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/small-animal-surgery": {
-      "t": "2026-12-05T11:48:16.121Z",
+      "t": "2026-12-12T18:02:05.565Z",
       "denetlenen": "https://animare.vet/en/blog/small-animal-surgery/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1002,7 +1002,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kucuk-hayvan-cerrahisi": {
-      "t": "2026-12-05T11:48:23.894Z",
+      "t": "2026-12-12T18:02:12.841Z",
       "denetlenen": "https://animare.vet/tr/blog/kucuk-hayvan-cerrahisi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1012,7 +1012,7 @@
       "canonicalGoogle": "https://animare.vet/tr/blog/kucuk-hayvan-cerrahisi/",
       "canonicalSayfa": "https://animare.vet/tr/blog/kucuk-hayvan-cerrahisi/",
       "sonTarama": "2026-11-03T09:26:03Z",
-      "httpKod": 200
+      "httpKod": 523
     },
     "https://animare.vet/tr/blog/nd-ocean-balikli-mama": {
       "t": "2026-12-09T16:23:22.457Z",
@@ -1093,7 +1093,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/cam-kese-tirtili": {
-      "t": "2026-12-05T11:48:08.793Z",
+      "t": "2026-12-12T18:01:58.182Z",
       "denetlenen": "https://animare.vet/tr/blog/cam-kese-tirtili/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1106,7 +1106,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/pine-processionary-caterpillar": {
-      "t": "2026-12-05T11:48:09.472Z",
+      "t": "2026-12-12T18:01:58.708Z",
       "denetlenen": "https://animare.vet/en/blog/pine-processionary-caterpillar/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2447,7 +2447,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/otizm-spektrum-bozuklugu-erken-belirtiler.html": {
-      "t": "2026-12-05T11:48:37.337Z",
+      "t": "2026-12-12T18:02:26.827Z",
       "denetlenen": "https://magusapsikoloji.com/blog/otizm-spektrum-bozuklugu-erken-belirtiler.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2460,7 +2460,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/autism-spectrum-disorder-early-signs.html": {
-      "t": "2026-12-05T11:48:44.305Z",
+      "t": "2026-12-12T18:02:33.903Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/autism-spectrum-disorder-early-signs.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2469,7 +2469,7 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/blog/autism-spectrum-disorder-early-signs.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/blog/autism-spectrum-disorder-early-signs.html",
-      "sonTarama": "2026-09-25T13:33:24Z",
+      "sonTarama": "2026-12-11T15:01:31Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/learning-difficulties-in-children.html": {
@@ -2551,7 +2551,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/magusa-uluslararasi-ogrenciler-psikolojik-destek.html": {
-      "t": "2026-12-05T11:48:30.793Z",
+      "t": "2026-12-12T18:02:20.163Z",
       "denetlenen": "https://magusapsikoloji.com/blog/magusa-uluslararasi-ogrenciler-psikolojik-destek.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2564,7 +2564,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/travma-terapisi.html": {
-      "t": "2026-12-05T11:48:43.908Z",
+      "t": "2026-12-12T18:02:33.557Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/travma-terapisi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2577,7 +2577,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/trauma-therapy.html": {
-      "t": "2026-12-05T11:48:44.202Z",
+      "t": "2026-12-12T18:02:34.593Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/trauma-therapy.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2586,7 +2586,7 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/services/trauma-therapy.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/services/trauma-therapy.html",
-      "sonTarama": "2026-09-23T19:47:26Z",
+      "sonTarama": "2026-12-05T14:36:10Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/kaynaklar.html": {
@@ -2694,7 +2694,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/family-transitions-parent-counselling.html": {
-      "t": "2026-12-05T11:48:30.680Z",
+      "t": "2026-12-12T18:02:20.344Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/family-transitions-parent-counselling.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2703,11 +2703,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/blog/family-transitions-parent-counselling.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/blog/family-transitions-parent-counselling.html",
-      "sonTarama": "2026-10-25T13:10:09Z",
+      "sonTarama": "2026-12-11T13:08:33Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/parent-counselling.html": {
-      "t": "2026-12-05T11:48:30.677Z",
+      "t": "2026-12-12T18:02:20.380Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/parent-counselling.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2720,7 +2720,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/ailede-zor-donemler-ebeveyn-danismanligi.html": {
-      "t": "2026-12-05T11:48:37.494Z",
+      "t": "2026-12-12T18:02:26.946Z",
       "denetlenen": "https://magusapsikoloji.com/blog/ailede-zor-donemler-ebeveyn-danismanligi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2733,7 +2733,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/ebeveyn-danismanligi.html": {
-      "t": "2026-12-05T11:48:37.557Z",
+      "t": "2026-12-12T18:02:27.020Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/ebeveyn-danismanligi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2742,7 +2742,7 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/hizmetler/ebeveyn-danismanligi.html",
       "canonicalSayfa": "https://magusapsikoloji.com/hizmetler/ebeveyn-danismanligi.html",
-      "sonTarama": "2026-11-22T16:51:37Z",
+      "sonTarama": "2026-12-12T00:05:15Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/bilissel-davranisci-terapi-nedir.html": {
@@ -9213,7 +9213,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/companies": {
-      "t": "2026-12-05T11:48:51.568Z",
+      "t": "2026-12-12T18:02:41.821Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/companies/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9222,11 +9222,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://kktcsigortamerkezi.com/en/companies/",
       "canonicalSayfa": "https://kktcsigortamerkezi.com/en/companies/",
-      "sonTarama": "2026-11-26T07:18:29Z",
+      "sonTarama": "2026-12-02T13:03:45Z",
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en": {
-      "t": "2026-12-05T11:48:51.342Z",
+      "t": "2026-12-12T18:02:41.497Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9265,7 +9265,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/insurance/motor-third-party": {
-      "t": "2026-12-05T11:48:51.349Z",
+      "t": "2026-12-12T18:02:41.723Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/insurance/motor-third-party/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9278,7 +9278,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/guides/border-crossing-insurance": {
-      "t": "2026-12-05T11:48:58.340Z",
+      "t": "2026-12-12T18:02:48.513Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/guides/border-crossing-insurance/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9287,11 +9287,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://kktcsigortamerkezi.com/en/guides/border-crossing-insurance/",
       "canonicalSayfa": "https://kktcsigortamerkezi.com/en/guides/border-crossing-insurance/",
-      "sonTarama": "2026-11-23T18:15:01Z",
+      "sonTarama": "2026-12-02T02:20:06Z",
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/guides/first-48-hours-after-an-accident": {
-      "t": "2026-12-05T11:48:58.688Z",
+      "t": "2026-12-12T18:02:48.846Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/guides/first-48-hours-after-an-accident/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9304,7 +9304,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/guides": {
-      "t": "2026-12-05T11:48:58.297Z",
+      "t": "2026-12-12T18:02:48.388Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/guides/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9317,7 +9317,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/guides/topic/claims": {
-      "t": "2026-12-05T11:49:05.579Z",
+      "t": "2026-12-12T18:02:55.182Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/guides/topic/claims/",
       "verdict": "NEUTRAL",
       "durum": "URL is unknown to Google",
@@ -9330,7 +9330,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/guides/student-health-insurance": {
-      "t": "2026-12-05T11:49:07.114Z",
+      "t": "2026-12-12T18:02:55.500Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/guides/student-health-insurance/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9343,7 +9343,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/guides/topic/border-crossing": {
-      "t": "2026-12-05T11:49:05.088Z",
+      "t": "2026-12-12T18:02:55.452Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/guides/topic/border-crossing/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9356,7 +9356,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/guides/topic/foreign-nationals": {
-      "t": "2026-12-05T11:49:12.665Z",
+      "t": "2026-12-12T18:03:02.247Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/guides/topic/foreign-nationals/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9369,7 +9369,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/insurance/business": {
-      "t": "2026-12-05T11:49:14.363Z",
+      "t": "2026-12-12T18:03:02.350Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/insurance/business/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9382,7 +9382,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/insurance/comprehensive": {
-      "t": "2026-12-05T11:49:13.521Z",
+      "t": "2026-12-12T18:03:02.553Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/insurance/comprehensive/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9391,11 +9391,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://kktcsigortamerkezi.com/en/insurance/comprehensive/",
       "canonicalSayfa": "https://kktcsigortamerkezi.com/en/insurance/comprehensive/",
-      "sonTarama": "2026-11-04T03:22:55Z",
+      "sonTarama": "2026-12-02T12:52:52Z",
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/insurance/health": {
-      "t": "2026-12-05T11:49:21.337Z",
+      "t": "2026-12-12T18:03:09.776Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/insurance/health/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9404,11 +9404,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://kktcsigortamerkezi.com/en/insurance/health/",
       "canonicalSayfa": "https://kktcsigortamerkezi.com/en/insurance/health/",
-      "sonTarama": "2026-11-10T19:52:30Z",
+      "sonTarama": "2026-12-03T05:54:12Z",
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/insurance/home": {
-      "t": "2026-12-05T11:49:19.717Z",
+      "t": "2026-12-12T18:03:09.262Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/insurance/home/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9417,11 +9417,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://kktcsigortamerkezi.com/en/insurance/home/",
       "canonicalSayfa": "https://kktcsigortamerkezi.com/en/insurance/home/",
-      "sonTarama": "2026-11-14T10:47:09Z",
+      "sonTarama": "2026-12-08T00:13:59Z",
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/en/insurance/travel": {
-      "t": "2026-12-05T11:49:20.510Z",
+      "t": "2026-12-12T18:03:09.204Z",
       "denetlenen": "https://kktcsigortamerkezi.com/en/insurance/travel/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
