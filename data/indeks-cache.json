@@ -2887,6 +2887,32 @@
       "canonicalSayfa": "",
       "sonTarama": "",
       "httpKod": 200
+    },
+    "https://magusapsikoloji.com/blog/baglanma-hakkinda-yanlis-bilinenler.html": {
+      "t": "2026-12-15T22:59:01.143Z",
+      "denetlenen": "https://magusapsikoloji.com/blog/baglanma-hakkinda-yanlis-bilinenler.html",
+      "verdict": "NEUTRAL",
+      "durum": "URL is unknown to Google",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indeksleme": "INDEXING_STATE_UNSPECIFIED",
+      "getirme": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "canonicalGoogle": "",
+      "canonicalSayfa": "",
+      "sonTarama": "",
+      "httpKod": 200
+    },
+    "https://magusapsikoloji.com/en/blog/attachment-myths.html": {
+      "t": "2026-12-15T22:59:01.231Z",
+      "denetlenen": "https://magusapsikoloji.com/en/blog/attachment-myths.html",
+      "verdict": "NEUTRAL",
+      "durum": "Discovered - currently not indexed",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indeksleme": "INDEXING_STATE_UNSPECIFIED",
+      "getirme": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "canonicalGoogle": "",
+      "canonicalSayfa": "",
+      "sonTarama": "",
+      "httpKod": 200
     }
   },
   "taxsi": {
@@ -7622,6 +7648,45 @@
       "canonicalGoogle": "https://www.luxeva-cyprus.com/blog/zadig-voltaire-kibrista-nerede-bulunur.html",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/blog/zadig-voltaire-kibrista-nerede-bulunur.html",
       "sonTarama": "2026-11-26T11:16:21Z",
+      "httpKod": 200
+    },
+    "https://luxeva-cyprus.com/en/blog/where-to-find-love-moschino-in-cyprus.html": {
+      "t": "2026-12-15T22:59:08.352Z",
+      "denetlenen": "https://www.luxeva-cyprus.com/en/blog/where-to-find-love-moschino-in-cyprus.html",
+      "verdict": "NEUTRAL",
+      "durum": "URL is unknown to Google",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indeksleme": "INDEXING_STATE_UNSPECIFIED",
+      "getirme": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "canonicalGoogle": "",
+      "canonicalSayfa": "",
+      "sonTarama": "",
+      "httpKod": 200
+    },
+    "https://luxeva-cyprus.com/blog/love-moschino-nerede-bulunur.html": {
+      "t": "2026-12-15T22:59:08.364Z",
+      "denetlenen": "https://www.luxeva-cyprus.com/blog/love-moschino-nerede-bulunur.html",
+      "verdict": "NEUTRAL",
+      "durum": "URL is unknown to Google",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indeksleme": "INDEXING_STATE_UNSPECIFIED",
+      "getirme": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "canonicalGoogle": "",
+      "canonicalSayfa": "",
+      "sonTarama": "",
+      "httpKod": 200
+    },
+    "https://luxeva-cyprus.com/en/blog/where-to-find-zadig-voltaire-in-cyprus.html": {
+      "t": "2026-12-15T22:59:08.371Z",
+      "denetlenen": "https://www.luxeva-cyprus.com/en/blog/where-to-find-zadig-voltaire-in-cyprus.html",
+      "verdict": "NEUTRAL",
+      "durum": "URL is unknown to Google",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indeksleme": "INDEXING_STATE_UNSPECIFIED",
+      "getirme": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "canonicalGoogle": "",
+      "canonicalSayfa": "",
+      "sonTarama": "",
       "httpKod": 200
     }
   },
