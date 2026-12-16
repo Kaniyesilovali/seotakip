@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-15T22:59:08.372Z",
+  "guncelleme": "2026-12-16T14:18:10.546Z",
   "ozet": {
     "toplamSite": 5,
     "ortalamaSeoPuan": 92,
-    "toplamKirikLink": 3,
+    "toplamKirikLink": 55,
     "acilUyari": 0
   },
   "siteler": [
@@ -85,14 +85,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 1245,
-        "sonKontrol": "2026-12-15T22:43:07.167Z",
-        "medyanMs": 428
+        "yanitMs": 1073,
+        "sonKontrol": "2026-12-16T13:59:53.191Z",
+        "medyanMs": 370
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-13",
-        "kalanGun": 60
+        "kalanGun": 59
       },
       "sayfalar": {
         "taranan": 88,
@@ -249,11 +249,327 @@
         "/tr/blog/kedi-kopek-ic-parazit": "2026-12-10",
         "/en/blog/internal-parasites-cats-dogs": "2026-12-10"
       },
-      "kirikLinkler": [],
+      "kirikLinkler": [
+        {
+          "kaynak": "/tr",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hakkimizda",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/iletisim",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/gizlilik",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/genel-muayene",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/asilama",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/cerrahi",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/dis-bakimi",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/radyoloji",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/acil-hizmet",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/laboratuvar",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/pet-kuafor",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/hizmetler/beslenme-danismanligi",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kopek-asi-takvimi",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedilerde-dis-bakimi",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/yaz-sicaginda-evcil-hayvan",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/en/blog/ectoparasite-protection-summer",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/acil-veteriner-belirtileri",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/yavru-kedi-asi-takvimi",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/farmina-nd-mama-rehberi",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedilerde-idrar-tikanikligi",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/zehirli-yiyecekler-ve-bitkiler",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedi-kopek-otitis-eksterna",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kopeklerde-leishmaniasis",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kopeklerde-kene-hastaliklari",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedi-kopek-kisirlastirma",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedilerde-kronik-bobrek-hastaligi",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedi-kopek-mama-cesitleri",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kibris-veteriner-klinigi-secimi",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kan-tahlili-neden-gerekli",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/topallama-rontgen-ne-zaman",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/nd-quinoa-neutered-kopek-mamasi",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/nd-prime-tahilsiz-mama",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/nd-ancestral-grain-az-tahilli-mama",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/nd-pumpkin-balkabakli-mama",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/nd-tropical-meyveli-mama",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kucuk-hayvan-cerrahisi",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/nd-ocean-balikli-mama",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/mesane-tasi-sistotomi",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedi-kopek-kusma-ishal",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/cam-kese-tirtili",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/tr/blog/kedi-kopek-ic-parazit",
+          "hedef": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        }
+      ],
       "kirikOzet": {
         "ic": 0,
         "dis": 0,
-        "dogrulanmamis": 0
+        "dogrulanmamis": 45
       },
       "eksikMeta": {
         "title": 0,
@@ -300,7 +616,7 @@
       "sitemap": {
         "varMi": true,
         "urlSayisi": 88,
-        "erisilemez": 0,
+        "erisilemez": 1,
         "dosyalar": [
           "https://animare.vet/sitemap.xml"
         ]
@@ -537,11 +853,11 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 87,
-        "masaustuPuan": 98,
-        "lcp": 3.1,
-        "inp": 9,
-        "cls": 0,
+        "mobilPuan": 96,
+        "masaustuPuan": 94,
+        "lcp": 2.4,
+        "inp": 41,
+        "cls": 0.08,
         "erisilebilirlik": 95,
         "enIyiUygulama": 100,
         "lighthouseSeo": 100,
@@ -609,7 +925,7 @@
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2026-12-15T22:58:53.874Z"
+        "tarih": "2026-12-16T14:18:10.540Z"
       },
       "aiBotlar": null,
       "geo": {
@@ -622,35 +938,28 @@
           "kelime": "nöbetçi veteriner lefkoşa",
           "pozisyon": 2,
           "onceki": 6,
-          "gosterim": 32,
+          "gosterim": 33,
           "tik": 6
         },
         {
           "kelime": "nöbetçi veteriner kktc",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 30,
+          "gosterim": 33,
           "tik": 3
         },
         {
           "kelime": "animare",
           "pozisyon": 5,
           "onceki": 6,
-          "gosterim": 20,
+          "gosterim": 21,
           "tik": 3
         },
         {
           "kelime": "veteriner",
           "pozisyon": 8,
           "onceki": 7,
-          "gosterim": 200,
-          "tik": 2
-        },
-        {
-          "kelime": "açık veteriner",
-          "pozisyon": 3,
-          "onceki": 4,
-          "gosterim": 20,
+          "gosterim": 206,
           "tik": 2
         },
         {
@@ -661,31 +970,31 @@
           "tik": 2
         },
         {
-          "kelime": "nöbetçi veteriner",
-          "pozisyon": 2,
-          "onceki": 2,
-          "gosterim": 30,
+          "kelime": "açık veteriner",
+          "pozisyon": 3,
+          "onceki": 3,
+          "gosterim": 20,
           "tik": 1
         },
         {
           "kelime": "gönyeli veteriner",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 23,
+          "gosterim": 20,
           "tik": 1
         },
         {
           "kelime": "animare veteriner",
           "pozisyon": 3,
           "onceki": 4,
-          "gosterim": 18,
+          "gosterim": 17,
           "tik": 1
         },
         {
           "kelime": "pet kuaför",
-          "pozisyon": 5,
-          "onceki": 5,
-          "gosterim": 13,
+          "pozisyon": 4,
+          "onceki": 4,
+          "gosterim": 14,
           "tik": 1
         },
         {
@@ -706,14 +1015,14 @@
           "kelime": "ancestral grain ne demek",
           "pozisyon": 5,
           "onceki": 7,
-          "gosterim": 92,
+          "gosterim": 94,
           "tik": 0
         },
         {
           "kelime": "anima vet clinic",
           "pozisyon": 8,
           "onceki": 9,
-          "gosterim": 78,
+          "gosterim": 79,
           "tik": 0
         },
         {
@@ -722,6 +1031,13 @@
           "onceki": 12,
           "gosterim": 27,
           "tik": 0
+        },
+        {
+          "kelime": "animed vet clinic",
+          "pozisyon": 12,
+          "onceki": 87,
+          "gosterim": 26,
+          "tik": 0
         }
       ],
       "rakip": [],
@@ -729,7 +1045,7 @@
       "icerikBoslugu": [
         {
           "kelime": "veteriner",
-          "hacim": 200,
+          "hacim": 206,
           "rakipPoz": 8,
           "tip": "firsat"
         },
@@ -770,12 +1086,12 @@
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-15",
+      "siralamaTarih": "2026-12-16",
       "siralamaPencere": {
-        "baslangic": "2026-11-15",
-        "bitis": "2026-12-12"
+        "baslangic": "2026-11-16",
+        "bitis": "2026-12-13"
       },
-      "hizTarih": "2026-12-15",
+      "hizTarih": "2026-12-16",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
@@ -820,14 +1136,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 763,
-        "sonKontrol": "2026-12-15T22:44:41.363Z",
-        "medyanMs": 238
+        "yanitMs": 894,
+        "sonKontrol": "2026-12-16T14:01:22.071Z",
+        "medyanMs": 236
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-01-31",
-        "kalanGun": 47
+        "kalanGun": 46
       },
       "sayfalar": {
         "taranan": 123,
@@ -1034,11 +1350,60 @@
       },
       "kirikLinkler": [
         {
+          "kaynak": "/en/blog/burnout-syndrome.html",
+          "hedef": "https://magusapsikoloji.com/en/blog/online-therapy-north-cyp…",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/en/blog/find-psychologist-north-cyprus.html",
+          "hedef": "https://magusapsikoloji.com/en/blog/online-therapy-north-cyp…",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/en/blog",
+          "hedef": "https://magusapsikoloji.com/en/blog/online-therapy-north-cyp…",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/en/blog/is-online-therapy-effective.html",
+          "hedef": "https://magusapsikoloji.com/en/blog/online-therapy-north-cyp…",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/en/blog/therapy-language-turkish-english.html",
+          "hedef": "https://magusapsikoloji.com/en/blog/online-therapy-north-cyp…",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
+          "kaynak": "/en/blog/university-students-north-cyprus-psychological-support.html",
+          "hedef": "https://magusapsikoloji.com/en/blog/online-therapy-north-cyp…",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
+        },
+        {
           "kaynak": "/en/kvkk.html",
           "hedef": "https://www.kvkk.gov.tr",
           "kod": 0,
           "ic": false,
           "sayilir": true
+        },
+        {
+          "kaynak": "/blog/kuzey-kibris-online-terapi.html",
+          "hedef": "https://magusapsikoloji.com/en/blog/online-therapy-north-cyp…",
+          "kod": 523,
+          "ic": true,
+          "sayilir": false
         },
         {
           "kaynak": "/kvkk.html",
@@ -1051,7 +1416,7 @@
       "kirikOzet": {
         "ic": 0,
         "dis": 2,
-        "dogrulanmamis": 0
+        "dogrulanmamis": 7
       },
       "eksikMeta": {
         "title": 0,
@@ -1093,7 +1458,7 @@
       "sitemap": {
         "varMi": true,
         "urlSayisi": 123,
-        "erisilemez": 0,
+        "erisilemez": 1,
         "dosyalar": [
           "https://magusapsikoloji.com/sitemap.xml"
         ]
@@ -1317,11 +1682,11 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 71,
-        "masaustuPuan": 86,
-        "lcp": 3,
-        "inp": 594,
-        "cls": 0.02,
+        "mobilPuan": 88,
+        "masaustuPuan": 93,
+        "lcp": 2.9,
+        "inp": 120,
+        "cls": 0.03,
         "erisilebilirlik": 96,
         "enIyiUygulama": 100,
         "lighthouseSeo": 100,
@@ -1447,7 +1812,7 @@
             "cozum": "Kalite sorunu: içerik ince/kopya. Derinleştir, özgünleştir, iç link ver."
           }
         ],
-        "tarih": "2026-12-15T22:59:01.232Z"
+        "tarih": "2026-12-16T14:18:10.542Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -1456,20 +1821,20 @@
           "kelime": "mağusa psikolog",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 46,
-          "tik": 4
+          "gosterim": 48,
+          "tik": 5
         },
         {
           "kelime": "psikolog",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 392,
+          "gosterim": 400,
           "tik": 1
         },
         {
           "kelime": "kktc psikolog",
           "pozisyon": 29,
-          "onceki": 24,
+          "onceki": 35,
           "gosterim": 5,
           "tik": 1
         },
@@ -1497,7 +1862,7 @@
         {
           "kelime": "childhood trauma treatment cyprus",
           "pozisyon": 22,
-          "onceki": 17,
+          "onceki": 16,
           "gosterim": 98,
           "tik": 0
         },
@@ -1505,7 +1870,7 @@
           "kelime": "complex trauma treatment cyprus",
           "pozisyon": 18,
           "onceki": 38,
-          "gosterim": 76,
+          "gosterim": 78,
           "tik": 0
         },
         {
@@ -1533,27 +1898,27 @@
           "kelime": "gazimağusa psikolog",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 31,
+          "gosterim": 28,
           "tik": 0
         },
         {
           "kelime": "kaygı bozukluğu nedir",
           "pozisyon": 41,
-          "onceki": 70,
+          "onceki": 68,
           "gosterim": 16,
           "tik": 0
         },
         {
-          "kelime": "depresyon nedir",
-          "pozisyon": 74,
-          "onceki": 80,
+          "kelime": "bilişsel davranışçı terapi nedir",
+          "pozisyon": 28,
+          "onceki": 28,
           "gosterim": 9,
           "tik": 0
         },
         {
-          "kelime": "bilişsel davranışçı terapi nedir",
-          "pozisyon": 27,
-          "onceki": 27,
+          "kelime": "depresyon nedir",
+          "pozisyon": 72,
+          "onceki": 80,
           "gosterim": 8,
           "tik": 0
         }
@@ -1575,7 +1940,7 @@
         },
         {
           "kelime": "complex trauma treatment cyprus",
-          "hacim": 76,
+          "hacim": 78,
           "rakipPoz": 18,
           "tip": "firsat"
         },
@@ -1599,8 +1964,8 @@
         },
         {
           "kelime": "bilişsel davranışçı terapi nedir",
-          "hacim": 8,
-          "rakipPoz": 27,
+          "hacim": 9,
+          "rakipPoz": 28,
           "tip": "firsat"
         },
         {
@@ -1610,12 +1975,12 @@
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-15",
+      "siralamaTarih": "2026-12-16",
       "siralamaPencere": {
-        "baslangic": "2026-11-15",
-        "bitis": "2026-12-12"
+        "baslangic": "2026-11-16",
+        "bitis": "2026-12-13"
       },
-      "hizTarih": "2026-12-15",
+      "hizTarih": "2026-12-16",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
@@ -1675,6 +2040,52 @@
             {
               "yol": "/en/routes/ercan-airport-to-esentepe-hotels",
               "deger": "168 karakter"
+            }
+          ]
+        },
+        {
+          "tip": "yavas-yanit",
+          "adet": 11,
+          "ornekler": [
+            {
+              "yol": "/tr/rezervasyon",
+              "deger": "4496 ms"
+            },
+            {
+              "yol": "/ru/bronirovanie",
+              "deger": "3870 ms"
+            },
+            {
+              "yol": "/en/routes",
+              "deger": "3863 ms"
+            },
+            {
+              "yol": "/tr/guzergahlar",
+              "deger": "8718 ms"
+            },
+            {
+              "yol": "/ru/marshruty",
+              "deger": "15045 ms"
+            },
+            {
+              "yol": "/en/blog",
+              "deger": "19115 ms"
+            },
+            {
+              "yol": "/tr/blog",
+              "deger": "21665 ms"
+            },
+            {
+              "yol": "/ru/blog",
+              "deger": "14741 ms"
+            },
+            {
+              "yol": "/en/areas",
+              "deger": "7055 ms"
+            },
+            {
+              "yol": "/tr/bolge",
+              "deger": "2525 ms"
             }
           ]
         },
@@ -1777,14 +2188,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 1406,
-        "sonKontrol": "2026-12-15T22:46:46.673Z",
-        "medyanMs": 428
+        "yanitMs": 1344,
+        "sonKontrol": "2026-12-16T14:03:38.135Z",
+        "medyanMs": 473
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-14",
-        "kalanGun": 61
+        "kalanGun": 60
       },
       "sayfalar": {
         "taranan": 200,
@@ -2595,11 +3006,11 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 90,
+        "mobilPuan": 93,
         "masaustuPuan": 99,
-        "lcp": 3.3,
+        "lcp": 3,
         "inp": 0,
-        "cls": 0.02,
+        "cls": 0,
         "erisilebilirlik": 96,
         "enIyiUygulama": 100,
         "lighthouseSeo": 100,
@@ -2626,7 +3037,7 @@
           }
         ],
         "sorunlu": [],
-        "tarih": "2026-12-15T22:59:01.235Z"
+        "tarih": "2026-12-16T14:18:10.543Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -2635,7 +3046,7 @@
           "kelime": "lefke taksi",
           "pozisyon": 3,
           "onceki": 3,
-          "gosterim": 29,
+          "gosterim": 28,
           "tik": 1
         },
         {
@@ -2656,21 +3067,21 @@
           "kelime": "bostancı sınır kapısı",
           "pozisyon": 4,
           "onceki": 7,
-          "gosterim": 149,
+          "gosterim": 152,
           "tik": 0
         },
         {
           "kelime": "altınkum plajı kktc",
-          "pozisyon": 48,
-          "onceki": 27,
-          "gosterim": 84,
+          "pozisyon": 46,
+          "onceki": 30,
+          "gosterim": 87,
           "tik": 0
         },
         {
           "kelime": "ercan airport",
           "pozisyon": 16,
           "onceki": 14,
-          "gosterim": 48,
+          "gosterim": 47,
           "tik": 0
         },
         {
@@ -2695,6 +3106,13 @@
           "tik": 0
         },
         {
+          "kelime": "bülent taksi lefke",
+          "pozisyon": 6,
+          "onceki": 8,
+          "gosterim": 16,
+          "tik": 0
+        },
+        {
           "kelime": "enver taksi lefke",
           "pozisyon": 9,
           "onceki": 8,
@@ -2702,23 +3120,16 @@
           "tik": 0
         },
         {
-          "kelime": "bülent taksi lefke",
-          "pozisyon": 6,
-          "onceki": 8,
-          "gosterim": 15,
+          "kelime": "ercan havalimanı salamis bay conti transfer",
+          "pozisyon": 72,
+          "onceki": 72,
+          "gosterim": 16,
           "tik": 0
         },
         {
           "kelime": "ercan havalimanı girne ulaşım",
           "pozisyon": 22,
           "onceki": 22,
-          "gosterim": 11,
-          "tik": 0
-        },
-        {
-          "kelime": "ercan havalimanı salamis bay conti transfer",
-          "pozisyon": 74,
-          "onceki": 74,
           "gosterim": 11,
           "tik": 0
         },
@@ -2742,13 +3153,13 @@
       "icerikBoslugu": [
         {
           "kelime": "altınkum plajı kktc",
-          "hacim": 84,
-          "rakipPoz": 48,
+          "hacim": 87,
+          "rakipPoz": 46,
           "tip": "firsat"
         },
         {
           "kelime": "ercan airport",
-          "hacim": 48,
+          "hacim": 47,
           "rakipPoz": 16,
           "tip": "firsat"
         },
@@ -2783,12 +3194,12 @@
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-15",
+      "siralamaTarih": "2026-12-16",
       "siralamaPencere": {
-        "baslangic": "2026-11-15",
-        "bitis": "2026-12-12"
+        "baslangic": "2026-11-16",
+        "bitis": "2026-12-13"
       },
-      "hizTarih": "2026-12-15",
+      "hizTarih": "2026-12-16",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
@@ -2912,6 +3323,16 @@
           ]
         },
         {
+          "tip": "yavas-yanit",
+          "adet": 1,
+          "ornekler": [
+            {
+              "yol": "/urun/siyah-kare-yaka-ceket",
+              "deger": "3512 ms"
+            }
+          ]
+        },
+        {
           "tip": "ince-icerik",
           "adet": 121,
           "ornekler": [
@@ -2970,9 +3391,9 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 849,
-        "sonKontrol": "2026-12-15T22:50:28.459Z",
-        "medyanMs": 228
+        "yanitMs": 782,
+        "sonKontrol": "2026-12-16T14:09:37.578Z",
+        "medyanMs": 244
       },
       "ssl": {
         "gecerli": true,
@@ -3897,10 +4318,10 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 72,
-        "masaustuPuan": 97,
-        "lcp": 5.2,
-        "inp": 88,
+        "mobilPuan": 91,
+        "masaustuPuan": 89,
+        "lcp": 3.5,
+        "inp": 8,
         "cls": 0,
         "erisilebilirlik": 100,
         "enIyiUygulama": 100,
@@ -3913,7 +4334,7 @@
         "aksiyonGereken": 4,
         "kontrolEdilen": 150,
         "toplamSayfa": 150,
-        "dususVar": true,
+        "dususVar": false,
         "nedenler": [
           {
             "neden": "Gönderildi ve indekslendi",
@@ -3969,7 +4390,7 @@
             "cozum": "Kalite sorunu: içerik ince/kopya. Derinleştir, özgünleştir, iç link ver."
           }
         ],
-        "tarih": "2026-12-15T22:59:08.372Z"
+        "tarih": "2026-12-16T14:18:10.545Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -3978,14 +4399,14 @@
           "kelime": "kıbrıs ta çanta nereden alınır",
           "pozisyon": 5,
           "onceki": 5,
-          "gosterim": 21,
+          "gosterim": 22,
           "tik": 2
         },
         {
           "kelime": "kktc çanta",
-          "pozisyon": 17,
+          "pozisyon": 16,
           "onceki": 10,
-          "gosterim": 13,
+          "gosterim": 14,
           "tik": 2
         },
         {
@@ -4004,23 +4425,23 @@
         },
         {
           "kelime": "coach bags cyprus",
-          "pozisyon": 10,
-          "onceki": 9,
-          "gosterim": 54,
+          "pozisyon": 9,
+          "onceki": 10,
+          "gosterim": 67,
           "tik": 0
         },
         {
           "kelime": "coach cyprus",
           "pozisyon": 9,
           "onceki": 9,
-          "gosterim": 31,
+          "gosterim": 36,
           "tik": 0
         },
         {
           "kelime": "how do i protect a designer bag from salt air at the beach?",
           "pozisyon": 5,
           "onceki": 4,
-          "gosterim": 24,
+          "gosterim": 23,
           "tik": 0
         },
         {
@@ -4031,24 +4452,24 @@
           "tik": 0
         },
         {
-          "kelime": "girne çanta mağazaları",
-          "pozisyon": 8,
-          "onceki": 8,
-          "gosterim": 15,
-          "tik": 0
-        },
-        {
           "kelime": "coach bag cyprus",
           "pozisyon": 10,
           "onceki": 9,
+          "gosterim": 16,
+          "tik": 0
+        },
+        {
+          "kelime": "girne çanta mağazaları",
+          "pozisyon": 9,
+          "onceki": 8,
           "gosterim": 14,
           "tik": 0
         },
         {
           "kelime": "coach bileklik",
-          "pozisyon": 5,
+          "pozisyon": 4,
           "onceki": 4,
-          "gosterim": 12,
+          "gosterim": 10,
           "tik": 0
         },
         {
@@ -4069,7 +4490,7 @@
           "kelime": "jwpei cyprus",
           "pozisyon": 9,
           "onceki": 9,
-          "gosterim": 7,
+          "gosterim": 8,
           "tik": 0
         },
         {
@@ -4085,32 +4506,38 @@
       "icerikBoslugu": [
         {
           "kelime": "coach bags cyprus",
-          "hacim": 54,
-          "rakipPoz": 10,
-          "tip": "firsat"
-        },
-        {
-          "kelime": "coach cyprus",
-          "hacim": 31,
+          "hacim": 67,
           "rakipPoz": 9,
           "tip": "firsat"
         },
         {
-          "kelime": "girne çanta mağazaları",
-          "hacim": 15,
+          "kelime": "coach cyprus",
+          "hacim": 36,
+          "rakipPoz": 9,
+          "tip": "firsat"
+        },
+        {
+          "kelime": "jw pei cyprus",
+          "hacim": 19,
           "rakipPoz": 8,
           "tip": "firsat"
         },
         {
           "kelime": "coach bag cyprus",
-          "hacim": 14,
+          "hacim": 16,
           "rakipPoz": 10,
           "tip": "firsat"
         },
         {
           "kelime": "kktc çanta",
-          "hacim": 13,
-          "rakipPoz": 17,
+          "hacim": 14,
+          "rakipPoz": 16,
+          "tip": "firsat"
+        },
+        {
+          "kelime": "girne çanta mağazaları",
+          "hacim": 14,
+          "rakipPoz": 9,
           "tip": "firsat"
         },
         {
@@ -4124,14 +4551,20 @@
           "hacim": 9,
           "rakipPoz": 10,
           "tip": "firsat"
+        },
+        {
+          "kelime": "jwpei cyprus",
+          "hacim": 8,
+          "rakipPoz": 9,
+          "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-15",
+      "siralamaTarih": "2026-12-16",
       "siralamaPencere": {
-        "baslangic": "2026-11-15",
-        "bitis": "2026-12-12"
+        "baslangic": "2026-11-16",
+        "bitis": "2026-12-13"
       },
-      "hizTarih": "2026-12-15",
+      "hizTarih": "2026-12-16",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
@@ -4376,14 +4809,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 504,
-        "sonKontrol": "2026-12-15T22:53:04.155Z",
-        "medyanMs": 428
+        "yanitMs": 462,
+        "sonKontrol": "2026-12-16T14:12:20.170Z",
+        "medyanMs": 417
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-27",
-        "kalanGun": 74
+        "kalanGun": 73
       },
       "sayfalar": {
         "taranan": 200,
@@ -5150,7 +5583,7 @@
             "cozum": "Tarama bütçesi zayıf: iç linkleme artır, sitemap'i temizle, sunucuyu hızlandır."
           }
         ],
-        "tarih": "2026-12-15T22:59:08.372Z"
+        "tarih": "2026-12-16T14:18:10.546Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -5159,21 +5592,28 @@
           "kelime": "kktc sigorta bilgi merkezi",
           "pozisyon": 5,
           "onceki": 5,
-          "gosterim": 159,
+          "gosterim": 161,
           "tik": 1
         },
         {
           "kelime": "anadolu sigorta kktc",
           "pozisyon": 10,
-          "onceki": 74,
-          "gosterim": 46,
+          "onceki": 62,
+          "gosterim": 45,
           "tik": 1
         },
         {
           "kelime": "zirve sigorta",
           "pozisyon": 8,
           "onceki": 8,
-          "gosterim": 42,
+          "gosterim": 43,
+          "tik": 1
+        },
+        {
+          "kelime": "kktc sağlık sigortası",
+          "pozisyon": 10,
+          "onceki": 10,
+          "gosterim": 26,
           "tik": 1
         },
         {
@@ -5208,7 +5648,7 @@
           "kelime": "creditwest pert",
           "pozisyon": 9,
           "onceki": 9,
-          "gosterim": 120,
+          "gosterim": 124,
           "tik": 0
         },
         {
@@ -5233,15 +5673,15 @@
           "tik": 0
         },
         {
-          "kelime": "bicare insurance",
-          "pozisyon": 10,
+          "kelime": "capital sigorta kktc",
+          "pozisyon": 7,
           "onceki": 7,
-          "gosterim": 18,
+          "gosterim": 19,
           "tik": 0
         },
         {
-          "kelime": "capital sigorta kktc",
-          "pozisyon": 7,
+          "kelime": "bicare insurance",
+          "pozisyon": 10,
           "onceki": 7,
           "gosterim": 18,
           "tik": 0
@@ -5252,13 +5692,6 @@
           "onceki": 13,
           "gosterim": 17,
           "tik": 0
-        },
-        {
-          "kelime": "can sigorta",
-          "pozisyon": 7,
-          "onceki": 7,
-          "gosterim": 15,
-          "tik": 0
         }
       ],
       "rakip": [],
@@ -5266,13 +5699,19 @@
       "icerikBoslugu": [
         {
           "kelime": "creditwest pert",
-          "hacim": 120,
+          "hacim": 124,
           "rakipPoz": 9,
           "tip": "firsat"
         },
         {
           "kelime": "anadolu sigorta kktc",
-          "hacim": 46,
+          "hacim": 45,
+          "rakipPoz": 10,
+          "tip": "firsat"
+        },
+        {
+          "kelime": "kktc sağlık sigortası",
+          "hacim": 26,
           "rakipPoz": 10,
           "tip": "firsat"
         },
@@ -5313,32 +5752,19 @@
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-15",
+      "siralamaTarih": "2026-12-16",
       "siralamaPencere": {
-        "baslangic": "2026-11-15",
-        "bitis": "2026-12-12"
+        "baslangic": "2026-11-16",
+        "bitis": "2026-12-13"
       },
-      "hizTarih": "2026-12-15",
+      "hizTarih": "2026-12-16",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
       "_indeksGercek": true
     }
   ],
-  "degisiklikler": [
-    {
-      "site": "magusapsikoloji",
-      "tip": "yeni-sayfa",
-      "mesaj": "2 sayfa eklendi",
-      "tarih": "2026-12-15"
-    },
-    {
-      "site": "luxeva",
-      "tip": "yeni-sayfa",
-      "mesaj": "3 sayfa eklendi",
-      "tarih": "2026-12-15"
-    }
-  ],
+  "degisiklikler": [],
   "raporlar": [
     {
       "ad": "Haftalık rapor — 14 Aralık 2026",
