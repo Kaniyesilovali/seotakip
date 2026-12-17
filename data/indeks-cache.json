@@ -1,7 +1,7 @@
 {
   "animare": {
     "https://animare.vet/en": {
-      "t": "2026-12-09T16:22:25.479Z",
+      "t": "2026-12-17T09:38:34.064Z",
       "denetlenen": "https://animare.vet/en/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10,11 +10,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/",
       "canonicalSayfa": "https://animare.vet/en/",
-      "sonTarama": "2026-11-28T16:47:13Z",
+      "sonTarama": "2026-12-17T01:13:14Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/hizmetler": {
-      "t": "2026-12-09T16:22:27.453Z",
+      "t": "2026-12-17T09:38:40.775Z",
       "denetlenen": "https://animare.vet/tr/hizmetler/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -27,7 +27,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr": {
-      "t": "2026-12-09T16:22:34.278Z",
+      "t": "2026-12-17T09:38:48.403Z",
       "denetlenen": "https://animare.vet/tr/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -36,11 +36,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/tr/",
       "canonicalSayfa": "https://animare.vet/tr/",
-      "sonTarama": "2026-12-08T10:39:20Z",
+      "sonTarama": "2026-12-15T10:56:06Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/hakkimizda": {
-      "t": "2026-12-09T16:22:33.631Z",
+      "t": "2026-12-17T09:38:41.796Z",
       "denetlenen": "https://animare.vet/tr/hakkimizda/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -53,7 +53,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/about": {
-      "t": "2026-12-09T16:22:41.240Z",
+      "t": "2026-12-17T09:38:55.753Z",
       "denetlenen": "https://animare.vet/en/about/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -66,7 +66,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/services": {
-      "t": "2026-12-09T16:22:41.075Z",
+      "t": "2026-12-17T09:38:48.545Z",
       "denetlenen": "https://animare.vet/en/services/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -75,11 +75,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/services/",
       "canonicalSayfa": "https://animare.vet/en/services/",
-      "sonTarama": "2026-11-26T23:48:44Z",
+      "sonTarama": "2026-12-07T03:16:55Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/iletisim": {
-      "t": "2026-12-09T16:22:48.809Z",
+      "t": "2026-12-17T09:38:56.304Z",
       "denetlenen": "https://animare.vet/tr/iletisim/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -88,11 +88,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/tr/iletisim/",
       "canonicalSayfa": "https://animare.vet/tr/iletisim/",
-      "sonTarama": "2026-12-02T21:17:31Z",
+      "sonTarama": "2026-12-14T00:11:28Z",
       "httpKod": 200
     },
     "https://animare.vet/en/contact": {
-      "t": "2026-12-09T16:22:41.083Z",
+      "t": "2026-12-17T09:38:48.655Z",
       "denetlenen": "https://animare.vet/en/contact/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -101,11 +101,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/contact/",
       "canonicalSayfa": "https://animare.vet/en/contact/",
-      "sonTarama": "2026-11-22T04:17:22Z",
+      "sonTarama": "2026-12-14T01:53:28Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/gizlilik": {
-      "t": "2026-12-09T16:22:49.518Z",
+      "t": "2026-12-17T09:39:02.997Z",
       "denetlenen": "https://animare.vet/tr/gizlilik/",
       "verdict": "NEUTRAL",
       "durum": "Excluded by ‘noindex’ tag",
@@ -118,7 +118,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/privacy": {
-      "t": "2026-12-09T16:22:56.012Z",
+      "t": "2026-12-17T09:39:03.418Z",
       "denetlenen": "https://animare.vet/en/privacy/",
       "verdict": "NEUTRAL",
       "durum": "Excluded by ‘noindex’ tag",
@@ -131,7 +131,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/services/general-checkup": {
-      "t": "2026-12-09T16:22:56.290Z",
+      "t": "2026-12-17T09:39:03.555Z",
       "denetlenen": "https://animare.vet/en/services/general-checkup/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -144,7 +144,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/hizmetler/genel-muayene": {
-      "t": "2026-12-09T16:22:48.606Z",
+      "t": "2026-12-17T09:38:56.131Z",
       "denetlenen": "https://animare.vet/tr/hizmetler/genel-muayene/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -157,7 +157,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/hizmetler/cerrahi": {
-      "t": "2026-12-09T16:20:19.714Z",
+      "t": "2026-12-17T09:36:33.898Z",
       "denetlenen": "https://animare.vet/tr/hizmetler/cerrahi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -166,11 +166,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/tr/hizmetler/cerrahi/",
       "canonicalSayfa": "https://animare.vet/tr/hizmetler/cerrahi/",
-      "sonTarama": "2026-12-04T08:52:24Z",
+      "sonTarama": "2026-12-12T23:05:25Z",
       "httpKod": 200
     },
     "https://animare.vet/en/services/vaccination": {
-      "t": "2026-12-09T16:20:29.661Z",
+      "t": "2026-12-17T09:36:41.163Z",
       "denetlenen": "https://animare.vet/en/services/vaccination/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -179,11 +179,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/services/vaccination/",
       "canonicalSayfa": "https://animare.vet/en/services/vaccination/",
-      "sonTarama": "2026-11-22T09:52:07Z",
+      "sonTarama": "2026-12-12T02:10:46Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/hizmetler/asilama": {
-      "t": "2026-12-09T16:20:28.885Z",
+      "t": "2026-12-17T09:36:40.949Z",
       "denetlenen": "https://animare.vet/tr/hizmetler/asilama/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -196,7 +196,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/services/surgery": {
-      "t": "2026-12-09T16:20:29.653Z",
+      "t": "2026-12-17T09:36:41.462Z",
       "denetlenen": "https://animare.vet/en/services/surgery/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -209,7 +209,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/services/dental-care": {
-      "t": "2026-12-09T16:20:37.674Z",
+      "t": "2026-12-17T09:36:48.794Z",
       "denetlenen": "https://animare.vet/en/services/dental-care/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -218,11 +218,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/services/dental-care/",
       "canonicalSayfa": "https://animare.vet/en/services/dental-care/",
-      "sonTarama": "2026-11-21T23:47:43Z",
+      "sonTarama": "2026-12-15T07:48:36Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/hizmetler/dis-bakimi": {
-      "t": "2026-12-09T16:20:37.777Z",
+      "t": "2026-12-17T09:36:49.174Z",
       "denetlenen": "https://animare.vet/tr/hizmetler/dis-bakimi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -231,11 +231,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/tr/hizmetler/dis-bakimi/",
       "canonicalSayfa": "https://animare.vet/tr/hizmetler/dis-bakimi/",
-      "sonTarama": "2026-11-19T23:11:22Z",
+      "sonTarama": "2026-12-13T08:10:50Z",
       "httpKod": 200
     },
     "https://animare.vet/en/services/radiology": {
-      "t": "2026-12-09T16:20:36.649Z",
+      "t": "2026-12-17T09:36:48.198Z",
       "denetlenen": "https://animare.vet/en/services/radiology/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -248,7 +248,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/hizmetler/radyoloji": {
-      "t": "2026-12-09T16:20:45.094Z",
+      "t": "2026-12-17T09:36:56.059Z",
       "denetlenen": "https://animare.vet/tr/hizmetler/radyoloji/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -261,7 +261,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/hizmetler/acil-hizmet": {
-      "t": "2026-12-09T16:20:44.148Z",
+      "t": "2026-12-17T09:36:55.973Z",
       "denetlenen": "https://animare.vet/tr/hizmetler/acil-hizmet/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -270,11 +270,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/tr/hizmetler/acil-hizmet/",
       "canonicalSayfa": "https://animare.vet/tr/hizmetler/acil-hizmet/",
-      "sonTarama": "2026-11-30T17:43:54Z",
+      "sonTarama": "2026-12-13T07:34:11Z",
       "httpKod": 200
     },
     "https://animare.vet/en/services/laboratory": {
-      "t": "2026-12-09T16:20:45.328Z",
+      "t": "2026-12-17T09:36:56.449Z",
       "denetlenen": "https://animare.vet/en/services/laboratory/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -283,11 +283,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/services/laboratory/",
       "canonicalSayfa": "https://animare.vet/en/services/laboratory/",
-      "sonTarama": "2026-12-04T05:20:56Z",
+      "sonTarama": "2026-12-14T02:54:00Z",
       "httpKod": 200
     },
     "https://animare.vet/en/services/emergency": {
-      "t": "2026-12-09T16:20:51.924Z",
+      "t": "2026-12-17T09:37:03.281Z",
       "denetlenen": "https://animare.vet/en/services/emergency/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -296,11 +296,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/services/emergency/",
       "canonicalSayfa": "https://animare.vet/en/services/emergency/",
-      "sonTarama": "2026-12-03T15:29:20Z",
+      "sonTarama": "2026-12-14T12:29:36Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/hizmetler/laboratuvar": {
-      "t": "2026-12-09T16:20:51.605Z",
+      "t": "2026-12-17T09:37:03.634Z",
       "denetlenen": "https://animare.vet/tr/hizmetler/laboratuvar/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -313,7 +313,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/hizmetler/pet-kuafor": {
-      "t": "2026-12-09T16:20:53.601Z",
+      "t": "2026-12-17T09:37:03.711Z",
       "denetlenen": "https://animare.vet/tr/hizmetler/pet-kuafor/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -322,11 +322,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/tr/hizmetler/pet-kuafor/",
       "canonicalSayfa": "https://animare.vet/tr/hizmetler/pet-kuafor/",
-      "sonTarama": "2026-11-19T19:57:24Z",
+      "sonTarama": "2026-12-12T21:39:24Z",
       "httpKod": 200
     },
     "https://animare.vet/en/services/pet-grooming": {
-      "t": "2026-12-09T16:21:02.649Z",
+      "t": "2026-12-17T09:37:11.407Z",
       "denetlenen": "https://animare.vet/en/services/pet-grooming/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -339,7 +339,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/hizmetler/beslenme-danismanligi": {
-      "t": "2026-12-09T16:20:58.620Z",
+      "t": "2026-12-17T09:37:11.009Z",
       "denetlenen": "https://animare.vet/tr/hizmetler/beslenme-danismanligi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -352,7 +352,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog": {
-      "t": "2026-12-09T16:21:00.493Z",
+      "t": "2026-12-17T09:37:11.315Z",
       "denetlenen": "https://animare.vet/tr/blog/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -361,11 +361,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/tr/blog/",
       "canonicalSayfa": "https://animare.vet/tr/blog/",
-      "sonTarama": "2026-12-03T23:22:12Z",
+      "sonTarama": "2026-12-12T11:05:49Z",
       "httpKod": 200
     },
     "https://animare.vet/en/services/nutrition-consulting": {
-      "t": "2026-12-09T16:21:07.376Z",
+      "t": "2026-12-17T09:37:18.922Z",
       "denetlenen": "https://animare.vet/en/services/nutrition-consulting/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -374,11 +374,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/services/nutrition-consulting/",
       "canonicalSayfa": "https://animare.vet/en/services/nutrition-consulting/",
-      "sonTarama": "2026-11-28T00:29:49Z",
+      "sonTarama": "2026-12-08T01:48:05Z",
       "httpKod": 200
     },
     "https://animare.vet/en/blog": {
-      "t": "2026-12-09T16:21:05.469Z",
+      "t": "2026-12-17T09:37:19.178Z",
       "denetlenen": "https://animare.vet/en/blog/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -387,11 +387,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/blog/",
       "canonicalSayfa": "https://animare.vet/en/blog/",
-      "sonTarama": "2026-12-04T13:01:52Z",
+      "sonTarama": "2026-12-12T16:30:57Z",
       "httpKod": 200
     },
     "https://animare.vet/en/blog/dog-vaccination-schedule": {
-      "t": "2026-12-09T16:21:09.548Z",
+      "t": "2026-12-17T09:37:19.111Z",
       "denetlenen": "https://animare.vet/en/blog/dog-vaccination-schedule/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -404,7 +404,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kopek-asi-takvimi": {
-      "t": "2026-12-09T16:21:12.810Z",
+      "t": "2026-12-17T09:37:26.313Z",
       "denetlenen": "https://animare.vet/tr/blog/kopek-asi-takvimi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -413,11 +413,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/tr/blog/kopek-asi-takvimi/",
       "canonicalSayfa": "https://animare.vet/tr/blog/kopek-asi-takvimi/",
-      "sonTarama": "2026-11-20T20:36:32Z",
+      "sonTarama": "2026-12-14T09:05:12Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kedilerde-dis-bakimi": {
-      "t": "2026-12-09T16:21:16.369Z",
+      "t": "2026-12-17T09:37:26.791Z",
       "denetlenen": "https://animare.vet/tr/blog/kedilerde-dis-bakimi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -430,7 +430,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/yaz-sicaginda-evcil-hayvan": {
-      "t": "2026-12-09T16:22:56.354Z",
+      "t": "2026-12-17T09:39:10.742Z",
       "denetlenen": "https://animare.vet/tr/blog/yaz-sicaginda-evcil-hayvan/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -443,7 +443,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/cat-dental-care": {
-      "t": "2026-12-09T16:21:21.167Z",
+      "t": "2026-12-17T09:37:34.008Z",
       "denetlenen": "https://animare.vet/en/blog/cat-dental-care/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -452,11 +452,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/blog/cat-dental-care/",
       "canonicalSayfa": "https://animare.vet/en/blog/cat-dental-care/",
-      "sonTarama": "2026-11-18T10:36:49Z",
+      "sonTarama": "2026-12-11T03:41:14Z",
       "httpKod": 200
     },
     "https://animare.vet/en/blog/summer-heat-pet-safety": {
-      "t": "2026-12-09T16:21:14.297Z",
+      "t": "2026-12-17T09:37:26.351Z",
       "denetlenen": "https://animare.vet/en/blog/summer-heat-pet-safety/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -465,11 +465,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/blog/summer-heat-pet-safety/",
       "canonicalSayfa": "https://animare.vet/en/blog/summer-heat-pet-safety/",
-      "sonTarama": "2026-11-16T03:20:02Z",
+      "sonTarama": "2026-12-09T17:24:41Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma": {
-      "t": "2026-12-09T16:21:20.581Z",
+      "t": "2026-12-17T09:37:33.691Z",
       "denetlenen": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -478,11 +478,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma/",
       "canonicalSayfa": "https://animare.vet/tr/blog/yaz-aylarinda-ektoparazit-koruma/",
-      "sonTarama": "2026-11-22T10:06:22Z",
+      "sonTarama": "2026-12-14T07:04:35Z",
       "httpKod": 200
     },
     "https://animare.vet/en/blog/ectoparasite-protection-summer": {
-      "t": "2026-12-09T16:21:30.460Z",
+      "t": "2026-12-17T09:37:41.609Z",
       "denetlenen": "https://animare.vet/en/blog/ectoparasite-protection-summer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -491,11 +491,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/blog/ectoparasite-protection-summer/",
       "canonicalSayfa": "https://animare.vet/en/blog/ectoparasite-protection-summer/",
-      "sonTarama": "2026-11-16T12:31:02Z",
+      "sonTarama": "2026-12-10T07:45:05Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/acil-veteriner-belirtileri": {
-      "t": "2026-12-09T16:21:31.284Z",
+      "t": "2026-12-17T09:37:41.687Z",
       "denetlenen": "https://animare.vet/tr/blog/acil-veteriner-belirtileri/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -504,11 +504,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/tr/blog/acil-veteriner-belirtileri/",
       "canonicalSayfa": "https://animare.vet/tr/blog/acil-veteriner-belirtileri/",
-      "sonTarama": "2026-11-01T16:25:02Z",
+      "sonTarama": "2026-12-16T00:35:06Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/yavru-kedi-asi-takvimi": {
-      "t": "2026-12-09T16:21:23.315Z",
+      "t": "2026-12-17T09:37:34.013Z",
       "denetlenen": "https://animare.vet/tr/blog/yavru-kedi-asi-takvimi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -521,7 +521,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/pet-emergency-signs": {
-      "t": "2026-12-09T16:21:27.885Z",
+      "t": "2026-12-17T09:37:41.125Z",
       "denetlenen": "https://animare.vet/en/blog/pet-emergency-signs/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -534,7 +534,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/kitten-vaccination-schedule": {
-      "t": "2026-12-09T16:21:37.905Z",
+      "t": "2026-12-17T09:37:49.299Z",
       "denetlenen": "https://animare.vet/en/blog/kitten-vaccination-schedule/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -547,7 +547,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/farmina-nd-pet-food-guide": {
-      "t": "2026-12-09T16:21:35.753Z",
+      "t": "2026-12-17T09:37:48.815Z",
       "denetlenen": "https://animare.vet/en/blog/farmina-nd-pet-food-guide/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -556,11 +556,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/blog/farmina-nd-pet-food-guide/",
       "canonicalSayfa": "https://animare.vet/en/blog/farmina-nd-pet-food-guide/",
-      "sonTarama": "2026-12-02T01:27:20Z",
+      "sonTarama": "2026-12-14T22:48:24Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kedilerde-idrar-tikanikligi": {
-      "t": "2026-12-09T16:21:38.153Z",
+      "t": "2026-12-17T09:37:48.925Z",
       "denetlenen": "https://animare.vet/tr/blog/kedilerde-idrar-tikanikligi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -573,7 +573,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/farmina-nd-mama-rehberi": {
-      "t": "2026-12-09T16:21:43.636Z",
+      "t": "2026-12-17T09:37:56.433Z",
       "denetlenen": "https://animare.vet/tr/blog/farmina-nd-mama-rehberi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -582,11 +582,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/tr/blog/farmina-nd-mama-rehberi/",
       "canonicalSayfa": "https://animare.vet/tr/blog/farmina-nd-mama-rehberi/",
-      "sonTarama": "2026-10-25T12:54:04Z",
+      "sonTarama": "2026-12-15T03:13:37Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/zehirli-yiyecekler-ve-bitkiler": {
-      "t": "2026-12-09T16:21:53.244Z",
+      "t": "2026-12-17T09:38:04.561Z",
       "denetlenen": "https://animare.vet/tr/blog/zehirli-yiyecekler-ve-bitkiler/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -599,7 +599,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/toxic-foods-and-plants-for-pets": {
-      "t": "2026-12-09T16:21:53.099Z",
+      "t": "2026-12-17T09:38:03.728Z",
       "denetlenen": "https://animare.vet/en/blog/toxic-foods-and-plants-for-pets/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -612,7 +612,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/cat-urinary-blockage": {
-      "t": "2026-12-09T16:21:45.212Z",
+      "t": "2026-12-17T09:37:56.910Z",
       "denetlenen": "https://animare.vet/en/blog/cat-urinary-blockage/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -625,7 +625,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kedi-kopek-otitis-eksterna": {
-      "t": "2026-12-09T16:21:44.815Z",
+      "t": "2026-12-17T09:37:56.528Z",
       "denetlenen": "https://animare.vet/tr/blog/kedi-kopek-otitis-eksterna/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -638,7 +638,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kopeklerde-leishmaniasis": {
-      "t": "2026-12-09T16:21:58.017Z",
+      "t": "2026-12-17T09:38:10.981Z",
       "denetlenen": "https://animare.vet/tr/blog/kopeklerde-leishmaniasis/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -651,7 +651,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/otitis-externa-cats-dogs": {
-      "t": "2026-12-09T16:21:51.119Z",
+      "t": "2026-12-17T09:38:04.083Z",
       "denetlenen": "https://animare.vet/en/blog/otitis-externa-cats-dogs/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -664,7 +664,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/leishmaniasis-in-dogs": {
-      "t": "2026-12-09T16:22:04.861Z",
+      "t": "2026-12-17T09:38:18.645Z",
       "denetlenen": "https://animare.vet/en/blog/leishmaniasis-in-dogs/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -677,7 +677,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kopeklerde-kene-hastaliklari": {
-      "t": "2026-12-09T16:22:12.757Z",
+      "t": "2026-12-17T09:38:26.283Z",
       "denetlenen": "https://animare.vet/tr/blog/kopeklerde-kene-hastaliklari/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -690,7 +690,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/tick-borne-diseases-in-dogs": {
-      "t": "2026-12-09T16:22:20.578Z",
+      "t": "2026-12-17T09:38:33.536Z",
       "denetlenen": "https://animare.vet/en/blog/tick-borne-diseases-in-dogs/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -703,7 +703,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kedi-kopek-kisirlastirma": {
-      "t": "2026-12-09T16:22:02.031Z",
+      "t": "2026-12-17T09:38:11.782Z",
       "denetlenen": "https://animare.vet/tr/blog/kedi-kopek-kisirlastirma/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -716,7 +716,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/spaying-neutering-cats-dogs": {
-      "t": "2026-12-09T16:22:01.760Z",
+      "t": "2026-12-17T09:38:11.505Z",
       "denetlenen": "https://animare.vet/en/blog/spaying-neutering-cats-dogs/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -729,7 +729,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kedilerde-kronik-bobrek-hastaligi": {
-      "t": "2026-12-09T16:22:11.069Z",
+      "t": "2026-12-17T09:38:19.219Z",
       "denetlenen": "https://animare.vet/tr/blog/kedilerde-kronik-bobrek-hastaligi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -742,7 +742,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/chronic-kidney-disease-in-cats": {
-      "t": "2026-12-09T16:22:12.441Z",
+      "t": "2026-12-17T09:38:19.005Z",
       "denetlenen": "https://animare.vet/en/blog/chronic-kidney-disease-in-cats/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -755,7 +755,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kedi-kopek-mama-cesitleri": {
-      "t": "2026-12-09T16:22:19.242Z",
+      "t": "2026-12-17T09:38:26.461Z",
       "denetlenen": "https://animare.vet/tr/blog/kedi-kopek-mama-cesitleri/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -764,11 +764,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/tr/blog/kedi-kopek-mama-cesitleri/",
       "canonicalSayfa": "https://animare.vet/tr/blog/kedi-kopek-mama-cesitleri/",
-      "sonTarama": "2026-10-17T13:04:46Z",
+      "sonTarama": "2026-12-16T22:58:47Z",
       "httpKod": 200
     },
     "https://animare.vet/en/blog/cat-and-dog-food-range": {
-      "t": "2026-12-09T16:22:26.149Z",
+      "t": "2026-12-17T09:38:34.528Z",
       "denetlenen": "https://animare.vet/en/blog/cat-and-dog-food-range/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -781,7 +781,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/choosing-a-vet-clinic-cyprus": {
-      "t": "2026-12-09T16:22:18.585Z",
+      "t": "2026-12-17T09:38:26.677Z",
       "denetlenen": "https://animare.vet/en/blog/choosing-a-vet-clinic-cyprus/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -790,11 +790,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/blog/choosing-a-vet-clinic-cyprus/",
       "canonicalSayfa": "https://animare.vet/en/blog/choosing-a-vet-clinic-cyprus/",
-      "sonTarama": "2026-11-30T18:28:54Z",
+      "sonTarama": "2026-12-14T00:55:14Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kibris-veteriner-klinigi-secimi": {
-      "t": "2026-12-09T16:22:33.152Z",
+      "t": "2026-12-17T09:38:40.868Z",
       "denetlenen": "https://animare.vet/tr/blog/kibris-veteriner-klinigi-secimi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -807,7 +807,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/blood-tests-for-cats-and-dogs": {
-      "t": "2026-12-09T16:23:33.604Z",
+      "t": "2026-12-17T09:39:40.937Z",
       "denetlenen": "https://animare.vet/en/blog/blood-tests-for-cats-and-dogs/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -820,7 +820,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kan-tahlili-neden-gerekli": {
-      "t": "2026-12-09T16:23:26.167Z",
+      "t": "2026-12-17T09:39:33.130Z",
       "denetlenen": "https://animare.vet/tr/blog/kan-tahlili-neden-gerekli/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -833,7 +833,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/topallama-rontgen-ne-zaman": {
-      "t": "2026-12-09T16:23:29.277Z",
+      "t": "2026-12-17T09:39:40.838Z",
       "denetlenen": "https://animare.vet/tr/blog/topallama-rontgen-ne-zaman/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -846,7 +846,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/limping-in-dogs-and-cats": {
-      "t": "2026-12-09T16:23:26.183Z",
+      "t": "2026-12-17T09:39:33.443Z",
       "denetlenen": "https://animare.vet/en/blog/limping-in-dogs-and-cats/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -859,7 +859,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/nd-quinoa-neutered-dog-food": {
-      "t": "2026-12-09T16:20:19.803Z",
+      "t": "2026-12-17T09:36:33.718Z",
       "denetlenen": "https://animare.vet/en/blog/nd-quinoa-neutered-dog-food/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -868,11 +868,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/blog/nd-quinoa-neutered-dog-food/",
       "canonicalSayfa": "https://animare.vet/en/blog/nd-quinoa-neutered-dog-food/",
-      "sonTarama": "2026-10-10T07:16:05Z",
+      "sonTarama": "2026-12-10T11:06:09Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/nd-quinoa-neutered-kopek-mamasi": {
-      "t": "2026-12-09T16:20:19.076Z",
+      "t": "2026-12-17T09:36:33.811Z",
       "denetlenen": "https://animare.vet/tr/blog/nd-quinoa-neutered-kopek-mamasi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -885,7 +885,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/nd-prime-tahilsiz-mama": {
-      "t": "2026-12-09T16:23:11.683Z",
+      "t": "2026-12-17T09:39:25.647Z",
       "denetlenen": "https://animare.vet/tr/blog/nd-prime-tahilsiz-mama/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -898,7 +898,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/nd-prime-grain-free-pet-food": {
-      "t": "2026-12-09T16:23:33.616Z",
+      "t": "2026-12-17T09:39:40.672Z",
       "denetlenen": "https://animare.vet/en/blog/nd-prime-grain-free-pet-food/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -907,7 +907,7 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/blog/nd-prime-grain-free-pet-food/",
       "canonicalSayfa": "https://animare.vet/en/blog/nd-prime-grain-free-pet-food/",
-      "sonTarama": "2026-10-10T02:43:13Z",
+      "sonTarama": "2026-12-11T02:09:16Z",
       "httpKod": 200
     },
     "https://animare.vet/en/blog/nd-ancestral-grain-pet-food": {
@@ -963,7 +963,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/nd-tropical-meyveli-mama": {
-      "t": "2026-12-09T16:23:03.790Z",
+      "t": "2026-12-17T09:39:10.785Z",
       "denetlenen": "https://animare.vet/tr/blog/nd-tropical-meyveli-mama/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -976,7 +976,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/nd-tropical-pet-food": {
-      "t": "2026-12-09T16:23:18.730Z",
+      "t": "2026-12-17T09:39:26.078Z",
       "denetlenen": "https://animare.vet/en/blog/nd-tropical-pet-food/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1015,7 +1015,7 @@
       "httpKod": 523
     },
     "https://animare.vet/tr/blog/nd-ocean-balikli-mama": {
-      "t": "2026-12-09T16:23:22.457Z",
+      "t": "2026-12-17T09:39:33.242Z",
       "denetlenen": "https://animare.vet/tr/blog/nd-ocean-balikli-mama/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1028,7 +1028,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/nd-ocean-fish-pet-food": {
-      "t": "2026-12-09T16:23:19.280Z",
+      "t": "2026-12-17T09:39:25.901Z",
       "denetlenen": "https://animare.vet/en/blog/nd-ocean-fish-pet-food/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1037,11 +1037,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://animare.vet/en/blog/nd-ocean-fish-pet-food/",
       "canonicalSayfa": "https://animare.vet/en/blog/nd-ocean-fish-pet-food/",
-      "sonTarama": "2026-10-15T00:18:03Z",
+      "sonTarama": "2026-12-14T17:07:56Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/mesane-tasi-sistotomi": {
-      "t": "2026-12-09T16:23:04.108Z",
+      "t": "2026-12-17T09:39:18.459Z",
       "denetlenen": "https://animare.vet/tr/blog/mesane-tasi-sistotomi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1054,7 +1054,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/bladder-stones-cystotomy": {
-      "t": "2026-12-09T16:23:03.782Z",
+      "t": "2026-12-17T09:39:11.049Z",
       "denetlenen": "https://animare.vet/en/blog/bladder-stones-cystotomy/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1067,7 +1067,7 @@
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kedi-kopek-kusma-ishal": {
-      "t": "2026-12-09T16:23:11.225Z",
+      "t": "2026-12-17T09:39:18.649Z",
       "denetlenen": "https://animare.vet/tr/blog/kedi-kopek-kusma-ishal/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1080,7 +1080,7 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/vomiting-diarrhoea-cats-dogs": {
-      "t": "2026-12-09T16:23:11.203Z",
+      "t": "2026-12-17T09:39:18.000Z",
       "denetlenen": "https://animare.vet/en/blog/vomiting-diarrhoea-cats-dogs/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1147,7 +1147,7 @@
   },
   "magusapsikoloji": {
     "https://magusapsikoloji.com/en/about.html": {
-      "t": "2026-12-09T16:27:32.071Z",
+      "t": "2026-12-17T09:43:34.362Z",
       "denetlenen": "https://magusapsikoloji.com/en/about.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1160,7 +1160,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/brain-body-connection.html": {
-      "t": "2026-12-09T16:24:01.001Z",
+      "t": "2026-12-17T09:40:09.938Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/brain-body-connection.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1173,7 +1173,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/before-starting-therapy.html": {
-      "t": "2026-12-09T16:24:15.860Z",
+      "t": "2026-12-17T09:40:24.341Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/before-starting-therapy.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1182,11 +1182,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/blog/before-starting-therapy.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/blog/before-starting-therapy.html",
-      "sonTarama": "2026-11-19T17:55:03Z",
+      "sonTarama": "2026-12-13T10:16:06Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/burnout-syndrome.html": {
-      "t": "2026-12-09T16:24:08.022Z",
+      "t": "2026-12-17T09:40:17.103Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/burnout-syndrome.html",
       "verdict": "NEUTRAL",
       "durum": "Crawled - currently not indexed",
@@ -1212,7 +1212,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/coping-with-exam-anxiety.html": {
-      "t": "2026-12-09T16:24:15.023Z",
+      "t": "2026-12-17T09:40:24.266Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/coping-with-exam-anxiety.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1238,7 +1238,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/find-psychologist-north-cyprus.html": {
-      "t": "2026-12-09T16:24:15.009Z",
+      "t": "2026-12-17T09:40:17.189Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/find-psychologist-north-cyprus.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1247,11 +1247,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/blog/find-psychologist-north-cyprus.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/blog/find-psychologist-north-cyprus.html",
-      "sonTarama": "2026-11-12T22:31:46Z",
+      "sonTarama": "2026-12-15T15:10:23Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog": {
-      "t": "2026-12-09T16:24:23.152Z",
+      "t": "2026-12-17T09:40:32.327Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1260,11 +1260,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/blog/",
       "canonicalSayfa": "https://magusapsikoloji.com/en/blog/",
-      "sonTarama": "2026-11-27T02:28:26Z",
+      "sonTarama": "2026-12-13T15:04:00Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/mental-health-international-students-famagusta.html": {
-      "t": "2026-12-09T16:24:31.129Z",
+      "t": "2026-12-17T09:40:38.794Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/mental-health-international-students-famagusta.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1277,7 +1277,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/is-online-therapy-effective.html": {
-      "t": "2026-12-09T16:24:23.208Z",
+      "t": "2026-12-17T09:40:31.579Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/is-online-therapy-effective.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1290,7 +1290,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/online-therapy-north-cyprus.html": {
-      "t": "2026-12-09T16:24:22.945Z",
+      "t": "2026-12-17T09:40:24.446Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/online-therapy-north-cyprus.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1303,7 +1303,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/panic-attack-symptoms.html": {
-      "t": "2026-12-09T16:24:37.190Z",
+      "t": "2026-12-17T09:40:39.590Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/panic-attack-symptoms.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1312,11 +1312,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/blog/panic-attack-symptoms.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/blog/panic-attack-symptoms.html",
-      "sonTarama": "2026-11-19T04:25:40Z",
+      "sonTarama": "2026-12-14T04:36:31Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/psychological-support-north-cyprus.html": {
-      "t": "2026-12-09T16:24:30.134Z",
+      "t": "2026-12-17T09:40:31.640Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/psychological-support-north-cyprus.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1329,7 +1329,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/psychologist-or-psychiatrist.html": {
-      "t": "2026-12-09T16:24:38.243Z",
+      "t": "2026-12-17T09:40:46.066Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/psychologist-or-psychiatrist.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1342,7 +1342,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/school-refusal-in-children.html": {
-      "t": "2026-12-09T16:24:31.236Z",
+      "t": "2026-12-17T09:40:38.841Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/school-refusal-in-children.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1355,7 +1355,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/what-is-adhd-symptoms-in-children.html": {
-      "t": "2026-12-09T16:24:44.774Z",
+      "t": "2026-12-17T09:40:53.206Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/what-is-adhd-symptoms-in-children.html",
       "verdict": "NEUTRAL",
       "durum": "Crawled - currently not indexed",
@@ -1368,7 +1368,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/university-students-north-cyprus-psychological-support.html": {
-      "t": "2026-12-09T16:24:38.135Z",
+      "t": "2026-12-17T09:40:45.990Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/university-students-north-cyprus-psychological-support.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1381,7 +1381,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/what-is-depression.html": {
-      "t": "2026-12-09T16:24:44.211Z",
+      "t": "2026-12-17T09:40:46.716Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/what-is-depression.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1394,7 +1394,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/what-is-anxiety.html": {
-      "t": "2026-12-09T16:24:44.863Z",
+      "t": "2026-12-17T09:40:53.255Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/what-is-anxiety.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1407,7 +1407,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/what-is-anxiety-disorder.html": {
-      "t": "2026-12-09T16:24:51.238Z",
+      "t": "2026-12-17T09:40:53.897Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/what-is-anxiety-disorder.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1416,11 +1416,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/blog/what-is-anxiety-disorder.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/blog/what-is-anxiety-disorder.html",
-      "sonTarama": "2026-11-20T03:53:29Z",
+      "sonTarama": "2026-12-16T07:39:23Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/faq.html": {
-      "t": "2026-12-09T16:24:51.833Z",
+      "t": "2026-12-17T09:41:00.427Z",
       "denetlenen": "https://magusapsikoloji.com/en/faq.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1433,7 +1433,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/contact.html": {
-      "t": "2026-12-09T16:24:59.867Z",
+      "t": "2026-12-17T09:41:07.637Z",
       "denetlenen": "https://magusapsikoloji.com/en/contact.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1446,7 +1446,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/when-to-go-to-therapy.html": {
-      "t": "2026-12-09T16:24:52.304Z",
+      "t": "2026-12-17T09:41:00.449Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/when-to-go-to-therapy.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1455,11 +1455,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/blog/when-to-go-to-therapy.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/blog/when-to-go-to-therapy.html",
-      "sonTarama": "2026-11-22T22:50:30Z",
+      "sonTarama": "2026-12-14T11:34:29Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/our-approach.html": {
-      "t": "2026-12-09T16:24:59.578Z",
+      "t": "2026-12-17T09:41:00.519Z",
       "denetlenen": "https://magusapsikoloji.com/en/our-approach.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1472,7 +1472,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/kvkk.html": {
-      "t": "2026-12-09T16:25:02.577Z",
+      "t": "2026-12-17T09:41:07.792Z",
       "denetlenen": "https://magusapsikoloji.com/en/kvkk.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1485,7 +1485,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en": {
-      "t": "2026-12-09T16:25:07.279Z",
+      "t": "2026-12-17T09:41:15.667Z",
       "denetlenen": "https://magusapsikoloji.com/en/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1494,11 +1494,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/",
       "canonicalSayfa": "https://magusapsikoloji.com/en/",
-      "sonTarama": "2026-11-29T04:18:36Z",
+      "sonTarama": "2026-12-17T01:22:19Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/privacy.html": {
-      "t": "2026-12-09T16:25:15.336Z",
+      "t": "2026-12-17T09:41:15.005Z",
       "denetlenen": "https://magusapsikoloji.com/en/privacy.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1511,7 +1511,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/adolescent-psychology.html": {
-      "t": "2026-12-09T16:25:07.035Z",
+      "t": "2026-12-17T09:41:07.797Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/adolescent-psychology.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1524,7 +1524,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/act-therapy.html": {
-      "t": "2026-12-09T16:25:10.577Z",
+      "t": "2026-12-17T09:41:14.946Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/act-therapy.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1537,7 +1537,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/cbt-therapy.html": {
-      "t": "2026-12-09T16:25:17.302Z",
+      "t": "2026-12-17T09:41:22.206Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/cbt-therapy.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1550,7 +1550,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/adult-psychology.html": {
-      "t": "2026-12-09T16:25:16.962Z",
+      "t": "2026-12-17T09:41:22.158Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/adult-psychology.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1563,7 +1563,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/child-psychology.html": {
-      "t": "2026-12-09T16:25:23.441Z",
+      "t": "2026-12-17T09:41:22.874Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/child-psychology.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1572,7 +1572,7 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/services/child-psychology.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/services/child-psychology.html",
-      "sonTarama": "2026-11-18T16:16:33Z",
+      "sonTarama": "2026-12-13T11:10:38Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/family-therapy.html": {
@@ -1589,7 +1589,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services": {
-      "t": "2026-12-09T16:25:30.704Z",
+      "t": "2026-12-17T09:41:37.318Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1598,11 +1598,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/services/",
       "canonicalSayfa": "https://magusapsikoloji.com/en/services/",
-      "sonTarama": "2026-12-05T01:58:38Z",
+      "sonTarama": "2026-12-15T19:57:29Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/individual-therapy.html": {
-      "t": "2026-12-09T16:25:23.973Z",
+      "t": "2026-12-17T09:41:29.396Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/individual-therapy.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1615,7 +1615,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/motivational-interviewing.html": {
-      "t": "2026-12-09T16:25:32.082Z",
+      "t": "2026-12-17T09:41:36.607Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/motivational-interviewing.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1628,7 +1628,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/online-therapy.html": {
-      "t": "2026-12-09T16:25:23.922Z",
+      "t": "2026-12-17T09:41:29.349Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/online-therapy.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1637,11 +1637,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/services/online-therapy.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/services/online-therapy.html",
-      "sonTarama": "2026-11-09T16:47:05Z",
+      "sonTarama": "2026-12-13T20:56:18Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/psychodynamic-therapy.html": {
-      "t": "2026-12-09T16:25:30.497Z",
+      "t": "2026-12-17T09:41:30.069Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/psychodynamic-therapy.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1654,7 +1654,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/young-adult-psychology.html": {
-      "t": "2026-12-09T16:25:37.688Z",
+      "t": "2026-12-17T09:41:36.674Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/young-adult-psychology.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1667,7 +1667,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/student-counselling.html": {
-      "t": "2026-12-09T16:25:38.631Z",
+      "t": "2026-12-17T09:41:43.910Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/student-counselling.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1676,11 +1676,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/services/student-counselling.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/services/student-counselling.html",
-      "sonTarama": "2026-12-02T21:34:12Z",
+      "sonTarama": "2026-12-14T05:51:32Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/therapy-process.html": {
-      "t": "2026-12-09T16:25:44.697Z",
+      "t": "2026-12-17T09:41:44.433Z",
       "denetlenen": "https://magusapsikoloji.com/en/therapy-process.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1706,7 +1706,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/anksiyete-nedir.html": {
-      "t": "2026-12-09T16:25:38.713Z",
+      "t": "2026-12-17T09:41:43.899Z",
       "denetlenen": "https://magusapsikoloji.com/blog/anksiyete-nedir.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1719,7 +1719,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/beyin-beden.html": {
-      "t": "2026-12-09T16:25:52.906Z",
+      "t": "2026-12-17T09:41:58.356Z",
       "denetlenen": "https://magusapsikoloji.com/blog/beyin-beden.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1745,10 +1745,10 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/dehb-belirtileri-cocuk.html": {
-      "t": "2026-12-09T16:25:45.212Z",
+      "t": "2026-12-17T09:41:51.173Z",
       "denetlenen": "https://magusapsikoloji.com/blog/dehb-belirtileri-cocuk.html",
-      "verdict": "PASS",
-      "durum": "Submitted and indexed",
+      "verdict": "NEUTRAL",
+      "durum": "Crawled - currently not indexed",
       "robots": "ALLOWED",
       "indeksleme": "INDEXING_ALLOWED",
       "getirme": "SUCCESSFUL",
@@ -1758,7 +1758,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/depresyon-nedir.html": {
-      "t": "2026-12-09T16:25:45.289Z",
+      "t": "2026-12-17T09:41:51.159Z",
       "denetlenen": "https://magusapsikoloji.com/blog/depresyon-nedir.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1767,11 +1767,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/blog/depresyon-nedir.html",
       "canonicalSayfa": "https://magusapsikoloji.com/blog/depresyon-nedir.html",
-      "sonTarama": "2026-11-26T19:00:14Z",
+      "sonTarama": "2026-12-13T05:04:02Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/kaygi-bozuklugu-nedir.html": {
-      "t": "2026-12-09T16:26:00.186Z",
+      "t": "2026-12-17T09:42:05.580Z",
       "denetlenen": "https://magusapsikoloji.com/blog/kaygi-bozuklugu-nedir.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1797,7 +1797,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/kuzey-kibris-online-terapi.html": {
-      "t": "2026-12-09T16:25:52.306Z",
+      "t": "2026-12-17T09:41:51.635Z",
       "denetlenen": "https://magusapsikoloji.com/blog/kuzey-kibris-online-terapi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1810,7 +1810,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/kuzey-kibris-psikolog-bulma.html": {
-      "t": "2026-12-09T16:25:54.234Z",
+      "t": "2026-12-17T09:41:58.371Z",
       "denetlenen": "https://magusapsikoloji.com/blog/kuzey-kibris-psikolog-bulma.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1836,7 +1836,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/kuzey-kibris-psikolojik-destek.html": {
-      "t": "2026-12-09T16:25:59.959Z",
+      "t": "2026-12-17T09:41:58.816Z",
       "denetlenen": "https://magusapsikoloji.com/blog/kuzey-kibris-psikolojik-destek.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1845,11 +1845,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/blog/kuzey-kibris-psikolojik-destek.html",
       "canonicalSayfa": "https://magusapsikoloji.com/blog/kuzey-kibris-psikolojik-destek.html",
-      "sonTarama": "2026-10-21T02:36:05Z",
+      "sonTarama": "2026-12-13T18:36:30Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/okul-fobisi-cocuk.html": {
-      "t": "2026-12-09T16:26:14.065Z",
+      "t": "2026-12-17T09:42:13.427Z",
       "denetlenen": "https://magusapsikoloji.com/blog/okul-fobisi-cocuk.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1862,7 +1862,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/online-terapi-etkili-mi.html": {
-      "t": "2026-12-09T16:26:07.052Z",
+      "t": "2026-12-17T09:42:06.073Z",
       "denetlenen": "https://magusapsikoloji.com/blog/online-terapi-etkili-mi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1875,7 +1875,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/panik-atak-belirtileri.html": {
-      "t": "2026-12-09T16:26:01.429Z",
+      "t": "2026-12-17T09:42:05.564Z",
       "denetlenen": "https://magusapsikoloji.com/blog/panik-atak-belirtileri.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1888,7 +1888,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/psikolog-mu-psikiyatrist-mi.html": {
-      "t": "2026-12-09T16:26:15.269Z",
+      "t": "2026-12-17T09:42:20.122Z",
       "denetlenen": "https://magusapsikoloji.com/blog/psikolog-mu-psikiyatrist-mi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1901,7 +1901,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/sinav-kaygisiyla-bas-etme.html": {
-      "t": "2026-12-09T16:26:08.255Z",
+      "t": "2026-12-17T09:42:12.789Z",
       "denetlenen": "https://magusapsikoloji.com/blog/sinav-kaygisiyla-bas-etme.html",
       "verdict": "NEUTRAL",
       "durum": "Crawled - currently not indexed",
@@ -1914,7 +1914,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/terapiye-baslamadan-once.html": {
-      "t": "2026-12-09T16:26:08.382Z",
+      "t": "2026-12-17T09:42:13.551Z",
       "denetlenen": "https://magusapsikoloji.com/blog/terapiye-baslamadan-once.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1927,7 +1927,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/terapiye-ne-zaman-gidilmeli.html": {
-      "t": "2026-12-09T16:26:21.858Z",
+      "t": "2026-12-17T09:42:27.306Z",
       "denetlenen": "https://magusapsikoloji.com/blog/terapiye-ne-zaman-gidilmeli.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1940,7 +1940,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/tukenmislik-sendromu.html": {
-      "t": "2026-12-09T16:26:15.430Z",
+      "t": "2026-12-17T09:42:20.654Z",
       "denetlenen": "https://magusapsikoloji.com/blog/tukenmislik-sendromu.html",
       "verdict": "NEUTRAL",
       "durum": "Crawled - currently not indexed",
@@ -1953,7 +1953,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/universite-ogrencileri-psikolojik-destek.html": {
-      "t": "2026-12-09T16:26:21.066Z",
+      "t": "2026-12-17T09:42:20.790Z",
       "denetlenen": "https://magusapsikoloji.com/blog/universite-ogrencileri-psikolojik-destek.html",
       "verdict": "NEUTRAL",
       "durum": "Crawled - currently not indexed",
@@ -1966,7 +1966,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hakkimizda.html": {
-      "t": "2026-12-09T16:26:28.107Z",
+      "t": "2026-12-17T09:42:28.037Z",
       "denetlenen": "https://magusapsikoloji.com/hakkimizda.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1979,7 +1979,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/felsefemiz.html": {
-      "t": "2026-12-09T16:26:22.006Z",
+      "t": "2026-12-17T09:42:27.861Z",
       "denetlenen": "https://magusapsikoloji.com/felsefemiz.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -1992,7 +1992,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/gizlilik.html": {
-      "t": "2026-12-09T16:26:29.026Z",
+      "t": "2026-12-17T09:42:35.118Z",
       "denetlenen": "https://magusapsikoloji.com/gizlilik.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2018,7 +2018,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/act-terapisi.html": {
-      "t": "2026-12-09T16:26:35.110Z",
+      "t": "2026-12-17T09:42:34.640Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/act-terapisi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2027,11 +2027,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/hizmetler/act-terapisi.html",
       "canonicalSayfa": "https://magusapsikoloji.com/hizmetler/act-terapisi.html",
-      "sonTarama": "2026-11-18T22:51:55Z",
+      "sonTarama": "2026-12-13T22:40:11Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/bdt-terapisi.html": {
-      "t": "2026-12-09T16:26:28.427Z",
+      "t": "2026-12-17T09:42:34.572Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/bdt-terapisi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2044,7 +2044,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/cocuk-psikolojisi.html": {
-      "t": "2026-12-09T16:26:35.692Z",
+      "t": "2026-12-17T09:42:41.935Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/cocuk-psikolojisi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2057,7 +2057,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/bireysel-terapi.html": {
-      "t": "2026-12-09T16:26:42.158Z",
+      "t": "2026-12-17T09:42:42.337Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/bireysel-terapi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2070,7 +2070,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/ergen-psikolojisi.html": {
-      "t": "2026-12-09T16:26:35.444Z",
+      "t": "2026-12-17T09:42:41.776Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/ergen-psikolojisi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2083,7 +2083,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/genc-yetiskinlik.html": {
-      "t": "2026-12-09T16:26:43.498Z",
+      "t": "2026-12-17T09:42:49.106Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/genc-yetiskinlik.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2096,7 +2096,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/motivasyonel-gorusme.html": {
-      "t": "2026-12-09T16:26:49.174Z",
+      "t": "2026-12-17T09:42:49.524Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/motivasyonel-gorusme.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2109,7 +2109,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler": {
-      "t": "2026-12-09T16:26:56.856Z",
+      "t": "2026-12-17T09:43:04.262Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2118,11 +2118,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/hizmetler/",
       "canonicalSayfa": "https://magusapsikoloji.com/hizmetler/",
-      "sonTarama": "2026-12-02T13:35:14Z",
+      "sonTarama": "2026-12-15T01:21:05Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/ogrenci-danismanlik.html": {
-      "t": "2026-12-09T16:26:42.251Z",
+      "t": "2026-12-17T09:42:48.983Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/ogrenci-danismanlik.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2135,7 +2135,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/psikodinamik-terapi.html": {
-      "t": "2026-12-09T16:26:50.070Z",
+      "t": "2026-12-17T09:42:56.299Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/psikodinamik-terapi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2148,7 +2148,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/online-terapi.html": {
-      "t": "2026-12-09T16:26:57.155Z",
+      "t": "2026-12-17T09:43:03.495Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/online-terapi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2161,7 +2161,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/iletisim.html": {
-      "t": "2026-12-09T16:26:56.528Z",
+      "t": "2026-12-17T09:42:56.661Z",
       "denetlenen": "https://magusapsikoloji.com/iletisim.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2170,11 +2170,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/iletisim.html",
       "canonicalSayfa": "https://magusapsikoloji.com/iletisim.html",
-      "sonTarama": "2026-12-01T18:18:01Z",
+      "sonTarama": "2026-12-13T02:34:00Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/yetiskin-psikolojisi.html": {
-      "t": "2026-12-09T16:26:49.505Z",
+      "t": "2026-12-17T09:42:56.203Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/yetiskin-psikolojisi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2183,11 +2183,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/hizmetler/yetiskin-psikolojisi.html",
       "canonicalSayfa": "https://magusapsikoloji.com/hizmetler/yetiskin-psikolojisi.html",
-      "sonTarama": "2026-11-02T00:24:12Z",
+      "sonTarama": "2026-12-14T19:39:58Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/": {
-      "t": "2026-12-09T16:27:04.129Z",
+      "t": "2026-12-17T09:43:10.708Z",
       "denetlenen": "https://magusapsikoloji.com/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2200,7 +2200,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/sss.html": {
-      "t": "2026-12-09T16:27:03.909Z",
+      "t": "2026-12-17T09:43:05.368Z",
       "denetlenen": "https://magusapsikoloji.com/sss.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2213,7 +2213,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/terapi-sureci.html": {
-      "t": "2026-12-09T16:27:04.264Z",
+      "t": "2026-12-17T09:43:12.884Z",
       "denetlenen": "https://magusapsikoloji.com/terapi-sureci.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2226,7 +2226,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/kvkk.html": {
-      "t": "2026-12-09T16:27:10.899Z",
+      "t": "2026-12-17T09:43:12.546Z",
       "denetlenen": "https://magusapsikoloji.com/kvkk.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2239,7 +2239,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/child-psychologist.html": {
-      "t": "2026-12-09T16:27:12.254Z",
+      "t": "2026-12-17T09:43:19.763Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/child-psychologist.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2248,11 +2248,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/blog/child-psychologist.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/blog/child-psychologist.html",
-      "sonTarama": "2026-09-26T06:38:23Z",
+      "sonTarama": "2026-12-11T16:35:15Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/neuropsychological-assessment.html": {
-      "t": "2026-12-09T16:27:11.973Z",
+      "t": "2026-12-17T09:43:17.848Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/neuropsychological-assessment.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2265,7 +2265,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/cocuk-psikologu-magusa.html": {
-      "t": "2026-12-09T16:27:24.990Z",
+      "t": "2026-12-17T09:43:27.227Z",
       "denetlenen": "https://magusapsikoloji.com/blog/cocuk-psikologu-magusa.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2278,7 +2278,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/noropsikolojik-degerlendirme-magusa.html": {
-      "t": "2026-12-09T16:27:17.984Z",
+      "t": "2026-12-17T09:43:20.018Z",
       "denetlenen": "https://magusapsikoloji.com/blog/noropsikolojik-degerlendirme-magusa.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2291,7 +2291,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/ebeveyn-danismanligi-magusa.html": {
-      "t": "2026-12-09T16:27:19.212Z",
+      "t": "2026-12-17T09:43:25.009Z",
       "denetlenen": "https://magusapsikoloji.com/blog/ebeveyn-danismanligi-magusa.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2300,11 +2300,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/blog/ebeveyn-danismanligi-magusa.html",
       "canonicalSayfa": "https://magusapsikoloji.com/blog/ebeveyn-danismanligi-magusa.html",
-      "sonTarama": "2026-09-24T08:48:23Z",
+      "sonTarama": "2026-12-11T13:46:29Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/parent-counselling.html": {
-      "t": "2026-12-09T16:27:19.273Z",
+      "t": "2026-12-17T09:43:27.038Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/parent-counselling.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2317,7 +2317,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/therapy-language-turkish-english.html": {
-      "t": "2026-12-09T16:27:26.228Z",
+      "t": "2026-12-17T09:43:31.617Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/therapy-language-turkish-english.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2330,7 +2330,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/terapi-dili-turkce-ingilizce.html": {
-      "t": "2026-12-09T16:27:26.325Z",
+      "t": "2026-12-17T09:43:33.651Z",
       "denetlenen": "https://magusapsikoloji.com/blog/terapi-dili-turkce-ingilizce.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2339,7 +2339,7 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/blog/terapi-dili-turkce-ingilizce.html",
       "canonicalSayfa": "https://magusapsikoloji.com/blog/terapi-dili-turkce-ingilizce.html",
-      "sonTarama": "2026-09-27T04:18:09Z",
+      "sonTarama": "2026-12-11T19:05:17Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/aile-terapisi-magusa.html": {
@@ -2473,7 +2473,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/learning-difficulties-in-children.html": {
-      "t": "2026-12-09T16:23:54.257Z",
+      "t": "2026-12-17T09:40:02.648Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/learning-difficulties-in-children.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2482,11 +2482,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/blog/learning-difficulties-in-children.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/blog/learning-difficulties-in-children.html",
-      "sonTarama": "2026-10-19T13:25:52Z",
+      "sonTarama": "2026-12-11T21:35:14Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/anxiety-and-separation-anxiety-in-children.html": {
-      "t": "2026-12-09T16:23:59.881Z",
+      "t": "2026-12-17T09:40:02.733Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/anxiety-and-separation-anxiety-in-children.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2499,7 +2499,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/tantrums-and-anger-in-children.html": {
-      "t": "2026-12-09T16:23:45.971Z",
+      "t": "2026-12-17T09:39:48.335Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/tantrums-and-anger-in-children.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2512,7 +2512,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/cocuklarda-kaygi-ayrilik-kaygisi.html": {
-      "t": "2026-12-09T16:24:00.930Z",
+      "t": "2026-12-17T09:40:09.851Z",
       "denetlenen": "https://magusapsikoloji.com/blog/cocuklarda-kaygi-ayrilik-kaygisi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2525,10 +2525,10 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/ogrenme-guclugu-belirtileri.html": {
-      "t": "2026-12-09T16:24:07.987Z",
+      "t": "2026-12-17T09:40:17.061Z",
       "denetlenen": "https://magusapsikoloji.com/blog/ogrenme-guclugu-belirtileri.html",
       "verdict": "NEUTRAL",
-      "durum": "Discovered - currently not indexed",
+      "durum": "URL is unknown to Google",
       "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
       "indeksleme": "INDEXING_STATE_UNSPECIFIED",
       "getirme": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2538,7 +2538,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/cocuklarda-ofke-nobetleri.html": {
-      "t": "2026-12-09T16:24:07.915Z",
+      "t": "2026-12-17T09:40:09.990Z",
       "denetlenen": "https://magusapsikoloji.com/blog/cocuklarda-ofke-nobetleri.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2590,7 +2590,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/kaynaklar.html": {
-      "t": "2026-12-09T16:27:32.939Z",
+      "t": "2026-12-17T09:43:38.851Z",
       "denetlenen": "https://magusapsikoloji.com/kaynaklar.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2603,7 +2603,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/sources.html": {
-      "t": "2026-12-09T16:27:40.992Z",
+      "t": "2026-12-17T09:43:45.443Z",
       "denetlenen": "https://magusapsikoloji.com/en/sources.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2612,11 +2612,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/en/sources.html",
       "canonicalSayfa": "https://magusapsikoloji.com/en/sources.html",
-      "sonTarama": "2026-11-20T08:57:33Z",
+      "sonTarama": "2026-12-14T23:32:21Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/grup-calismalari.html": {
-      "t": "2026-12-09T16:23:54.398Z",
+      "t": "2026-12-17T09:40:02.739Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/grup-calismalari.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2629,7 +2629,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/group-work.html": {
-      "t": "2026-12-09T16:23:47.336Z",
+      "t": "2026-12-17T09:39:55.464Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/group-work.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2746,7 +2746,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/bilissel-davranisci-terapi-nedir.html": {
-      "t": "2026-12-09T16:23:52.559Z",
+      "t": "2026-12-17T09:39:55.550Z",
       "denetlenen": "https://magusapsikoloji.com/blog/bilissel-davranisci-terapi-nedir.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2759,7 +2759,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/what-is-cognitive-behavioural-therapy.html": {
-      "t": "2026-12-09T16:23:47.659Z",
+      "t": "2026-12-17T09:39:55.510Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/what-is-cognitive-behavioural-therapy.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2772,7 +2772,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/what-is-psychodynamic-psychotherapy.html": {
-      "t": "2026-12-09T16:23:40.796Z",
+      "t": "2026-12-17T09:39:48.331Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/what-is-psychodynamic-psychotherapy.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2785,7 +2785,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/psikodinamik-psikoterapi-nedir.html": {
-      "t": "2026-12-09T16:23:40.717Z",
+      "t": "2026-12-17T09:39:48.268Z",
       "denetlenen": "https://magusapsikoloji.com/blog/psikodinamik-psikoterapi-nedir.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2794,11 +2794,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/blog/psikodinamik-psikoterapi-nedir.html",
       "canonicalSayfa": "https://magusapsikoloji.com/blog/psikodinamik-psikoterapi-nedir.html",
-      "sonTarama": "2026-10-24T23:58:38Z",
+      "sonTarama": "2026-12-11T13:34:53Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/baglanma-nedir.html": {
-      "t": "2026-12-09T16:27:39.085Z",
+      "t": "2026-12-17T09:43:41.622Z",
       "denetlenen": "https://magusapsikoloji.com/blog/baglanma-nedir.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2807,11 +2807,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://magusapsikoloji.com/blog/baglanma-nedir.html",
       "canonicalSayfa": "https://magusapsikoloji.com/blog/baglanma-nedir.html",
-      "sonTarama": "2026-11-26T15:15:13Z",
+      "sonTarama": "2026-12-17T01:59:49Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/blog/what-is-attachment.html": {
-      "t": "2026-12-09T16:27:33.313Z",
+      "t": "2026-12-17T09:43:40.813Z",
       "denetlenen": "https://magusapsikoloji.com/en/blog/what-is-attachment.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2917,7 +2917,7 @@
   },
   "taxsi": {
     "https://thetaxsi.com/en": {
-      "t": "2026-12-09T16:27:48.457Z",
+      "t": "2026-12-17T09:43:53.165Z",
       "denetlenen": "https://thetaxsi.com/en/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2926,11 +2926,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/en/",
       "canonicalSayfa": "https://thetaxsi.com/en/",
-      "sonTarama": "2026-12-02T06:53:58Z",
+      "sonTarama": "2026-12-11T03:20:37Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/ru": {
-      "t": "2026-12-09T16:27:48.358Z",
+      "t": "2026-12-17T09:43:53.160Z",
       "denetlenen": "https://thetaxsi.com/ru/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2943,7 +2943,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr": {
-      "t": "2026-12-09T16:27:48.458Z",
+      "t": "2026-12-17T09:43:53.102Z",
       "denetlenen": "https://thetaxsi.com/tr/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2952,11 +2952,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/tr/",
       "canonicalSayfa": "https://thetaxsi.com/tr/",
-      "sonTarama": "2026-11-16T03:43:12Z",
+      "sonTarama": "2026-12-09T23:10:47Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/en/book": {
-      "t": "2026-12-09T16:27:55.721Z",
+      "t": "2026-12-17T09:44:01.174Z",
       "denetlenen": "https://thetaxsi.com/en/book/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2969,7 +2969,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/rezervasyon": {
-      "t": "2026-12-09T16:27:55.636Z",
+      "t": "2026-12-17T09:44:00.490Z",
       "denetlenen": "https://thetaxsi.com/tr/rezervasyon/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2982,7 +2982,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/bronirovanie": {
-      "t": "2026-12-09T16:27:55.649Z",
+      "t": "2026-12-17T09:44:01.169Z",
       "denetlenen": "https://thetaxsi.com/ru/bronirovanie/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2995,7 +2995,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes": {
-      "t": "2026-12-09T16:28:03.049Z",
+      "t": "2026-12-17T09:44:07.907Z",
       "denetlenen": "https://thetaxsi.com/en/routes/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3008,7 +3008,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar": {
-      "t": "2026-12-09T16:28:03.315Z",
+      "t": "2026-12-17T09:44:08.549Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3021,7 +3021,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty": {
-      "t": "2026-12-09T16:28:03.393Z",
+      "t": "2026-12-17T09:44:07.988Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3034,7 +3034,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/blog": {
-      "t": "2026-12-09T16:28:10.648Z",
+      "t": "2026-12-17T09:44:15.398Z",
       "denetlenen": "https://thetaxsi.com/en/blog/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3047,7 +3047,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/blog": {
-      "t": "2026-12-09T16:28:10.415Z",
+      "t": "2026-12-17T09:44:15.892Z",
       "denetlenen": "https://thetaxsi.com/tr/blog/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3060,7 +3060,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/blog": {
-      "t": "2026-12-09T16:28:10.649Z",
+      "t": "2026-12-17T09:44:16.096Z",
       "denetlenen": "https://thetaxsi.com/ru/blog/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3073,7 +3073,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/about": {
-      "t": "2026-12-09T16:28:17.702Z",
+      "t": "2026-12-17T09:44:23.121Z",
       "denetlenen": "https://thetaxsi.com/en/about/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3086,7 +3086,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/hakkimizda": {
-      "t": "2026-12-09T16:28:17.982Z",
+      "t": "2026-12-17T09:44:23.709Z",
       "denetlenen": "https://thetaxsi.com/tr/hakkimizda/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3099,7 +3099,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/o-nas": {
-      "t": "2026-12-09T16:28:17.905Z",
+      "t": "2026-12-17T09:44:23.961Z",
       "denetlenen": "https://thetaxsi.com/ru/o-nas/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3112,7 +3112,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/contact": {
-      "t": "2026-12-09T16:28:25.652Z",
+      "t": "2026-12-17T09:44:31.396Z",
       "denetlenen": "https://thetaxsi.com/en/contact/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3125,7 +3125,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/iletisim": {
-      "t": "2026-12-09T16:28:25.493Z",
+      "t": "2026-12-17T09:44:31.245Z",
       "denetlenen": "https://thetaxsi.com/tr/iletisim/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3138,7 +3138,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/kontakty": {
-      "t": "2026-12-09T16:28:32.862Z",
+      "t": "2026-12-17T09:44:38.827Z",
       "denetlenen": "https://thetaxsi.com/ru/kontakty/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3151,7 +3151,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/faq": {
-      "t": "2026-12-09T16:28:32.758Z",
+      "t": "2026-12-17T09:44:39.227Z",
       "denetlenen": "https://thetaxsi.com/en/faq/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3164,7 +3164,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/sss": {
-      "t": "2026-12-09T16:28:25.117Z",
+      "t": "2026-12-17T09:44:30.551Z",
       "denetlenen": "https://thetaxsi.com/tr/sss/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3177,7 +3177,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/voprosy-i-otvety": {
-      "t": "2026-12-09T16:28:32.559Z",
+      "t": "2026-12-17T09:44:38.556Z",
       "denetlenen": "https://thetaxsi.com/ru/voprosy-i-otvety/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3190,7 +3190,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/privacy": {
-      "t": "2026-12-09T16:28:39.929Z",
+      "t": "2026-12-17T09:44:45.967Z",
       "denetlenen": "https://thetaxsi.com/en/privacy/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3203,7 +3203,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/gizlilik-politikasi": {
-      "t": "2026-12-09T16:28:40.110Z",
+      "t": "2026-12-17T09:44:46.211Z",
       "denetlenen": "https://thetaxsi.com/tr/gizlilik-politikasi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3216,7 +3216,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/politika-konfidentsialnosti": {
-      "t": "2026-12-09T16:28:40.176Z",
+      "t": "2026-12-17T09:44:46.617Z",
       "denetlenen": "https://thetaxsi.com/ru/politika-konfidentsialnosti/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3225,11 +3225,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/ru/politika-konfidentsialnosti/",
       "canonicalSayfa": "https://thetaxsi.com/ru/politika-konfidentsialnosti/",
-      "sonTarama": "2026-11-06T05:39:36Z",
+      "sonTarama": "2026-12-13T15:01:10Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/en/terms": {
-      "t": "2026-12-09T16:28:47.493Z",
+      "t": "2026-12-17T09:44:54.651Z",
       "denetlenen": "https://thetaxsi.com/en/terms/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3242,7 +3242,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/kullanim-kosullari": {
-      "t": "2026-12-09T16:28:47.174Z",
+      "t": "2026-12-17T09:44:53.307Z",
       "denetlenen": "https://thetaxsi.com/tr/kullanim-kosullari/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3251,11 +3251,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/tr/kullanim-kosullari/",
       "canonicalSayfa": "https://thetaxsi.com/tr/kullanim-kosullari/",
-      "sonTarama": "2026-11-05T16:46:16Z",
+      "sonTarama": "2026-12-16T04:24:42Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/usloviya-ispolzovaniya": {
-      "t": "2026-12-09T16:28:56.281Z",
+      "t": "2026-12-17T09:45:02.137Z",
       "denetlenen": "https://thetaxsi.com/ru/usloviya-ispolzovaniya/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3264,11 +3264,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/ru/usloviya-ispolzovaniya/",
       "canonicalSayfa": "https://thetaxsi.com/ru/usloviya-ispolzovaniya/",
-      "sonTarama": "2026-11-07T16:49:47Z",
+      "sonTarama": "2026-12-13T23:03:13Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-nicosia": {
-      "t": "2026-12-09T16:28:47.428Z",
+      "t": "2026-12-17T09:44:54.237Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-nicosia/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3281,7 +3281,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-nikosiya": {
-      "t": "2026-12-09T16:28:54.851Z",
+      "t": "2026-12-17T09:45:01.410Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-nikosiya/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3294,7 +3294,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-lefkosa-transfer": {
-      "t": "2026-12-09T16:29:02.066Z",
+      "t": "2026-12-17T09:45:09.700Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-lefkosa-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3307,7 +3307,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-kyrenia": {
-      "t": "2026-12-09T16:29:02.059Z",
+      "t": "2026-12-17T09:45:09.503Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-kyrenia/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3320,7 +3320,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-girne-transfer": {
-      "t": "2026-12-09T16:28:55.256Z",
+      "t": "2026-12-17T09:45:01.650Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-girne-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3333,7 +3333,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-kireniya": {
-      "t": "2026-12-09T16:29:03.538Z",
+      "t": "2026-12-17T09:45:09.549Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-kireniya/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3346,7 +3346,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-kyrenia-hotels": {
-      "t": "2026-12-09T16:29:09.906Z",
+      "t": "2026-12-17T09:45:17.593Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-kyrenia-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3359,7 +3359,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-girne-otelleri-transfer": {
-      "t": "2026-12-09T16:29:09.380Z",
+      "t": "2026-12-17T09:45:16.934Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-girne-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3372,7 +3372,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-kirenii": {
-      "t": "2026-12-09T16:29:10.392Z",
+      "t": "2026-12-17T09:45:17.864Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-kirenii/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3385,7 +3385,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-famagusta": {
-      "t": "2026-12-09T16:29:24.262Z",
+      "t": "2026-12-17T09:45:33.008Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-famagusta/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3398,7 +3398,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-gazimagusa-transfer": {
-      "t": "2026-12-09T16:29:17.003Z",
+      "t": "2026-12-17T09:45:24.964Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-gazimagusa-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3411,7 +3411,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-famagusta": {
-      "t": "2026-12-09T16:29:17.677Z",
+      "t": "2026-12-17T09:45:25.313Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-famagusta/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3424,7 +3424,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-iskele-long-beach": {
-      "t": "2026-12-09T16:29:24.574Z",
+      "t": "2026-12-17T09:45:33.438Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-iskele-long-beach/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3437,7 +3437,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-iskele-long-beach-transfer": {
-      "t": "2026-12-09T16:29:17.139Z",
+      "t": "2026-12-17T09:45:25.011Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-iskele-long-beach-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3450,7 +3450,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-iskele-long-bich": {
-      "t": "2026-12-09T16:29:38.875Z",
+      "t": "2026-12-17T09:45:48.350Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-iskele-long-bich/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3463,7 +3463,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-bafra-hotels": {
-      "t": "2026-12-09T16:29:31.647Z",
+      "t": "2026-12-17T09:45:41.006Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-bafra-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3476,7 +3476,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-bafra-otelleri-transfer": {
-      "t": "2026-12-09T16:29:24.429Z",
+      "t": "2026-12-17T09:45:33.012Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-bafra-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3489,7 +3489,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-bafry": {
-      "t": "2026-12-09T16:29:39.406Z",
+      "t": "2026-12-17T09:45:48.636Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-bafry/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3502,7 +3502,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-guzelyurt": {
-      "t": "2026-12-09T16:29:31.848Z",
+      "t": "2026-12-17T09:45:40.934Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-guzelyurt/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3515,7 +3515,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-guzelyurt-transfer": {
-      "t": "2026-12-09T16:29:31.604Z",
+      "t": "2026-12-17T09:45:41.194Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-guzelyurt-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3524,11 +3524,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-guzelyurt-transfer/",
       "canonicalSayfa": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-guzelyurt-transfer/",
-      "sonTarama": "2026-11-17T18:56:23Z",
+      "sonTarama": "2026-12-17T04:49:06Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-gyuzelyurt": {
-      "t": "2026-12-09T16:29:39.114Z",
+      "t": "2026-12-17T09:45:48.447Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-gyuzelyurt/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3541,7 +3541,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-catalkoy-hotels": {
-      "t": "2026-12-09T16:29:46.091Z",
+      "t": "2026-12-17T09:45:55.918Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-catalkoy-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3550,11 +3550,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/en/routes/ercan-airport-to-catalkoy-hotels/",
       "canonicalSayfa": "https://thetaxsi.com/en/routes/ercan-airport-to-catalkoy-hotels/",
-      "sonTarama": "2026-11-19T15:00:32Z",
+      "sonTarama": "2026-12-01T21:22:56Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-catalkoy-otelleri-transfer": {
-      "t": "2026-12-09T16:29:53.387Z",
+      "t": "2026-12-17T09:46:04.068Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-catalkoy-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3567,7 +3567,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-chatalkoya": {
-      "t": "2026-12-09T16:29:46.745Z",
+      "t": "2026-12-17T09:45:56.083Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-chatalkoya/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3576,11 +3576,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-chatalkoya/",
       "canonicalSayfa": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-chatalkoya/",
-      "sonTarama": "2026-11-06T08:36:32Z",
+      "sonTarama": "2026-12-11T11:46:20Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-alsancak-hotels": {
-      "t": "2026-12-09T16:29:46.327Z",
+      "t": "2026-12-17T09:45:56.503Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-alsancak-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3593,7 +3593,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-alsancak-otelleri-transfer": {
-      "t": "2026-12-09T16:30:01.052Z",
+      "t": "2026-12-17T09:46:11.541Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-alsancak-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3606,7 +3606,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-alsandzhaka": {
-      "t": "2026-12-09T16:29:53.556Z",
+      "t": "2026-12-17T09:46:04.112Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-alsandzhaka/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3619,7 +3619,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-lapta": {
-      "t": "2026-12-09T16:30:08.446Z",
+      "t": "2026-12-17T09:46:19.945Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-lapta/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3632,7 +3632,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-lapta-transfer": {
-      "t": "2026-12-09T16:30:01.320Z",
+      "t": "2026-12-17T09:46:12.542Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-lapta-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3645,7 +3645,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-lapta": {
-      "t": "2026-12-09T16:29:53.583Z",
+      "t": "2026-12-17T09:46:04.548Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-lapta/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3654,11 +3654,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-lapta/",
       "canonicalSayfa": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-lapta/",
-      "sonTarama": "2026-11-06T17:06:25Z",
+      "sonTarama": "2026-12-12T19:02:25Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-karsiyaka": {
-      "t": "2026-12-09T16:30:08.235Z",
+      "t": "2026-12-17T09:46:20.072Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-karsiyaka/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3671,7 +3671,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-karsiyaka-transfer": {
-      "t": "2026-12-09T16:30:00.791Z",
+      "t": "2026-12-17T09:46:12.058Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-karsiyaka-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3684,7 +3684,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-karshiyaka": {
-      "t": "2026-12-09T16:30:15.746Z",
+      "t": "2026-12-17T09:46:28.875Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-karshiyaka/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3697,7 +3697,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-esentepe-hotels": {
-      "t": "2026-12-09T16:30:17.692Z",
+      "t": "2026-12-17T09:46:28.872Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-esentepe-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3710,7 +3710,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-esentepe-otelleri-transfer": {
-      "t": "2026-12-09T16:30:08.177Z",
+      "t": "2026-12-17T09:46:19.572Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-esentepe-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3723,7 +3723,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-esentepe": {
-      "t": "2026-12-09T16:30:23.049Z",
+      "t": "2026-12-17T09:46:36.298Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-esentepe/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3736,7 +3736,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-bogaz": {
-      "t": "2026-12-09T16:30:15.894Z",
+      "t": "2026-12-17T09:46:28.947Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-bogaz/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3749,7 +3749,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-bogaz-transfer": {
-      "t": "2026-12-09T16:30:24.536Z",
+      "t": "2026-12-17T09:46:36.970Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-bogaz-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3762,7 +3762,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-bogaz": {
-      "t": "2026-12-09T16:30:30.500Z",
+      "t": "2026-12-17T09:46:44.397Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-bogaz/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3775,7 +3775,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-karpaz-hotels": {
-      "t": "2026-12-09T16:30:30.477Z",
+      "t": "2026-12-17T09:46:44.323Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-karpaz-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3788,7 +3788,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-karpaz-otelleri-transfer": {
-      "t": "2026-12-09T16:30:23.200Z",
+      "t": "2026-12-17T09:46:36.304Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-karpaz-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3801,7 +3801,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-karpaza": {
-      "t": "2026-12-09T16:30:31.416Z",
+      "t": "2026-12-17T09:46:44.359Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-oteli-karpaza/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3814,7 +3814,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/ercan-airport-to-lefke": {
-      "t": "2026-12-09T16:30:37.754Z",
+      "t": "2026-12-17T09:46:52.918Z",
       "denetlenen": "https://thetaxsi.com/en/routes/ercan-airport-to-lefke/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3827,7 +3827,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-lefke": {
-      "t": "2026-12-09T16:30:45.090Z",
+      "t": "2026-12-17T09:46:59.895Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-erdzhan-lefke/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3840,7 +3840,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-lefke-transfer": {
-      "t": "2026-12-09T16:30:37.784Z",
+      "t": "2026-12-17T09:46:51.852Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/ercan-havalimani-lefke-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3853,7 +3853,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-nicosia": {
-      "t": "2026-12-09T16:30:38.220Z",
+      "t": "2026-12-17T09:46:52.899Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-nicosia/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3862,11 +3862,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/en/routes/larnaca-airport-to-nicosia/",
       "canonicalSayfa": "https://thetaxsi.com/en/routes/larnaca-airport-to-nicosia/",
-      "sonTarama": "2026-11-08T08:47:03Z",
+      "sonTarama": "2026-12-13T22:37:59Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-lefkosa-transfer": {
-      "t": "2026-12-09T16:30:52.341Z",
+      "t": "2026-12-17T09:47:07.889Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-lefkosa-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3879,7 +3879,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-nikosiya": {
-      "t": "2026-12-09T16:30:45.495Z",
+      "t": "2026-12-17T09:47:00.868Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-nikosiya/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3892,7 +3892,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-kyrenia": {
-      "t": "2026-12-09T16:30:46.731Z",
+      "t": "2026-12-17T09:47:01.073Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-kyrenia/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3905,7 +3905,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-girne-transfer": {
-      "t": "2026-12-09T16:30:53.143Z",
+      "t": "2026-12-17T09:47:08.923Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-girne-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3914,11 +3914,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-girne-transfer/",
       "canonicalSayfa": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-girne-transfer/",
-      "sonTarama": "2026-11-16T07:31:22Z",
+      "sonTarama": "2026-12-13T07:47:49Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-kireniya": {
-      "t": "2026-12-09T16:30:53.491Z",
+      "t": "2026-12-17T09:47:08.479Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-kireniya/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3931,7 +3931,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-girne-otelleri-transfer": {
-      "t": "2026-12-09T16:30:59.961Z",
+      "t": "2026-12-17T09:47:15.317Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-girne-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3944,7 +3944,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-kyrenia-hotels": {
-      "t": "2026-12-09T16:31:00.293Z",
+      "t": "2026-12-17T09:47:15.886Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-kyrenia-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3957,7 +3957,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-oteli-kirenii": {
-      "t": "2026-12-09T16:31:07.312Z",
+      "t": "2026-12-17T09:47:23.134Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-oteli-kirenii/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3970,7 +3970,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-famagusta": {
-      "t": "2026-12-09T16:31:00.372Z",
+      "t": "2026-12-17T09:47:16.956Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-famagusta/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3983,7 +3983,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-gazimagusa-transfer": {
-      "t": "2026-12-09T16:31:15.283Z",
+      "t": "2026-12-17T09:47:31.226Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-gazimagusa-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -3996,7 +3996,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-famagusta": {
-      "t": "2026-12-09T16:31:07.585Z",
+      "t": "2026-12-17T09:47:23.387Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-famagusta/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4009,7 +4009,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-iskele-long-beach": {
-      "t": "2026-12-09T16:31:07.921Z",
+      "t": "2026-12-17T09:47:23.778Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-iskele-long-beach/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4022,7 +4022,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-iskele-long-beach-transfer": {
-      "t": "2026-12-09T16:31:21.739Z",
+      "t": "2026-12-17T09:47:38.712Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-iskele-long-beach-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4035,7 +4035,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-iskele-long-bich": {
-      "t": "2026-12-09T16:31:14.512Z",
+      "t": "2026-12-17T09:47:31.137Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-iskele-long-bich/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4048,7 +4048,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-bafra-hotels": {
-      "t": "2026-12-09T16:31:14.906Z",
+      "t": "2026-12-17T09:47:31.429Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-bafra-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4061,7 +4061,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-bafra-otelleri-transfer": {
-      "t": "2026-12-09T16:31:29.118Z",
+      "t": "2026-12-17T09:47:46.602Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-bafra-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4074,7 +4074,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-oteli-bafry": {
-      "t": "2026-12-09T16:31:22.628Z",
+      "t": "2026-12-17T09:47:39.418Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-oteli-bafry/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4087,7 +4087,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-guzelyurt": {
-      "t": "2026-12-09T16:31:22.494Z",
+      "t": "2026-12-17T09:47:38.655Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-guzelyurt/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4100,7 +4100,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-guzelyurt-transfer": {
-      "t": "2026-12-09T16:31:29.908Z",
+      "t": "2026-12-17T09:47:46.861Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-guzelyurt-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4113,7 +4113,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-gyuzelyurt": {
-      "t": "2026-12-09T16:31:36.733Z",
+      "t": "2026-12-17T09:47:54.409Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-gyuzelyurt/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4126,7 +4126,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-catalkoy-hotels": {
-      "t": "2026-12-09T16:31:29.453Z",
+      "t": "2026-12-17T09:47:46.806Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-catalkoy-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4139,7 +4139,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-catalkoy-otelleri-transfer": {
-      "t": "2026-12-09T16:31:43.962Z",
+      "t": "2026-12-17T09:48:01.581Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-catalkoy-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4152,7 +4152,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-oteli-chatalkoya": {
-      "t": "2026-12-09T16:31:36.700Z",
+      "t": "2026-12-17T09:47:53.987Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-oteli-chatalkoya/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4165,7 +4165,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-alsancak-hotels": {
-      "t": "2026-12-09T16:31:36.704Z",
+      "t": "2026-12-17T09:47:54.207Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-alsancak-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4178,7 +4178,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-alsancak-otelleri-transfer": {
-      "t": "2026-12-09T16:31:43.912Z",
+      "t": "2026-12-17T09:48:02.101Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-alsancak-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4191,7 +4191,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-oteli-alsandzhaka": {
-      "t": "2026-12-09T16:31:51.181Z",
+      "t": "2026-12-17T09:48:09.616Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-oteli-alsandzhaka/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4204,7 +4204,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-lapta": {
-      "t": "2026-12-09T16:31:43.990Z",
+      "t": "2026-12-17T09:48:02.380Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-lapta/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4908,7 +4908,7 @@
   },
   "luxeva": {
     "https://luxeva-cyprus.com/": {
-      "t": "2026-12-09T16:31:58.170Z",
+      "t": "2026-12-17T09:48:16.597Z",
       "denetlenen": "https://www.luxeva-cyprus.com/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4917,11 +4917,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/",
-      "sonTarama": "2026-12-02T04:43:22Z",
+      "sonTarama": "2026-12-14T14:12:15Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/koleksiyon.html": {
-      "t": "2026-12-09T16:31:58.116Z",
+      "t": "2026-12-17T09:48:16.798Z",
       "denetlenen": "https://www.luxeva-cyprus.com/koleksiyon.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4934,7 +4934,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/canli-cekim.html": {
-      "t": "2026-12-09T16:31:58.157Z",
+      "t": "2026-12-17T09:48:16.779Z",
       "denetlenen": "https://www.luxeva-cyprus.com/canli-cekim.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4947,7 +4947,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/yorumlar.html": {
-      "t": "2026-12-09T16:32:04.993Z",
+      "t": "2026-12-17T09:48:23.640Z",
       "denetlenen": "https://www.luxeva-cyprus.com/yorumlar.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4956,11 +4956,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/yorumlar.html",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/yorumlar.html",
-      "sonTarama": "2026-11-18T13:59:51Z",
+      "sonTarama": "2026-12-10T17:57:10Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/hakkimizda.html": {
-      "t": "2026-12-09T16:32:04.982Z",
+      "t": "2026-12-17T09:48:23.592Z",
       "denetlenen": "https://www.luxeva-cyprus.com/hakkimizda.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4969,11 +4969,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/hakkimizda.html",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/hakkimizda.html",
-      "sonTarama": "2026-11-22T09:25:49Z",
+      "sonTarama": "2026-12-17T01:05:08Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/iletisim.html": {
-      "t": "2026-12-09T16:32:04.942Z",
+      "t": "2026-12-17T09:48:23.433Z",
       "denetlenen": "https://www.luxeva-cyprus.com/iletisim.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4986,7 +4986,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/degisim.html": {
-      "t": "2026-12-09T16:32:11.828Z",
+      "t": "2026-12-17T09:48:30.355Z",
       "denetlenen": "https://www.luxeva-cyprus.com/degisim.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4999,7 +4999,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/blog.html": {
-      "t": "2026-12-09T16:32:11.785Z",
+      "t": "2026-12-17T09:48:30.413Z",
       "denetlenen": "https://www.luxeva-cyprus.com/blog.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5012,7 +5012,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/blog/kibrista-taki-secimi-ve-bakimi.html": {
-      "t": "2026-12-09T16:32:11.753Z",
+      "t": "2026-12-17T09:48:30.298Z",
       "denetlenen": "https://www.luxeva-cyprus.com/blog/kibrista-taki-secimi-ve-bakimi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5025,7 +5025,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/blog/kibris-icin-kapsul-gardirop.html": {
-      "t": "2026-12-09T16:32:18.672Z",
+      "t": "2026-12-17T09:48:37.331Z",
       "denetlenen": "https://www.luxeva-cyprus.com/blog/kibris-icin-kapsul-gardirop.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5038,7 +5038,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/blog/hakiki-deri-nasil-anlasilir.html": {
-      "t": "2026-12-09T16:32:18.603Z",
+      "t": "2026-12-17T09:48:37.275Z",
       "denetlenen": "https://www.luxeva-cyprus.com/blog/hakiki-deri-nasil-anlasilir.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5051,7 +5051,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/blog/kuzey-kibrista-canta-nereden-alinir.html": {
-      "t": "2026-12-09T16:32:18.613Z",
+      "t": "2026-12-17T09:48:37.221Z",
       "denetlenen": "https://www.luxeva-cyprus.com/blog/kuzey-kibrista-canta-nereden-alinir.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5060,11 +5060,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/blog/kuzey-kibrista-canta-nereden-alinir.html",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/blog/kuzey-kibrista-canta-nereden-alinir.html",
-      "sonTarama": "2026-11-19T02:40:21Z",
+      "sonTarama": "2026-12-02T15:39:19Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/blog/kibris-sicaginda-ayakkabi-secimi.html": {
-      "t": "2026-12-09T16:32:25.492Z",
+      "t": "2026-12-17T09:48:44.055Z",
       "denetlenen": "https://www.luxeva-cyprus.com/blog/kibris-sicaginda-ayakkabi-secimi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5073,11 +5073,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/blog/kibris-sicaginda-ayakkabi-secimi.html",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/blog/kibris-sicaginda-ayakkabi-secimi.html",
-      "sonTarama": "2026-11-23T20:55:32Z",
+      "sonTarama": "2026-12-16T18:50:08Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/blog/kibris-yaz-dugununde-ne-giyilir.html": {
-      "t": "2026-12-09T16:32:25.537Z",
+      "t": "2026-12-17T09:48:44.159Z",
       "denetlenen": "https://www.luxeva-cyprus.com/blog/kibris-yaz-dugununde-ne-giyilir.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5090,7 +5090,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/blog/deniz-tuz-gunes-canta-bakimi.html": {
-      "t": "2026-12-09T16:32:25.436Z",
+      "t": "2026-12-17T09:48:44.045Z",
       "denetlenen": "https://www.luxeva-cyprus.com/blog/deniz-tuz-gunes-canta-bakimi.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5103,7 +5103,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en": {
-      "t": "2026-12-09T16:32:32.557Z",
+      "t": "2026-12-17T09:48:51.419Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5112,11 +5112,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/",
-      "sonTarama": "2026-11-29T01:55:33Z",
+      "sonTarama": "2026-12-14T00:58:37Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/collection.html": {
-      "t": "2026-12-09T16:32:32.300Z",
+      "t": "2026-12-17T09:48:50.868Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/collection.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5125,11 +5125,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/collection.html",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/collection.html",
-      "sonTarama": "2026-12-01T00:29:24Z",
+      "sonTarama": "2026-12-09T02:00:02Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/live-shots.html": {
-      "t": "2026-12-09T16:32:32.347Z",
+      "t": "2026-12-17T09:48:50.886Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/live-shots.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5138,11 +5138,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/live-shots.html",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/live-shots.html",
-      "sonTarama": "2026-11-27T08:06:34Z",
+      "sonTarama": "2026-12-16T22:35:08Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/blog/choosing-jewellery-in-cyprus.html": {
-      "t": "2026-12-09T16:32:39.144Z",
+      "t": "2026-12-17T09:48:57.724Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/blog/choosing-jewellery-in-cyprus.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5151,11 +5151,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/blog/choosing-jewellery-in-cyprus.html",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/blog/choosing-jewellery-in-cyprus.html",
-      "sonTarama": "2026-11-19T20:46:38Z",
+      "sonTarama": "2026-12-14T17:18:48Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/reviews.html": {
-      "t": "2026-12-09T16:32:39.227Z",
+      "t": "2026-12-17T09:48:57.850Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/reviews.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5168,7 +5168,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/about.html": {
-      "t": "2026-12-09T16:32:39.302Z",
+      "t": "2026-12-17T09:48:58.157Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/about.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5181,7 +5181,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/contact.html": {
-      "t": "2026-12-09T16:32:46.121Z",
+      "t": "2026-12-17T09:49:04.670Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/contact.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5194,7 +5194,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/exchange.html": {
-      "t": "2026-12-09T16:32:46.713Z",
+      "t": "2026-12-17T09:49:05.110Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/exchange.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5203,11 +5203,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/exchange.html",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/exchange.html",
-      "sonTarama": "2026-11-23T07:45:52Z",
+      "sonTarama": "2026-12-16T11:20:04Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/blog.html": {
-      "t": "2026-12-09T16:32:45.975Z",
+      "t": "2026-12-17T09:49:04.553Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/blog.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5220,7 +5220,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/blog/cyprus-capsule-wardrobe.html": {
-      "t": "2026-12-09T16:32:52.928Z",
+      "t": "2026-12-17T09:49:11.384Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/blog/cyprus-capsule-wardrobe.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5233,7 +5233,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/blog/where-to-buy-handbags-north-cyprus.html": {
-      "t": "2026-12-09T16:32:53.360Z",
+      "t": "2026-12-17T09:49:11.524Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/blog/where-to-buy-handbags-north-cyprus.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5246,7 +5246,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/blog/how-to-tell-real-leather.html": {
-      "t": "2026-12-09T16:32:53.950Z",
+      "t": "2026-12-17T09:49:12.106Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/blog/how-to-tell-real-leather.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5259,7 +5259,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/blog/what-to-wear-cyprus-summer-wedding.html": {
-      "t": "2026-12-09T16:32:59.996Z",
+      "t": "2026-12-17T09:49:18.345Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/blog/what-to-wear-cyprus-summer-wedding.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5268,11 +5268,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/blog/what-to-wear-cyprus-summer-wedding.html",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/blog/what-to-wear-cyprus-summer-wedding.html",
-      "sonTarama": "2026-12-02T16:54:22Z",
+      "sonTarama": "2026-12-14T22:31:38Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/blog/shoes-for-the-cyprus-heat.html": {
-      "t": "2026-12-09T16:32:59.725Z",
+      "t": "2026-12-17T09:49:18.356Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/blog/shoes-for-the-cyprus-heat.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5281,11 +5281,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/blog/shoes-for-the-cyprus-heat.html",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/blog/shoes-for-the-cyprus-heat.html",
-      "sonTarama": "2026-11-29T19:57:20Z",
+      "sonTarama": "2026-11-30T04:44:39Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/blog/bag-care-sun-salt-sea.html": {
-      "t": "2026-12-09T16:33:00.734Z",
+      "t": "2026-12-17T09:49:18.705Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/blog/bag-care-sun-salt-sea.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5294,7 +5294,7 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/blog/bag-care-sun-salt-sea.html",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/blog/bag-care-sun-salt-sea.html",
-      "sonTarama": "2026-11-24T01:56:37Z",
+      "sonTarama": "2026-12-17T06:14:22Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/coach-tabby-chain": {
@@ -5545,7 +5545,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/puma-speedcat-ballet": {
-      "t": "2026-12-09T16:33:08.617Z",
+      "t": "2026-12-17T09:49:25.515Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/puma-speedcat-ballet",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5558,7 +5558,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/puma-speedcat-ballet": {
-      "t": "2026-12-09T16:33:06.883Z",
+      "t": "2026-12-17T09:49:25.360Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/puma-speedcat-ballet",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5610,7 +5610,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/steve-madden-asiel": {
-      "t": "2026-12-09T16:33:07.377Z",
+      "t": "2026-12-17T09:49:25.347Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/steve-madden-asiel",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5623,7 +5623,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/steve-madden-asiel": {
-      "t": "2026-12-09T16:33:24.570Z",
+      "t": "2026-12-17T09:49:38.971Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/steve-madden-asiel",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5740,7 +5740,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/cizgili-blazer-elbise": {
-      "t": "2026-12-09T16:33:15.214Z",
+      "t": "2026-12-17T09:49:32.179Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/cizgili-blazer-elbise",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -5753,7 +5753,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/cizgili-blazer-elbise": {
-      "t": "2026-12-09T16:33:14.207Z",
+      "t": "2026-12-17T09:49:32.168Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/cizgili-blazer-elbise",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6156,7 +6156,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/blog/where-to-buy-designer-bags-in-cyprus.html": {
-      "t": "2026-12-09T16:33:21.032Z",
+      "t": "2026-12-17T09:49:32.538Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/blog/where-to-buy-designer-bags-in-cyprus.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6169,7 +6169,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/blog/how-to-order-what-you-cant-find-in-cyprus.html": {
-      "t": "2026-12-09T16:33:28.916Z",
+      "t": "2026-12-17T09:49:39.356Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/blog/how-to-order-what-you-cant-find-in-cyprus.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6182,7 +6182,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/blog/where-to-find-coach-bags-in-cyprus.html": {
-      "t": "2026-12-09T16:33:32.014Z",
+      "t": "2026-12-17T09:49:45.785Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/blog/where-to-find-coach-bags-in-cyprus.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6191,11 +6191,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/blog/where-to-find-coach-bags-in-cyprus.html",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/blog/where-to-find-coach-bags-in-cyprus.html",
-      "sonTarama": "2026-11-28T22:44:57Z",
+      "sonTarama": "2026-12-17T03:35:13Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/blog/where-to-find-tory-burch-bags-in-cyprus.html": {
-      "t": "2026-12-09T16:33:22.104Z",
+      "t": "2026-12-17T09:49:38.968Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/blog/where-to-find-tory-burch-bags-in-cyprus.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6221,7 +6221,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/blog/where-to-buy-occasion-shoes-in-cyprus.html": {
-      "t": "2026-12-09T16:33:31.184Z",
+      "t": "2026-12-17T09:49:45.918Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/blog/where-to-buy-occasion-shoes-in-cyprus.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9551,7 +9551,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/ferdi-kaza": {
-      "t": "2026-12-09T16:33:39.228Z",
+      "t": "2026-12-17T09:49:53.334Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/ferdi-kaza/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9564,7 +9564,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/hirsizlik": {
-      "t": "2026-12-09T16:33:39.954Z",
+      "t": "2026-12-17T09:49:53.050Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/hirsizlik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9577,7 +9577,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/isletme": {
-      "t": "2026-12-09T16:33:42.395Z",
+      "t": "2026-12-17T09:49:53.300Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/isletme/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9590,7 +9590,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/kasko": {
-      "t": "2026-12-09T16:33:49.280Z",
+      "t": "2026-12-17T09:50:00.571Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/kasko/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9603,7 +9603,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/nakliyat": {
-      "t": "2026-12-09T16:33:47.050Z",
+      "t": "2026-12-17T09:50:00.342Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/nakliyat/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9616,7 +9616,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/muhendislik": {
-      "t": "2026-12-09T16:33:46.136Z",
+      "t": "2026-12-17T09:50:00.285Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/muhendislik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9629,7 +9629,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/trafik": {
-      "t": "2026-12-09T16:33:53.119Z",
+      "t": "2026-12-17T09:50:07.554Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/trafik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9642,7 +9642,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/alfa-sigorta/acil-saglik": {
-      "t": "2026-12-09T16:33:53.900Z",
+      "t": "2026-12-17T09:50:07.377Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/alfa-sigorta/acil-saglik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9655,7 +9655,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/yangin": {
-      "t": "2026-12-09T16:33:56.134Z",
+      "t": "2026-12-17T09:50:07.684Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/akfinans-sigorta/yangin/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9668,7 +9668,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/alfa-sigorta/ferdi-kaza": {
-      "t": "2026-12-09T16:33:59.952Z",
+      "t": "2026-12-17T09:50:14.435Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/alfa-sigorta/ferdi-kaza/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9681,7 +9681,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/alfa-sigorta/isyeri": {
-      "t": "2026-12-09T16:34:03.008Z",
+      "t": "2026-12-17T09:50:14.915Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/alfa-sigorta/isyeri/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9694,7 +9694,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/alfa-sigorta/kasko": {
-      "t": "2026-12-09T16:34:00.724Z",
+      "t": "2026-12-17T09:50:14.813Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/alfa-sigorta/kasko/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9707,7 +9707,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/ferdi-kaza": {
-      "t": "2026-12-09T16:34:07.615Z",
+      "t": "2026-12-17T09:50:23.993Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/ferdi-kaza/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9720,7 +9720,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/alfa-sigorta/konut": {
-      "t": "2026-12-09T16:34:06.809Z",
+      "t": "2026-12-17T09:50:23.999Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/alfa-sigorta/konut/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9733,7 +9733,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/alfa-sigorta/trafik": {
-      "t": "2026-12-09T16:34:09.904Z",
+      "t": "2026-12-17T09:50:24.027Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/alfa-sigorta/trafik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9746,7 +9746,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/nakliyat": {
-      "t": "2026-12-09T16:34:14.433Z",
+      "t": "2026-12-17T09:50:31.079Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/nakliyat/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9759,7 +9759,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/kasko": {
-      "t": "2026-12-09T16:34:16.771Z",
+      "t": "2026-12-17T09:50:31.210Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/kasko/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9772,7 +9772,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/konut": {
-      "t": "2026-12-09T16:34:13.887Z",
+      "t": "2026-12-17T09:50:31.238Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/konut/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9785,7 +9785,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/ticari-paket": {
-      "t": "2026-12-09T16:34:21.254Z",
+      "t": "2026-12-17T09:50:38.584Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/ticari-paket/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9798,7 +9798,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/seyahat-saglik": {
-      "t": "2026-12-09T16:34:20.730Z",
+      "t": "2026-12-17T09:50:38.353Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/seyahat-saglik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9811,7 +9811,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/saglik": {
-      "t": "2026-12-09T16:34:23.603Z",
+      "t": "2026-12-17T09:50:38.260Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/saglik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9824,7 +9824,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/trafik": {
-      "t": "2026-12-09T16:34:27.586Z",
+      "t": "2026-12-17T09:50:45.316Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/allsafe-insurance/trafik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9837,7 +9837,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/ferdi-kaza": {
-      "t": "2026-12-09T16:34:30.431Z",
+      "t": "2026-12-17T09:50:45.761Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/ferdi-kaza/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9850,7 +9850,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/gunes-paneli": {
-      "t": "2026-12-09T16:34:28.108Z",
+      "t": "2026-12-17T09:50:45.695Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/gunes-paneli/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9863,7 +9863,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/isyeri-paket": {
-      "t": "2026-12-09T16:34:34.462Z",
+      "t": "2026-12-17T09:50:52.566Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/isyeri-paket/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9876,7 +9876,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/kasko": {
-      "t": "2026-12-09T16:34:35.184Z",
+      "t": "2026-12-17T09:50:52.697Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/kasko/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9889,7 +9889,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/konut": {
-      "t": "2026-12-09T16:34:37.237Z",
+      "t": "2026-12-17T09:50:52.761Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/konut/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9902,7 +9902,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/muhendislik": {
-      "t": "2026-12-09T16:34:44.106Z",
+      "t": "2026-12-17T09:50:59.954Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/muhendislik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9915,7 +9915,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/patim-guvende": {
-      "t": "2026-12-09T16:34:41.291Z",
+      "t": "2026-12-17T09:51:00.524Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/patim-guvende/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9928,7 +9928,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/saglik": {
-      "t": "2026-12-09T16:34:42.068Z",
+      "t": "2026-12-17T09:50:59.675Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/saglik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9941,7 +9941,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/site-apartman": {
-      "t": "2026-12-09T16:34:48.377Z",
+      "t": "2026-12-17T09:51:06.914Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/site-apartman/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9954,7 +9954,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/sinir-kapisi": {
-      "t": "2026-12-09T16:34:48.928Z",
+      "t": "2026-12-17T09:51:07.341Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/sinir-kapisi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9967,7 +9967,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/seyahat": {
-      "t": "2026-12-09T16:34:50.990Z",
+      "t": "2026-12-17T09:51:07.888Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/seyahat/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9980,7 +9980,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/sorumluluk": {
-      "t": "2026-12-09T16:34:55.411Z",
+      "t": "2026-12-17T09:51:14.131Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/sorumluluk/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -9993,7 +9993,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/trafik": {
-      "t": "2026-12-09T16:34:55.762Z",
+      "t": "2026-12-17T09:51:14.603Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/trafik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10006,7 +10006,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/tekne-nakliyat": {
-      "t": "2026-12-09T16:34:57.809Z",
+      "t": "2026-12-17T09:51:14.698Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/anadolu-sigorta/tekne-nakliyat/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10019,7 +10019,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/asansor": {
-      "t": "2026-12-09T16:35:02.298Z",
+      "t": "2026-12-17T09:51:21.531Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/asansor/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10032,7 +10032,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/elektronik-cihaz": {
-      "t": "2026-12-09T16:35:04.637Z",
+      "t": "2026-12-17T09:51:21.979Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/elektronik-cihaz/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10045,7 +10045,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/cam": {
-      "t": "2026-12-09T16:35:02.975Z",
+      "t": "2026-12-17T09:51:21.874Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/cam/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10058,7 +10058,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/emniyeti-suistimal": {
-      "t": "2026-12-09T16:35:10.003Z",
+      "t": "2026-12-17T09:51:29.104Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/emniyeti-suistimal/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10071,7 +10071,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/ferdi-kaza": {
-      "t": "2026-12-09T16:35:09.347Z",
+      "t": "2026-12-17T09:51:28.763Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/ferdi-kaza/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10084,7 +10084,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/hirsizlik": {
-      "t": "2026-12-09T16:35:11.495Z",
+      "t": "2026-12-17T09:51:29.000Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/hirsizlik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10097,7 +10097,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/kasko": {
-      "t": "2026-12-09T16:35:18.523Z",
+      "t": "2026-12-17T09:51:36.349Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/kasko/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10110,7 +10110,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/yangin": {
-      "t": "2026-12-09T16:35:16.887Z",
+      "t": "2026-12-17T09:51:36.185Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/as-can-sigorta/yangin/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10123,7 +10123,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/acil-saglik": {
-      "t": "2026-12-09T16:35:16.148Z",
+      "t": "2026-12-17T09:51:36.063Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/acil-saglik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10136,7 +10136,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/elektronik-cihaz": {
-      "t": "2026-12-09T16:35:23.050Z",
+      "t": "2026-12-17T09:51:43.262Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/elektronik-cihaz/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10149,7 +10149,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/ferdi-kaza": {
-      "t": "2026-12-09T16:35:23.685Z",
+      "t": "2026-12-17T09:51:43.404Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/ferdi-kaza/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10162,7 +10162,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/hirsizlik": {
-      "t": "2026-12-09T16:35:25.366Z",
+      "t": "2026-12-17T09:51:43.529Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/hirsizlik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10175,7 +10175,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/insaat": {
-      "t": "2026-12-09T16:35:32.177Z",
+      "t": "2026-12-17T09:51:50.548Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/insaat/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10188,7 +10188,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/isyeri": {
-      "t": "2026-12-09T16:35:30.037Z",
+      "t": "2026-12-17T09:51:50.485Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/isyeri/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10201,7 +10201,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/kasko": {
-      "t": "2026-12-09T16:35:30.547Z",
+      "t": "2026-12-17T09:51:50.590Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/kasko/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10214,7 +10214,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/kismi-kasko": {
-      "t": "2026-12-09T16:35:36.858Z",
+      "t": "2026-12-17T09:51:57.749Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/kismi-kasko/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10227,7 +10227,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/konut": {
-      "t": "2026-12-09T16:35:38.977Z",
+      "t": "2026-12-17T09:51:57.825Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/konut/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10240,10 +10240,10 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/kredi-karti": {
-      "t": "2026-12-09T16:35:37.373Z",
+      "t": "2026-12-17T09:51:57.774Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/kredi-karti/",
       "verdict": "NEUTRAL",
-      "durum": "Discovered - currently not indexed",
+      "durum": "URL is unknown to Google",
       "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
       "indeksleme": "INDEXING_STATE_UNSPECIFIED",
       "getirme": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -10253,7 +10253,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/makine-kirilmasi": {
-      "t": "2026-12-09T16:35:43.869Z",
+      "t": "2026-12-17T09:52:05.276Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/makine-kirilmasi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10266,7 +10266,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/mesleki-sorumluluk": {
-      "t": "2026-12-09T16:35:44.402Z",
+      "t": "2026-12-17T09:52:05.017Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/mesleki-sorumluluk/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10279,7 +10279,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/nakliyat": {
-      "t": "2026-12-09T16:35:45.848Z",
+      "t": "2026-12-17T09:52:05.088Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/nakliyat/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10292,7 +10292,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/pert-kasko": {
-      "t": "2026-12-09T16:35:50.660Z",
+      "t": "2026-12-17T09:52:12.261Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/pert-kasko/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10305,7 +10305,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/seyahat-saglik": {
-      "t": "2026-12-09T16:35:51.267Z",
+      "t": "2026-12-17T09:52:12.384Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/seyahat-saglik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10318,7 +10318,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/siber-guvenlik": {
-      "t": "2026-12-09T16:35:52.920Z",
+      "t": "2026-12-17T09:52:12.547Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/siber-guvenlik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10331,7 +10331,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/trafik": {
-      "t": "2026-12-09T16:35:59.733Z",
+      "t": "2026-12-17T09:52:19.693Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/aveon-sigorta/trafik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10344,7 +10344,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/evim": {
-      "t": "2026-12-09T16:35:57.456Z",
+      "t": "2026-12-17T09:52:19.473Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/evim/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10357,7 +10357,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/ferdi-kaza": {
-      "t": "2026-12-09T16:35:58.130Z",
+      "t": "2026-12-17T09:52:19.621Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/ferdi-kaza/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10370,7 +10370,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/hayat": {
-      "t": "2026-12-09T16:36:06.521Z",
+      "t": "2026-12-17T09:52:26.803Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/hayat/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10383,7 +10383,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/isveren-sorumluluk": {
-      "t": "2026-12-09T16:36:04.931Z",
+      "t": "2026-12-17T09:52:26.927Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/isveren-sorumluluk/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10396,7 +10396,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/isyerim": {
-      "t": "2026-12-09T16:36:04.492Z",
+      "t": "2026-12-17T09:52:26.830Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/isyerim/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10409,7 +10409,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/maksimum-kasko": {
-      "t": "2026-12-09T16:36:11.335Z",
+      "t": "2026-12-17T09:52:34.437Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/maksimum-kasko/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10422,7 +10422,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/muhendislik": {
-      "t": "2026-12-09T16:36:13.562Z",
+      "t": "2026-12-17T09:52:34.132Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/muhendislik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10435,7 +10435,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/nakliyat": {
-      "t": "2026-12-09T16:36:12.000Z",
+      "t": "2026-12-17T09:52:34.348Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/nakliyat/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10448,7 +10448,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/ozel-saglik": {
-      "t": "2026-12-09T16:36:18.341Z",
+      "t": "2026-12-17T09:52:41.314Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/ozel-saglik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10461,7 +10461,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/sektor-paketleri": {
-      "t": "2026-12-09T16:36:18.856Z",
+      "t": "2026-12-17T09:52:41.482Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/sektor-paketleri/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10474,7 +10474,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/seyahat": {
-      "t": "2026-12-09T16:36:20.364Z",
+      "t": "2026-12-17T09:52:41.661Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/seyahat/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10487,7 +10487,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/trafik": {
-      "t": "2026-12-09T16:36:25.184Z",
+      "t": "2026-12-17T09:52:48.648Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/axa-sigorta/trafik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10500,7 +10500,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/acil-saglik": {
-      "t": "2026-12-09T16:36:27.376Z",
+      "t": "2026-12-17T09:52:48.879Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/acil-saglik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10513,7 +10513,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/ferdi-kaza": {
-      "t": "2026-12-09T16:36:25.711Z",
+      "t": "2026-12-17T09:52:48.700Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/ferdi-kaza/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10526,7 +10526,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/kasko": {
-      "t": "2026-12-09T16:36:32.187Z",
+      "t": "2026-12-17T09:52:55.861Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/kasko/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10539,7 +10539,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/kismi-kasko": {
-      "t": "2026-12-09T16:36:34.143Z",
+      "t": "2026-12-17T09:52:56.239Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/kismi-kasko/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10552,7 +10552,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/muhendislik": {
-      "t": "2026-12-09T16:36:32.519Z",
+      "t": "2026-12-17T09:52:55.732Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/muhendislik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10565,7 +10565,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/nakliyat": {
-      "t": "2026-12-09T16:36:40.968Z",
+      "t": "2026-12-17T09:53:03.298Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/nakliyat/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10578,7 +10578,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/seyahat-saglik": {
-      "t": "2026-12-09T16:36:39.220Z",
+      "t": "2026-12-17T09:53:02.978Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/seyahat-saglik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10591,7 +10591,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/sorumluluk": {
-      "t": "2026-12-09T16:36:39.288Z",
+      "t": "2026-12-17T09:53:03.098Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/sorumluluk/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10604,7 +10604,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/tasinan-para": {
-      "t": "2026-12-09T16:36:48.008Z",
+      "t": "2026-12-17T09:53:10.015Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/tasinan-para/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10617,7 +10617,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/konut-paket": {
-      "t": "2026-12-09T16:36:46.359Z",
+      "t": "2026-12-17T09:53:10.179Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/konut-paket/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10626,11 +10626,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/konut-paket/",
       "canonicalSayfa": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/konut-paket/",
-      "sonTarama": "2026-10-08T13:09:36Z",
+      "sonTarama": "2026-12-14T08:43:43Z",
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/ticari-paket": {
-      "t": "2026-12-09T16:36:49.324Z",
+      "t": "2026-12-17T09:53:10.554Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/ticari-paket/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10643,7 +10643,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/trafik": {
-      "t": "2026-12-09T16:36:54.795Z",
+      "t": "2026-12-17T09:53:17.596Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/bicare-insurance/trafik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10656,7 +10656,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/bireysel-kaza": {
-      "t": "2026-12-09T16:36:53.570Z",
+      "t": "2026-12-17T09:53:17.232Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/bireysel-kaza/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10669,7 +10669,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/ev": {
-      "t": "2026-12-09T16:36:56.112Z",
+      "t": "2026-12-17T09:53:17.598Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/ev/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10682,7 +10682,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/isyeri": {
-      "t": "2026-12-09T16:37:00.441Z",
+      "t": "2026-12-17T09:53:24.470Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/isyeri/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10695,7 +10695,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/kasko": {
-      "t": "2026-12-09T16:37:01.854Z",
+      "t": "2026-12-17T09:53:24.844Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/kasko/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10708,7 +10708,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/muhendislik": {
-      "t": "2026-12-09T16:37:02.905Z",
+      "t": "2026-12-17T09:53:24.647Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/muhendislik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10721,7 +10721,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/kisa-donem-kiralama": {
-      "t": "2026-12-09T16:37:08.868Z",
+      "t": "2026-12-17T09:53:32.470Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/kisa-donem-kiralama/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10734,7 +10734,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/nakliyat": {
-      "t": "2026-12-09T16:37:07.266Z",
+      "t": "2026-12-17T09:53:32.382Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/nakliyat/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10747,7 +10747,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/seyahat": {
-      "t": "2026-12-09T16:37:09.789Z",
+      "t": "2026-12-17T09:53:32.562Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/seyahat/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10760,7 +10760,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/sorumluluk": {
-      "t": "2026-12-09T16:37:15.703Z",
+      "t": "2026-12-17T09:53:39.684Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/sorumluluk/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10773,7 +10773,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/trafik": {
-      "t": "2026-12-09T16:37:14.080Z",
+      "t": "2026-12-17T09:53:39.613Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/can-sigorta/trafik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10786,7 +10786,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/commercial-insurance/hayat-kredi": {
-      "t": "2026-12-09T16:37:16.583Z",
+      "t": "2026-12-17T09:53:39.946Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/commercial-insurance/hayat-kredi/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10799,7 +10799,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/commercial-insurance/egitim-destek": {
-      "t": "2026-12-09T16:37:22.909Z",
+      "t": "2026-12-17T09:53:46.785Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/commercial-insurance/egitim-destek/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10812,7 +10812,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/commercial-insurance/kaza": {
-      "t": "2026-12-09T16:37:20.929Z",
+      "t": "2026-12-17T09:53:46.854Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/commercial-insurance/kaza/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10825,7 +10825,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/commercial-insurance/motorlu-arac": {
-      "t": "2026-12-09T16:37:23.438Z",
+      "t": "2026-12-17T09:53:47.220Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/commercial-insurance/motorlu-arac/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -10838,7 +10838,7 @@
       "httpKod": 200
     },
     "https://kktcsigortamerkezi.com/tr/sirketler/commercial-insurance/muhendislik": {
-      "t": "2026-12-09T16:37:27.751Z",
+      "t": "2026-12-17T09:53:53.846Z",
       "denetlenen": "https://kktcsigortamerkezi.com/tr/sirketler/commercial-insurance/muhendislik/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
