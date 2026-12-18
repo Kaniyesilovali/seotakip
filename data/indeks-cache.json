@@ -1119,20 +1119,20 @@
       "httpKod": 200
     },
     "https://animare.vet/en/blog/internal-parasites-cats-dogs": {
-      "t": "2026-12-10T18:03:48.700Z",
+      "t": "2026-12-18T09:29:57.838Z",
       "denetlenen": "https://animare.vet/en/blog/internal-parasites-cats-dogs/",
-      "verdict": "NEUTRAL",
-      "durum": "URL is unknown to Google",
-      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indeksleme": "INDEXING_STATE_UNSPECIFIED",
-      "getirme": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "canonicalGoogle": "",
-      "canonicalSayfa": "",
-      "sonTarama": "",
+      "verdict": "PASS",
+      "durum": "Submitted and indexed",
+      "robots": "ALLOWED",
+      "indeksleme": "INDEXING_ALLOWED",
+      "getirme": "SUCCESSFUL",
+      "canonicalGoogle": "https://animare.vet/en/blog/internal-parasites-cats-dogs/",
+      "canonicalSayfa": "https://animare.vet/en/blog/internal-parasites-cats-dogs/",
+      "sonTarama": "2026-12-13T01:22:13Z",
       "httpKod": 200
     },
     "https://animare.vet/tr/blog/kedi-kopek-ic-parazit": {
-      "t": "2026-12-10T18:03:49.120Z",
+      "t": "2026-12-18T09:29:58.265Z",
       "denetlenen": "https://animare.vet/tr/blog/kedi-kopek-ic-parazit/",
       "verdict": "NEUTRAL",
       "durum": "URL is unknown to Google",
@@ -1784,7 +1784,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog": {
-      "t": "2026-12-10T18:04:03.850Z",
+      "t": "2026-12-18T09:30:13.481Z",
       "denetlenen": "https://magusapsikoloji.com/blog/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2369,7 +2369,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/en/services/neuropsychological-assessment.html": {
-      "t": "2026-12-10T18:03:57.590Z",
+      "t": "2026-12-18T09:30:05.592Z",
       "denetlenen": "https://magusapsikoloji.com/en/services/neuropsychological-assessment.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2382,7 +2382,7 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/hizmetler/noropsikolojik-degerlendirme.html": {
-      "t": "2026-12-10T18:03:56.279Z",
+      "t": "2026-12-18T09:30:05.496Z",
       "denetlenen": "https://magusapsikoloji.com/hizmetler/noropsikolojik-degerlendirme.html",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -2824,16 +2824,16 @@
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/ergenlikte-davranis-degisiklikleri.html": {
-      "t": "2026-12-10T18:03:55.779Z",
+      "t": "2026-12-18T09:30:05.585Z",
       "denetlenen": "https://magusapsikoloji.com/blog/ergenlikte-davranis-degisiklikleri.html",
-      "verdict": "NEUTRAL",
-      "durum": "Discovered - currently not indexed",
-      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indeksleme": "INDEXING_STATE_UNSPECIFIED",
-      "getirme": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "canonicalGoogle": "",
-      "canonicalSayfa": "",
-      "sonTarama": "",
+      "verdict": "PASS",
+      "durum": "Submitted and indexed",
+      "robots": "ALLOWED",
+      "indeksleme": "INDEXING_ALLOWED",
+      "getirme": "SUCCESSFUL",
+      "canonicalGoogle": "https://magusapsikoloji.com/blog/ergenlikte-davranis-degisiklikleri.html",
+      "canonicalSayfa": "https://magusapsikoloji.com/blog/ergenlikte-davranis-degisiklikleri.html",
+      "sonTarama": "2026-12-13T11:21:57Z",
       "httpKod": 200
     },
     "https://magusapsikoloji.com/blog/bebekle-etkilesim-ver-ve-al.html": {
@@ -4217,7 +4217,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-lapta-transfer": {
-      "t": "2026-12-10T18:04:20.763Z",
+      "t": "2026-12-18T09:30:29.639Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-lapta-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4230,7 +4230,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-lapta": {
-      "t": "2026-12-10T18:04:11.951Z",
+      "t": "2026-12-18T09:30:21.143Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-lapta/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4243,7 +4243,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-karsiyaka": {
-      "t": "2026-12-10T18:04:12.169Z",
+      "t": "2026-12-18T09:30:21.607Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-karsiyaka/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4252,11 +4252,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/en/routes/larnaca-airport-to-karsiyaka/",
       "canonicalSayfa": "https://thetaxsi.com/en/routes/larnaca-airport-to-karsiyaka/",
-      "sonTarama": "2026-10-30T14:50:01Z",
+      "sonTarama": "2026-12-12T23:58:26Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-karsiyaka-transfer": {
-      "t": "2026-12-10T18:04:21.866Z",
+      "t": "2026-12-18T09:30:29.052Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-karsiyaka-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4269,7 +4269,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-esentepe-hotels": {
-      "t": "2026-12-10T18:04:20.592Z",
+      "t": "2026-12-18T09:30:29.149Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-esentepe-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4282,7 +4282,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-karshiyaka": {
-      "t": "2026-12-10T18:04:13.329Z",
+      "t": "2026-12-18T09:30:21.668Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-karshiyaka/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4295,7 +4295,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-esentepe-otelleri-transfer": {
-      "t": "2026-12-10T18:04:28.722Z",
+      "t": "2026-12-18T09:30:37.029Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-esentepe-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4308,7 +4308,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-bogaz": {
-      "t": "2026-12-10T18:04:30.248Z",
+      "t": "2026-12-18T09:30:37.082Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-bogaz/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4321,7 +4321,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-oteli-esentepe": {
-      "t": "2026-12-10T18:04:29.340Z",
+      "t": "2026-12-18T09:30:36.651Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-oteli-esentepe/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4334,7 +4334,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-bogaz": {
-      "t": "2026-12-10T18:04:46.502Z",
+      "t": "2026-12-18T09:30:52.083Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-bogaz/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4347,7 +4347,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-bogaz-transfer": {
-      "t": "2026-12-10T18:04:37.726Z",
+      "t": "2026-12-18T09:30:44.465Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-bogaz-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4360,7 +4360,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-karpaz-hotels": {
-      "t": "2026-12-10T18:04:36.811Z",
+      "t": "2026-12-18T09:30:44.656Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-karpaz-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4373,7 +4373,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-oteli-karpaza": {
-      "t": "2026-12-10T18:04:44.151Z",
+      "t": "2026-12-18T09:30:51.980Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-oteli-karpaza/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4386,7 +4386,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-karpaz-otelleri-transfer": {
-      "t": "2026-12-10T18:04:37.895Z",
+      "t": "2026-12-18T09:30:44.511Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-karpaz-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4399,7 +4399,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/larnaca-airport-to-lefke": {
-      "t": "2026-12-10T18:04:45.773Z",
+      "t": "2026-12-18T09:30:52.008Z",
       "denetlenen": "https://thetaxsi.com/en/routes/larnaca-airport-to-lefke/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4412,7 +4412,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/paphos-airport-to-nicosia": {
-      "t": "2026-12-10T18:04:52.203Z",
+      "t": "2026-12-18T09:30:59.866Z",
       "denetlenen": "https://thetaxsi.com/en/routes/paphos-airport-to-nicosia/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4425,7 +4425,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-lefke": {
-      "t": "2026-12-10T18:05:00.071Z",
+      "t": "2026-12-18T09:31:07.849Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-larnaka-lefke/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4438,7 +4438,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-lefke-transfer": {
-      "t": "2026-12-10T18:04:54.165Z",
+      "t": "2026-12-18T09:30:59.948Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/larnaka-havalimani-lefke-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4451,7 +4451,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-nikosiya": {
-      "t": "2026-12-10T18:04:54.499Z",
+      "t": "2026-12-18T09:31:00.038Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-nikosiya/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4464,7 +4464,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/paphos-airport-to-kyrenia": {
-      "t": "2026-12-10T18:05:03.062Z",
+      "t": "2026-12-18T09:31:07.470Z",
       "denetlenen": "https://thetaxsi.com/en/routes/paphos-airport-to-kyrenia/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4477,7 +4477,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-lefkosa-transfer": {
-      "t": "2026-12-10T18:05:02.303Z",
+      "t": "2026-12-18T09:31:07.362Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-lefkosa-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4490,7 +4490,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-girne-transfer": {
-      "t": "2026-12-10T18:05:28.716Z",
+      "t": "2026-12-18T09:31:30.863Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-girne-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4503,7 +4503,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/paphos-airport-to-kyrenia-hotels": {
-      "t": "2026-12-10T18:05:17.587Z",
+      "t": "2026-12-18T09:31:23.041Z",
       "denetlenen": "https://thetaxsi.com/en/routes/paphos-airport-to-kyrenia-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4512,11 +4512,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/en/routes/paphos-airport-to-kyrenia-hotels/",
       "canonicalSayfa": "https://thetaxsi.com/en/routes/paphos-airport-to-kyrenia-hotels/",
-      "sonTarama": "2026-11-11T00:22:16Z",
+      "sonTarama": "2026-12-11T16:30:39Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-kireniya": {
-      "t": "2026-12-10T18:05:08.682Z",
+      "t": "2026-12-18T09:31:15.358Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-kireniya/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4529,7 +4529,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-oteli-kirenii": {
-      "t": "2026-12-10T18:05:17.915Z",
+      "t": "2026-12-18T09:31:23.286Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-oteli-kirenii/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4538,11 +4538,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-oteli-kirenii/",
       "canonicalSayfa": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-oteli-kirenii/",
-      "sonTarama": "2026-11-05T14:13:49Z",
+      "sonTarama": "2026-12-10T19:55:14Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/paphos-airport-to-famagusta": {
-      "t": "2026-12-10T18:05:10.338Z",
+      "t": "2026-12-18T09:31:14.993Z",
       "denetlenen": "https://thetaxsi.com/en/routes/paphos-airport-to-famagusta/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4555,7 +4555,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-girne-otelleri-transfer": {
-      "t": "2026-12-10T18:05:11.067Z",
+      "t": "2026-12-18T09:31:15.825Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-girne-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4568,7 +4568,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-gazimagusa-transfer": {
-      "t": "2026-12-10T18:05:25.684Z",
+      "t": "2026-12-18T09:31:31.171Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-gazimagusa-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4581,7 +4581,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-famagusta": {
-      "t": "2026-12-10T18:05:19.895Z",
+      "t": "2026-12-18T09:31:23.863Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-famagusta/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4590,11 +4590,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-famagusta/",
       "canonicalSayfa": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-famagusta/",
-      "sonTarama": "2026-11-07T19:28:36Z",
+      "sonTarama": "2026-12-12T05:28:22Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/paphos-airport-to-iskele-long-beach": {
-      "t": "2026-12-10T18:05:26.278Z",
+      "t": "2026-12-18T09:31:31.346Z",
       "denetlenen": "https://thetaxsi.com/en/routes/paphos-airport-to-iskele-long-beach/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4603,11 +4603,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/en/routes/paphos-airport-to-iskele-long-beach/",
       "canonicalSayfa": "https://thetaxsi.com/en/routes/paphos-airport-to-iskele-long-beach/",
-      "sonTarama": "2026-11-08T09:50:34Z",
+      "sonTarama": "2026-12-13T07:15:10Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-iskele-long-beach-transfer": {
-      "t": "2026-12-10T18:05:37.343Z",
+      "t": "2026-12-18T09:31:40.040Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-iskele-long-beach-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4620,7 +4620,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/paphos-airport-to-bafra-hotels": {
-      "t": "2026-12-10T18:05:33.839Z",
+      "t": "2026-12-18T09:31:38.909Z",
       "denetlenen": "https://thetaxsi.com/en/routes/paphos-airport-to-bafra-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4633,7 +4633,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-iskele-long-bich": {
-      "t": "2026-12-10T18:05:33.901Z",
+      "t": "2026-12-18T09:31:39.948Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-iskele-long-bich/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4646,7 +4646,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-bafra-otelleri-transfer": {
-      "t": "2026-12-10T18:05:41.187Z",
+      "t": "2026-12-18T09:31:46.865Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-bafra-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4659,7 +4659,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-oteli-bafry": {
-      "t": "2026-12-10T18:05:41.820Z",
+      "t": "2026-12-18T09:31:48.020Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-oteli-bafry/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4672,7 +4672,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/paphos-airport-to-guzelyurt": {
-      "t": "2026-12-10T18:05:48.712Z",
+      "t": "2026-12-18T09:31:54.888Z",
       "denetlenen": "https://thetaxsi.com/en/routes/paphos-airport-to-guzelyurt/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4681,11 +4681,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/en/routes/paphos-airport-to-guzelyurt/",
       "canonicalSayfa": "https://thetaxsi.com/en/routes/paphos-airport-to-guzelyurt/",
-      "sonTarama": "2026-11-28T05:41:30Z",
+      "sonTarama": "2026-11-30T07:00:58Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-guzelyurt-transfer": {
-      "t": "2026-12-10T18:05:49.892Z",
+      "t": "2026-12-18T09:31:54.306Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-guzelyurt-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4698,7 +4698,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-gyuzelyurt": {
-      "t": "2026-12-10T18:06:01.118Z",
+      "t": "2026-12-18T09:32:02.878Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-gyuzelyurt/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4711,7 +4711,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/paphos-airport-to-catalkoy-hotels": {
-      "t": "2026-12-10T18:05:45.496Z",
+      "t": "2026-12-18T09:31:47.523Z",
       "denetlenen": "https://thetaxsi.com/en/routes/paphos-airport-to-catalkoy-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4724,7 +4724,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-catalkoy-otelleri-transfer": {
-      "t": "2026-12-10T18:05:53.412Z",
+      "t": "2026-12-18T09:31:56.094Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-catalkoy-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4737,7 +4737,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-oteli-chatalkoya": {
-      "t": "2026-12-10T18:05:57.713Z",
+      "t": "2026-12-18T09:32:02.835Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-oteli-chatalkoya/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4746,11 +4746,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-oteli-chatalkoya/",
       "canonicalSayfa": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-oteli-chatalkoya/",
-      "sonTarama": "2026-11-04T18:48:47Z",
+      "sonTarama": "2026-12-11T06:47:00Z",
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/paphos-airport-to-alsancak-hotels": {
-      "t": "2026-12-10T18:05:56.382Z",
+      "t": "2026-12-18T09:32:02.371Z",
       "denetlenen": "https://thetaxsi.com/en/routes/paphos-airport-to-alsancak-hotels/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4763,7 +4763,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-alsancak-otelleri-transfer": {
-      "t": "2026-12-10T18:06:10.147Z",
+      "t": "2026-12-18T09:32:11.274Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-alsancak-otelleri-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4776,7 +4776,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-oteli-alsandzhaka": {
-      "t": "2026-12-10T18:06:05.004Z",
+      "t": "2026-12-18T09:32:11.213Z",
       "denetlenen": "https://thetaxsi.com/ru/marshruty/transfer-aeroport-pafos-oteli-alsandzhaka/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4789,7 +4789,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/routes/paphos-airport-to-lapta": {
-      "t": "2026-12-10T18:06:18.157Z",
+      "t": "2026-12-18T09:32:18.764Z",
       "denetlenen": "https://thetaxsi.com/en/routes/paphos-airport-to-lapta/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4802,7 +4802,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-lapta-transfer": {
-      "t": "2026-12-10T18:06:05.821Z",
+      "t": "2026-12-18T09:32:11.292Z",
       "denetlenen": "https://thetaxsi.com/tr/guzergahlar/baf-havalimani-lapta-transfer/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4867,7 +4867,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/en/areas": {
-      "t": "2026-12-10T18:06:13.458Z",
+      "t": "2026-12-18T09:32:19.217Z",
       "denetlenen": "https://thetaxsi.com/en/areas/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4880,7 +4880,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/tr/bolge": {
-      "t": "2026-12-10T18:06:20.040Z",
+      "t": "2026-12-18T09:32:26.711Z",
       "denetlenen": "https://thetaxsi.com/tr/bolge/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -4893,7 +4893,7 @@
       "httpKod": 200
     },
     "https://thetaxsi.com/ru/rayony": {
-      "t": "2026-12-10T18:06:12.575Z",
+      "t": "2026-12-18T09:32:19.036Z",
       "denetlenen": "https://thetaxsi.com/ru/rayony/",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6312,7 +6312,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/mk-monogram-omuz": {
-      "t": "2026-12-10T18:06:27.554Z",
+      "t": "2026-12-18T09:32:34.015Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/mk-monogram-omuz",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6325,7 +6325,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/guess-suet-omuz": {
-      "t": "2026-12-10T18:06:28.160Z",
+      "t": "2026-12-18T09:32:34.045Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/guess-suet-omuz",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6334,11 +6334,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/product/guess-suet-omuz",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/product/guess-suet-omuz",
-      "sonTarama": "2026-11-23T18:50:34Z",
+      "sonTarama": "2026-12-07T14:38:39Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/guess-suet-omuz": {
-      "t": "2026-12-10T18:06:27.898Z",
+      "t": "2026-12-18T09:32:34.104Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/guess-suet-omuz",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6347,11 +6347,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/urun/guess-suet-omuz",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/urun/guess-suet-omuz",
-      "sonTarama": "2026-11-23T03:49:33Z",
+      "sonTarama": "2026-12-13T12:55:43Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/mk-monogram-omuz": {
-      "t": "2026-12-10T18:06:34.624Z",
+      "t": "2026-12-18T09:32:40.984Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/mk-monogram-omuz",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6364,7 +6364,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/jwpei-kemerli-taba": {
-      "t": "2026-12-10T18:06:35.185Z",
+      "t": "2026-12-18T09:32:40.978Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/jwpei-kemerli-taba",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6373,11 +6373,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/urun/jwpei-kemerli-taba",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/urun/jwpei-kemerli-taba",
-      "sonTarama": "2026-11-23T02:31:35Z",
+      "sonTarama": "2026-12-14T07:18:56Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/jwpei-kemerli-taba": {
-      "t": "2026-12-10T18:06:35.788Z",
+      "t": "2026-12-18T09:32:41.022Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/jwpei-kemerli-taba",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6386,11 +6386,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/product/jwpei-kemerli-taba",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/product/jwpei-kemerli-taba",
-      "sonTarama": "2026-11-23T15:43:11Z",
+      "sonTarama": "2026-12-07T12:38:18Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/saint-laurent-oval-gozluk": {
-      "t": "2026-12-10T18:06:41.994Z",
+      "t": "2026-12-18T09:32:47.780Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/saint-laurent-oval-gozluk",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6399,11 +6399,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/urun/saint-laurent-oval-gozluk",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/urun/saint-laurent-oval-gozluk",
-      "sonTarama": "2026-12-02T08:09:20Z",
+      "sonTarama": "2026-12-11T03:57:10Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/bordo-devekusu-canta": {
-      "t": "2026-12-10T18:06:42.026Z",
+      "t": "2026-12-18T09:32:47.794Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/bordo-devekusu-canta",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6416,7 +6416,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/saint-laurent-oval-gozluk": {
-      "t": "2026-12-10T18:06:42.861Z",
+      "t": "2026-12-18T09:32:47.866Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/saint-laurent-oval-gozluk",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6429,7 +6429,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/haki-deri-kutu-canta": {
-      "t": "2026-12-10T18:06:49.382Z",
+      "t": "2026-12-18T09:32:54.642Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/haki-deri-kutu-canta",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6442,7 +6442,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/bordo-devekusu-canta": {
-      "t": "2026-12-10T18:06:49.822Z",
+      "t": "2026-12-18T09:32:54.632Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/bordo-devekusu-canta",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6451,11 +6451,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/product/bordo-devekusu-canta",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/product/bordo-devekusu-canta",
-      "sonTarama": "2026-11-21T14:01:32Z",
+      "sonTarama": "2026-12-04T14:35:44Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/haki-deri-kutu-canta": {
-      "t": "2026-12-10T18:06:49.894Z",
+      "t": "2026-12-18T09:32:54.638Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/haki-deri-kutu-canta",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6468,7 +6468,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/coach-tabby-signature-bordo": {
-      "t": "2026-12-10T18:06:57.231Z",
+      "t": "2026-12-18T09:33:01.579Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/coach-tabby-signature-bordo",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6481,7 +6481,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/coach-tabby-signature-bordo": {
-      "t": "2026-12-10T18:06:57.341Z",
+      "t": "2026-12-18T09:33:01.539Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/coach-tabby-signature-bordo",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6494,7 +6494,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/mk-monogram-satchel": {
-      "t": "2026-12-10T18:06:56.743Z",
+      "t": "2026-12-18T09:33:01.545Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/mk-monogram-satchel",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6507,7 +6507,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/mk-monogram-satchel": {
-      "t": "2026-12-10T18:07:04.825Z",
+      "t": "2026-12-18T09:33:08.484Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/mk-monogram-satchel",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6520,7 +6520,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/siyah-v-dikisli-canta": {
-      "t": "2026-12-10T18:07:04.430Z",
+      "t": "2026-12-18T09:33:08.606Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/siyah-v-dikisli-canta",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6533,7 +6533,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/siyah-v-dikisli-canta": {
-      "t": "2026-12-10T18:07:04.296Z",
+      "t": "2026-12-18T09:33:08.472Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/siyah-v-dikisli-canta",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6546,7 +6546,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/guess-g-logo-tote": {
-      "t": "2026-12-10T18:07:11.501Z",
+      "t": "2026-12-18T09:33:15.627Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/guess-g-logo-tote",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6559,7 +6559,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/guess-g-logo-tote": {
-      "t": "2026-12-10T18:07:11.855Z",
+      "t": "2026-12-18T09:33:15.649Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/guess-g-logo-tote",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6572,7 +6572,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/ck-bordo-monogram-tote": {
-      "t": "2026-12-10T18:07:12.649Z",
+      "t": "2026-12-18T09:33:15.629Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/ck-bordo-monogram-tote",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6585,7 +6585,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/ck-kahve-omuz": {
-      "t": "2026-12-10T18:07:18.647Z",
+      "t": "2026-12-18T09:33:23.492Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/ck-kahve-omuz",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6598,7 +6598,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/ck-bordo-monogram-tote": {
-      "t": "2026-12-10T18:07:19.535Z",
+      "t": "2026-12-18T09:33:23.409Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/ck-bordo-monogram-tote",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6611,7 +6611,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/ck-kahve-omuz": {
-      "t": "2026-12-10T18:07:19.890Z",
+      "t": "2026-12-18T09:33:23.484Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/ck-kahve-omuz",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6624,7 +6624,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/jwpei-siyah-kroko-kutu": {
-      "t": "2026-12-10T18:07:26.199Z",
+      "t": "2026-12-18T09:33:30.259Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/jwpei-siyah-kroko-kutu",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6637,7 +6637,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/jwpei-siyah-kroko-kutu": {
-      "t": "2026-12-10T18:07:26.976Z",
+      "t": "2026-12-18T09:33:30.262Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/jwpei-siyah-kroko-kutu",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6650,7 +6650,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/siyah-suet-omuz": {
-      "t": "2026-12-10T18:07:27.399Z",
+      "t": "2026-12-18T09:33:30.283Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/siyah-suet-omuz",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6663,7 +6663,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/siyah-suet-omuz": {
-      "t": "2026-12-10T18:07:33.694Z",
+      "t": "2026-12-18T09:33:37.094Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/siyah-suet-omuz",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6676,7 +6676,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/bordo-suet-mini-suslu": {
-      "t": "2026-12-10T18:07:34.687Z",
+      "t": "2026-12-18T09:33:37.080Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/bordo-suet-mini-suslu",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6689,7 +6689,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/bordo-suet-mini-suslu": {
-      "t": "2026-12-10T18:07:34.723Z",
+      "t": "2026-12-18T09:33:37.044Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/bordo-suet-mini-suslu",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6702,7 +6702,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/mk-monogram-uzun-omuz": {
-      "t": "2026-12-10T18:07:42.095Z",
+      "t": "2026-12-18T09:33:43.953Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/mk-monogram-uzun-omuz",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6715,7 +6715,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/mk-monogram-uzun-omuz": {
-      "t": "2026-12-10T18:07:40.792Z",
+      "t": "2026-12-18T09:33:43.871Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/mk-monogram-uzun-omuz",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6728,7 +6728,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/jwpei-kemerli-gri": {
-      "t": "2026-12-10T18:07:42.166Z",
+      "t": "2026-12-18T09:33:43.921Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/jwpei-kemerli-gri",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6741,20 +6741,20 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/jwpei-kemerli-gri": {
-      "t": "2026-12-10T18:07:48.143Z",
+      "t": "2026-12-18T09:33:50.660Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/jwpei-kemerli-gri",
-      "verdict": "NEUTRAL",
-      "durum": "Crawled - currently not indexed",
+      "verdict": "PASS",
+      "durum": "Submitted and indexed",
       "robots": "ALLOWED",
-      "indeksleme": "INDEXING_STATE_UNSPECIFIED",
+      "indeksleme": "INDEXING_ALLOWED",
       "getirme": "SUCCESSFUL",
-      "canonicalGoogle": "",
-      "canonicalSayfa": "",
-      "sonTarama": "2026-11-22T00:22:56Z",
+      "canonicalGoogle": "https://www.luxeva-cyprus.com/en/product/jwpei-kemerli-gri",
+      "canonicalSayfa": "https://www.luxeva-cyprus.com/en/product/jwpei-kemerli-gri",
+      "sonTarama": "2026-12-13T01:48:58Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/mk-monogram-haki-mini": {
-      "t": "2026-12-10T18:07:49.172Z",
+      "t": "2026-12-18T09:33:50.694Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/mk-monogram-haki-mini",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6767,7 +6767,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/mk-monogram-haki-mini": {
-      "t": "2026-12-10T18:07:49.508Z",
+      "t": "2026-12-18T09:33:50.720Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/mk-monogram-haki-mini",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6780,7 +6780,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/ck-rugan-tote": {
-      "t": "2026-12-10T18:07:55.732Z",
+      "t": "2026-12-18T09:33:57.672Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/ck-rugan-tote",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6793,7 +6793,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/ck-rugan-tote": {
-      "t": "2026-12-10T18:07:57.941Z",
+      "t": "2026-12-18T09:33:57.721Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/ck-rugan-tote",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6806,7 +6806,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/ck-suet-baget-vizon": {
-      "t": "2026-12-10T18:07:57.908Z",
+      "t": "2026-12-18T09:33:57.683Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/ck-suet-baget-vizon",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6819,7 +6819,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/ck-suet-baget-vizon": {
-      "t": "2026-12-10T18:08:04.951Z",
+      "t": "2026-12-18T09:34:04.462Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/ck-suet-baget-vizon",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6828,11 +6828,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/product/ck-suet-baget-vizon",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/product/ck-suet-baget-vizon",
-      "sonTarama": "2026-11-23T13:57:16Z",
+      "sonTarama": "2026-12-14T18:33:16Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/zadig-rock-grafiti": {
-      "t": "2026-12-10T18:08:04.956Z",
+      "t": "2026-12-18T09:34:04.525Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/zadig-rock-grafiti",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6841,11 +6841,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/urun/zadig-rock-grafiti",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/urun/zadig-rock-grafiti",
-      "sonTarama": "2026-11-22T09:51:32Z",
+      "sonTarama": "2026-12-14T10:06:55Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/zadig-rock-grafiti": {
-      "t": "2026-12-10T18:08:03.416Z",
+      "t": "2026-12-18T09:34:04.398Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/zadig-rock-grafiti",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6858,7 +6858,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/ck-suet-haki-omuz": {
-      "t": "2026-12-10T18:08:12.530Z",
+      "t": "2026-12-18T09:34:11.314Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/ck-suet-haki-omuz",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6871,7 +6871,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/ck-suet-haki-omuz": {
-      "t": "2026-12-10T18:08:11.046Z",
+      "t": "2026-12-18T09:34:11.226Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/ck-suet-haki-omuz",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6884,7 +6884,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/monogram-jakarli-sneaker": {
-      "t": "2026-12-10T18:08:11.985Z",
+      "t": "2026-12-18T09:34:11.193Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/monogram-jakarli-sneaker",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6897,7 +6897,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/ugg-funkette": {
-      "t": "2026-12-10T18:08:18.098Z",
+      "t": "2026-12-18T09:34:17.992Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/ugg-funkette",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6910,7 +6910,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/monogram-jakarli-sneaker": {
-      "t": "2026-12-10T18:08:19.432Z",
+      "t": "2026-12-18T09:34:18.038Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/monogram-jakarli-sneaker",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6919,11 +6919,11 @@
       "getirme": "SUCCESSFUL",
       "canonicalGoogle": "https://www.luxeva-cyprus.com/en/product/monogram-jakarli-sneaker",
       "canonicalSayfa": "https://www.luxeva-cyprus.com/en/product/monogram-jakarli-sneaker",
-      "sonTarama": "2026-11-23T14:59:02Z",
+      "sonTarama": "2026-12-07T14:01:08Z",
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/ugg-funkette": {
-      "t": "2026-12-10T18:08:20.327Z",
+      "t": "2026-12-18T09:34:18.134Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/ugg-funkette",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6936,7 +6936,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/vizon-suet-makosen": {
-      "t": "2026-12-10T18:08:25.702Z",
+      "t": "2026-12-18T09:34:24.793Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/vizon-suet-makosen",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6949,7 +6949,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/vizon-suet-makosen": {
-      "t": "2026-12-10T18:08:26.993Z",
+      "t": "2026-12-18T09:34:24.820Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/vizon-suet-makosen",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6962,7 +6962,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/siyah-fiyonklu-babet": {
-      "t": "2026-12-10T18:08:29.449Z",
+      "t": "2026-12-18T09:34:24.877Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/siyah-fiyonklu-babet",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6975,7 +6975,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/siyah-fiyonklu-babet": {
-      "t": "2026-12-10T18:08:32.876Z",
+      "t": "2026-12-18T09:34:31.627Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/siyah-fiyonklu-babet",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -6988,7 +6988,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/bej-suet-katlamali-cizme": {
-      "t": "2026-12-10T18:08:34.600Z",
+      "t": "2026-12-18T09:34:31.589Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/bej-suet-katlamali-cizme",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7001,7 +7001,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/bej-suet-katlamali-cizme": {
-      "t": "2026-12-10T18:08:36.970Z",
+      "t": "2026-12-18T09:34:31.632Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/bej-suet-katlamali-cizme",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7014,7 +7014,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/steve-madden-leopar-babet": {
-      "t": "2026-12-10T18:08:44.332Z",
+      "t": "2026-12-18T09:34:38.445Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/steve-madden-leopar-babet",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7027,7 +7027,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/kahve-suet-kurk-bot": {
-      "t": "2026-12-10T18:08:40.685Z",
+      "t": "2026-12-18T09:34:38.420Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/kahve-suet-kurk-bot",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7040,7 +7040,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/steve-madden-leopar-babet": {
-      "t": "2026-12-10T18:08:41.927Z",
+      "t": "2026-12-18T09:34:38.424Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/steve-madden-leopar-babet",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7053,7 +7053,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/kahve-suet-kurk-bot": {
-      "t": "2026-12-10T18:08:48.333Z",
+      "t": "2026-12-18T09:34:45.321Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/kahve-suet-kurk-bot",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7066,7 +7066,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/kahve-suet-pelus-cizme": {
-      "t": "2026-12-10T18:08:49.326Z",
+      "t": "2026-12-18T09:34:45.419Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/kahve-suet-pelus-cizme",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7079,7 +7079,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/kahve-suet-pelus-cizme": {
-      "t": "2026-12-10T18:08:51.289Z",
+      "t": "2026-12-18T09:34:45.473Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/kahve-suet-pelus-cizme",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7092,7 +7092,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/bej-suet-puskullu-loafer": {
-      "t": "2026-12-10T18:08:55.937Z",
+      "t": "2026-12-18T09:34:52.147Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/bej-suet-puskullu-loafer",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7105,7 +7105,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/steve-madden-slingback-nude": {
-      "t": "2026-12-10T18:08:56.734Z",
+      "t": "2026-12-18T09:34:52.125Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/steve-madden-slingback-nude",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7118,7 +7118,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/bej-suet-puskullu-loafer": {
-      "t": "2026-12-10T18:09:04.435Z",
+      "t": "2026-12-18T09:34:58.966Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/bej-suet-puskullu-loafer",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7131,7 +7131,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/steve-madden-slingback-nude": {
-      "t": "2026-12-10T18:08:58.453Z",
+      "t": "2026-12-18T09:34:52.269Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/steve-madden-slingback-nude",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7144,7 +7144,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/moon-boot-icon-siyah": {
-      "t": "2026-12-10T18:09:03.038Z",
+      "t": "2026-12-18T09:34:58.899Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/moon-boot-icon-siyah",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7157,7 +7157,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/moon-boot-icon-siyah": {
-      "t": "2026-12-10T18:09:05.720Z",
+      "t": "2026-12-18T09:34:59.070Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/moon-boot-icon-siyah",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7170,7 +7170,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/zimbali-suet-babet": {
-      "t": "2026-12-10T18:09:20.928Z",
+      "t": "2026-12-18T09:35:12.640Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/zimbali-suet-babet",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7183,7 +7183,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/zimbali-suet-babet": {
-      "t": "2026-12-10T18:09:10.308Z",
+      "t": "2026-12-18T09:35:05.702Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/zimbali-suet-babet",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7196,7 +7196,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/siyah-bilekten-bagli-babet": {
-      "t": "2026-12-10T18:09:13.763Z",
+      "t": "2026-12-18T09:35:05.753Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/siyah-bilekten-bagli-babet",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7209,7 +7209,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/siyah-bilekten-bagli-babet": {
-      "t": "2026-12-10T18:09:13.951Z",
+      "t": "2026-12-18T09:35:05.830Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/siyah-bilekten-bagli-babet",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7222,7 +7222,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/tommy-hilfiger-chelsea-vizon": {
-      "t": "2026-12-10T18:09:17.593Z",
+      "t": "2026-12-18T09:35:12.620Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/tommy-hilfiger-chelsea-vizon",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7235,7 +7235,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/tommy-hilfiger-chelsea-vizon": {
-      "t": "2026-12-10T18:09:20.883Z",
+      "t": "2026-12-18T09:35:12.654Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/tommy-hilfiger-chelsea-vizon",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7248,7 +7248,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/siyah-suet-loafer-terlik": {
-      "t": "2026-12-10T18:09:28.370Z",
+      "t": "2026-12-18T09:35:19.428Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/siyah-suet-loafer-terlik",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7261,7 +7261,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/siyah-suet-loafer-terlik": {
-      "t": "2026-12-10T18:09:25.276Z",
+      "t": "2026-12-18T09:35:19.412Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/siyah-suet-loafer-terlik",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7274,7 +7274,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/siyah-diz-ustu-cizme": {
-      "t": "2026-12-10T18:09:32.302Z",
+      "t": "2026-12-18T09:35:26.345Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/siyah-diz-ustu-cizme",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7287,7 +7287,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/siyah-diz-ustu-cizme": {
-      "t": "2026-12-10T18:09:35.642Z",
+      "t": "2026-12-18T09:35:26.339Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/siyah-diz-ustu-cizme",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7300,7 +7300,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/vizon-ceket-pantolon-takim": {
-      "t": "2026-12-10T18:09:28.070Z",
+      "t": "2026-12-18T09:35:19.459Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/vizon-ceket-pantolon-takim",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7313,7 +7313,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/vizon-ceket-pantolon-takim": {
-      "t": "2026-12-10T18:09:35.732Z",
+      "t": "2026-12-18T09:35:26.355Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/vizon-ceket-pantolon-takim",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7326,7 +7326,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/lacivert-denim-takim": {
-      "t": "2026-12-10T18:09:40.036Z",
+      "t": "2026-12-18T09:35:33.211Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/lacivert-denim-takim",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7339,7 +7339,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/lacivert-denim-takim": {
-      "t": "2026-12-10T18:09:43.200Z",
+      "t": "2026-12-18T09:35:33.239Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/lacivert-denim-takim",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7352,7 +7352,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/siyah-pencere-yaka-mini": {
-      "t": "2026-12-10T18:09:43.060Z",
+      "t": "2026-12-18T09:35:33.201Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/siyah-pencere-yaka-mini",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7365,7 +7365,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/siyah-pencere-yaka-mini": {
-      "t": "2026-12-10T18:09:50.417Z",
+      "t": "2026-12-18T09:35:40.667Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/siyah-pencere-yaka-mini",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7378,7 +7378,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/kahve-kurk-ceket": {
-      "t": "2026-12-10T18:09:47.634Z",
+      "t": "2026-12-18T09:35:40.614Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/kahve-kurk-ceket",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7391,7 +7391,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/kahve-kurk-ceket": {
-      "t": "2026-12-10T18:09:50.348Z",
+      "t": "2026-12-18T09:35:40.623Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/kahve-kurk-ceket",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7404,7 +7404,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/bordo-rugan-ceket": {
-      "t": "2026-12-10T18:09:54.843Z",
+      "t": "2026-12-18T09:35:47.703Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/bordo-rugan-ceket",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7417,7 +7417,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/sari-kroko-deri-takim": {
-      "t": "2026-12-10T18:09:57.750Z",
+      "t": "2026-12-18T09:35:47.700Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/sari-kroko-deri-takim",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7430,7 +7430,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/bordo-rugan-ceket": {
-      "t": "2026-12-10T18:09:58.080Z",
+      "t": "2026-12-18T09:35:47.653Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/bordo-rugan-ceket",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7443,7 +7443,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/sari-kroko-deri-takim": {
-      "t": "2026-12-10T18:10:01.835Z",
+      "t": "2026-12-18T09:35:54.862Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/sari-kroko-deri-takim",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7456,7 +7456,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/bordo-tasli-blazer-elbise": {
-      "t": "2026-12-10T18:10:05.485Z",
+      "t": "2026-12-18T09:35:54.818Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/bordo-tasli-blazer-elbise",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7469,7 +7469,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/bordo-tasli-blazer-elbise": {
-      "t": "2026-12-10T18:10:05.224Z",
+      "t": "2026-12-18T09:35:54.848Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/bordo-tasli-blazer-elbise",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7482,7 +7482,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/pembe-dugum-dugmeli-ceket": {
-      "t": "2026-12-10T18:10:08.727Z",
+      "t": "2026-12-18T09:36:01.742Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/pembe-dugum-dugmeli-ceket",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7495,7 +7495,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/kirmizi-tasli-drapeli-mini": {
-      "t": "2026-12-10T18:10:12.631Z",
+      "t": "2026-12-18T09:36:01.716Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/kirmizi-tasli-drapeli-mini",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7508,7 +7508,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/pembe-dugum-dugmeli-ceket": {
-      "t": "2026-12-10T18:10:12.598Z",
+      "t": "2026-12-18T09:36:01.646Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/pembe-dugum-dugmeli-ceket",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7521,7 +7521,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/kirmizi-tasli-drapeli-mini": {
-      "t": "2026-12-10T18:10:15.909Z",
+      "t": "2026-12-18T09:36:08.502Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/kirmizi-tasli-drapeli-mini",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7534,7 +7534,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/desenli-zimbali-takim": {
-      "t": "2026-12-10T18:10:20.694Z",
+      "t": "2026-12-18T09:36:08.573Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/desenli-zimbali-takim",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7547,7 +7547,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/desenli-zimbali-takim": {
-      "t": "2026-12-10T18:10:20.880Z",
+      "t": "2026-12-18T09:36:08.582Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/desenli-zimbali-takim",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7560,7 +7560,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/urun/siyah-kare-yaka-ceket": {
-      "t": "2026-12-10T18:10:23.350Z",
+      "t": "2026-12-18T09:36:17.687Z",
       "denetlenen": "https://www.luxeva-cyprus.com/urun/siyah-kare-yaka-ceket",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
@@ -7573,7 +7573,7 @@
       "httpKod": 200
     },
     "https://luxeva-cyprus.com/en/product/siyah-kare-yaka-ceket": {
-      "t": "2026-12-10T18:10:28.247Z",
+      "t": "2026-12-18T09:36:17.696Z",
       "denetlenen": "https://www.luxeva-cyprus.com/en/product/siyah-kare-yaka-ceket",
       "verdict": "PASS",
       "durum": "Submitted and indexed",
