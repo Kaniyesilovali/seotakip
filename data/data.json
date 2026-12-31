@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-30T10:25:22.689Z",
+  "guncelleme": "2026-12-31T10:28:03.747Z",
   "ozet": {
     "toplamSite": 5,
     "ortalamaSeoPuan": 92,
@@ -545,161 +545,307 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 88,
-        "masaustuPuan": 100,
-        "lcp": 3.1,
-        "inp": 9,
-        "cls": 0,
+        "mobilPuan": 98,
+        "masaustuPuan": 99,
+        "lcp": 1.1,
+        "inp": 51,
+        "cls": 0.08,
         "erisilebilirlik": 95,
         "enIyiUygulama": 100,
         "lighthouseSeo": 100,
         "kaynak": "lab"
       },
       "indeks": {
-        "indeksli": 74,
-        "indekssiz": 18,
-        "aksiyonGereken": 18,
+        "indeksli": 1,
+        "indekssiz": 91,
+        "aksiyonGereken": 90,
         "kontrolEdilen": 92,
         "toplamSayfa": 92,
-        "dususVar": false,
+        "dususVar": true,
         "nedenler": [
           {
-            "neden": "Gönderildi ve indekslendi",
-            "adet": 74,
-            "sorun": false,
-            "cozum": "",
-            "ornekler": [
-              "/tr",
-              "/en",
-              "/tr/hizmetler"
-            ]
-          },
-          {
             "neden": "Google bu URL'i bilmiyor",
-            "adet": 13,
+            "adet": 90,
             "sorun": true,
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver.",
             "ornekler": [
-              "/tr/blog/nd-ancestral-grain-az-tahilli-mama",
-              "/en/blog/nd-ancestral-grain-pet-food",
-              "/tr/blog/nd-pumpkin-balkabakli-mama"
+              "/en",
+              "/tr/hizmetler",
+              "/en/services"
             ]
           },
           {
-            "neden": "Bulunamadı (404)",
-            "adet": 3,
-            "sorun": true,
-            "cozum": "Sitemap'ten çıkar veya doğru sayfaya 301 ver.",
+            "neden": "Yönlendirme içeren sayfa",
+            "adet": 1,
+            "sorun": false,
+            "cozum": "Normal. Sitemap'te duruyorsa çıkar.",
             "ornekler": [
-              "/en/blog/tick-borne-diseases-in-dogs",
-              "/en/blog/blood-tests-for-cats-and-dogs",
-              "/en/blog/vomiting-diarrhoea-cats-dogs"
+              "/tr"
             ]
           },
           {
-            "neden": "'noindex' etiketiyle hariç tutuldu",
-            "adet": 2,
-            "sorun": true,
-            "cozum": "Kasıtlı değilse <meta name=\"robots\" content=\"noindex\"> etiketini kaldır.",
+            "neden": "Gönderildi ve indekslendi",
+            "adet": 1,
+            "sorun": false,
+            "cozum": "",
             "ornekler": [
-              "/tr/gizlilik",
-              "/en/privacy"
+              "/en/blog/internal-parasites-cats-dogs"
             ]
           }
         ],
         "sorunlu": [
           {
+            "yol": "/en",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/hizmetler",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/services",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/hakkimizda",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/about",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/iletisim",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/contact",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
             "yol": "/tr/gizlilik",
-            "neden": "'noindex' etiketiyle hariç tutuldu",
-            "cozum": "Kasıtlı değilse <meta name=\"robots\" content=\"noindex\"> etiketini kaldır."
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
             "yol": "/en/privacy",
-            "neden": "'noindex' etiketiyle hariç tutuldu",
-            "cozum": "Kasıtlı değilse <meta name=\"robots\" content=\"noindex\"> etiketini kaldır."
-          },
-          {
-            "yol": "/en/blog/tick-borne-diseases-in-dogs",
-            "neden": "Bulunamadı (404)",
-            "cozum": "Sitemap'ten çıkar veya doğru sayfaya 301 ver."
-          },
-          {
-            "yol": "/en/blog/blood-tests-for-cats-and-dogs",
-            "neden": "Bulunamadı (404)",
-            "cozum": "Sitemap'ten çıkar veya doğru sayfaya 301 ver."
-          },
-          {
-            "yol": "/tr/blog/nd-ancestral-grain-az-tahilli-mama",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
-            "yol": "/en/blog/nd-ancestral-grain-pet-food",
+            "yol": "/tr/hizmetler/genel-muayene",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
-            "yol": "/tr/blog/nd-pumpkin-balkabakli-mama",
+            "yol": "/en/services/general-checkup",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
-            "yol": "/en/blog/nd-pumpkin-pet-food",
+            "yol": "/tr/hizmetler/asilama",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
-            "yol": "/tr/blog/kucuk-hayvan-cerrahisi",
+            "yol": "/en/services/vaccination",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
-            "yol": "/en/blog/small-animal-surgery",
+            "yol": "/tr/hizmetler/cerrahi",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
-            "yol": "/en/blog/vomiting-diarrhoea-cats-dogs",
-            "neden": "Bulunamadı (404)",
-            "cozum": "Sitemap'ten çıkar veya doğru sayfaya 301 ver."
-          },
-          {
-            "yol": "/tr/blog/cam-kese-tirtili",
+            "yol": "/en/services/surgery",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
-            "yol": "/en/blog/pine-processionary-caterpillar",
+            "yol": "/tr/hizmetler/dis-bakimi",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
-            "yol": "/tr/blog/kedi-kopek-ic-parazit",
+            "yol": "/en/services/dental-care",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
-            "yol": "/tr/blog/kedi-kopek-kilo-kontrolu",
+            "yol": "/tr/hizmetler/radyoloji",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
-            "yol": "/en/blog/weight-control-cats-dogs",
+            "yol": "/en/services/radiology",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
-            "yol": "/tr/blog/avrupa-veteriner-ilaclari",
+            "yol": "/tr/hizmetler/acil-hizmet",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
-            "yol": "/en/blog/european-veterinary-medicines",
+            "yol": "/en/services/emergency",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/hizmetler/laboratuvar",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/services/laboratory",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/hizmetler/pet-kuafor",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/services/pet-grooming",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/hizmetler/beslenme-danismanligi",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/services/nutrition-consulting",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/blog",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/blog",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/blog/kopek-asi-takvimi",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/blog/dog-vaccination-schedule",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/blog/kedilerde-dis-bakimi",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/blog/cat-dental-care",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/blog/yaz-sicaginda-evcil-hayvan",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/blog/summer-heat-pet-safety",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/blog/yaz-aylarinda-ektoparazit-koruma",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/blog/ectoparasite-protection-summer",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/blog/acil-veteriner-belirtileri",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/blog/pet-emergency-signs",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/blog/yavru-kedi-asi-takvimi",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/blog/kitten-vaccination-schedule",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/blog/farmina-nd-mama-rehberi",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/blog/farmina-nd-pet-food-guide",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/blog/kedilerde-idrar-tikanikligi",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/blog/cat-urinary-blockage",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/blog/zehirli-yiyecekler-ve-bitkiler",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/blog/toxic-foods-and-plants-for-pets",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/blog/kedi-kopek-otitis-eksterna",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/blog/otitis-externa-cats-dogs",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/blog/kopeklerde-leishmaniasis",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2026-12-30T10:25:08.333Z"
+        "tarih": "2026-12-31T10:22:36.805Z"
       },
       "aiBotlar": null,
       "geo": {
@@ -712,7 +858,7 @@
           "kelime": "nöbetçi veteriner lefkoşa",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 22,
+          "gosterim": 20,
           "tik": 3
         },
         {
@@ -733,34 +879,34 @@
           "kelime": "veteriner",
           "pozisyon": 8,
           "onceki": 8,
-          "gosterim": 149,
+          "gosterim": 144,
           "tik": 1
         },
         {
           "kelime": "ancestral grain ne demek",
           "pozisyon": 5,
           "onceki": 6,
-          "gosterim": 89,
-          "tik": 1
-        },
-        {
-          "kelime": "nöbetçi veteriner kktc",
-          "pozisyon": 2,
-          "onceki": 2,
-          "gosterim": 23,
+          "gosterim": 86,
           "tik": 1
         },
         {
           "kelime": "gönyeli veteriner",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 22,
+          "gosterim": 21,
+          "tik": 1
+        },
+        {
+          "kelime": "nöbetçi veteriner kktc",
+          "pozisyon": 2,
+          "onceki": 2,
+          "gosterim": 20,
           "tik": 1
         },
         {
           "kelime": "animare veteriner kliniği",
           "pozisyon": 11,
-          "onceki": 9,
+          "onceki": 10,
           "gosterim": 17,
           "tik": 1
         },
@@ -780,9 +926,9 @@
         },
         {
           "kelime": "lefkoşa veteriner",
-          "pozisyon": 13,
-          "onceki": 13,
-          "gosterim": 12,
+          "pozisyon": 12,
+          "onceki": 12,
+          "gosterim": 13,
           "tik": 1
         },
         {
@@ -801,16 +947,16 @@
         },
         {
           "kelime": "cat dental care",
-          "pozisyon": 25,
-          "onceki": 26,
-          "gosterim": 267,
+          "pozisyon": 28,
+          "onceki": 28,
+          "gosterim": 153,
           "tik": 0
         },
         {
           "kelime": "anima vet clinic",
-          "pozisyon": 9,
-          "onceki": 7,
-          "gosterim": 64,
+          "pozisyon": 8,
+          "onceki": 8,
+          "gosterim": 63,
           "tik": 0
         }
       ],
@@ -819,25 +965,25 @@
       "icerikBoslugu": [
         {
           "kelime": "cat dental care",
-          "hacim": 267,
-          "rakipPoz": 25,
+          "hacim": 153,
+          "rakipPoz": 28,
           "tip": "firsat"
         },
         {
           "kelime": "veteriner",
-          "hacim": 149,
+          "hacim": 144,
           "rakipPoz": 8,
           "tip": "firsat"
         },
         {
           "kelime": "anima vet clinic",
-          "hacim": 64,
-          "rakipPoz": 9,
+          "hacim": 63,
+          "rakipPoz": 8,
           "tip": "firsat"
         },
         {
           "kelime": "animed vet clinic",
-          "hacim": 53,
+          "hacim": 55,
           "rakipPoz": 11,
           "tip": "firsat"
         },
@@ -849,20 +995,20 @@
         },
         {
           "kelime": "animal care",
-          "hacim": 15,
-          "rakipPoz": 20,
+          "hacim": 16,
+          "rakipPoz": 19,
           "tip": "firsat"
         },
         {
           "kelime": "cat dental hygiene",
-          "hacim": 15,
+          "hacim": 16,
           "rakipPoz": 44,
           "tip": "firsat"
         },
         {
-          "kelime": "cat dental cleaning",
-          "hacim": 14,
-          "rakipPoz": 23,
+          "kelime": "lefkoşa veteriner",
+          "hacim": 13,
+          "rakipPoz": 12,
           "tip": "firsat"
         },
         {
@@ -872,25 +1018,25 @@
           "tip": "firsat"
         },
         {
-          "kelime": "lefkoşa veteriner",
-          "hacim": 12,
-          "rakipPoz": 13,
+          "kelime": "animalcare veterinary center",
+          "hacim": 11,
+          "rakipPoz": 12,
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-30",
+      "siralamaTarih": "2026-12-31",
       "siralamaPencere": {
-        "baslangic": "2026-11-30",
-        "bitis": "2026-12-27"
+        "baslangic": "2026-12-01",
+        "bitis": "2026-12-28"
       },
-      "hizTarih": "2026-12-30",
+      "hizTarih": "2026-12-31",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
       "_indeksGercek": true,
       "_geoGercek": true,
       "taramaHatasi": {
-        "tarih": "2026-12-30T10:23:03.111Z",
+        "tarih": "2026-12-31T10:17:20.522Z",
         "sayfa": 1,
         "oncekiSayfa": 92,
         "neden": [
@@ -1449,10 +1595,10 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 88,
+        "mobilPuan": 98,
         "masaustuPuan": 100,
-        "lcp": 2.9,
-        "inp": 109,
+        "lcp": 1.1,
+        "inp": 161,
         "cls": 0.02,
         "erisilebilirlik": 96,
         "enIyiUygulama": 100,
@@ -1460,16 +1606,16 @@
         "kaynak": "lab"
       },
       "indeks": {
-        "indeksli": 116,
-        "indekssiz": 7,
-        "aksiyonGereken": 7,
+        "indeksli": 109,
+        "indekssiz": 14,
+        "aksiyonGereken": 14,
         "kontrolEdilen": 123,
         "toplamSayfa": 123,
-        "dususVar": false,
+        "dususVar": true,
         "nedenler": [
           {
             "neden": "Gönderildi ve indekslendi",
-            "adet": 116,
+            "adet": 109,
             "sorun": false,
             "cozum": "",
             "ornekler": [
@@ -1480,22 +1626,24 @@
           },
           {
             "neden": "Tarandı — şu anda indekslenmedi",
-            "adet": 6,
+            "adet": 9,
             "sorun": true,
             "cozum": "Kalite sorunu: içerik ince/kopya. Derinleştir, özgünleştir, iç link ver.",
             "ornekler": [
               "/en/blog/burnout-syndrome.html",
-              "/en/blog/what-is-adhd-symptoms-in-children.html",
-              "/blog/dehb-belirtileri-cocuk.html"
+              "/en/blog/is-online-therapy-effective.html",
+              "/en/blog/parent-counselling.html"
             ]
           },
           {
-            "neden": "Bulundu — şu anda indekslenmedi",
-            "adet": 1,
+            "neden": "Google bu URL'i bilmiyor",
+            "adet": 5,
             "sorun": true,
-            "cozum": "Tarama bütçesi zayıf: iç linkleme artır, sitemap'i temizle, sunucuyu hızlandır.",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver.",
             "ornekler": [
-              "/blog/ogrenme-guclugu-belirtileri.html"
+              "/en/blog",
+              "/en",
+              "/en/services"
             ]
           }
         ],
@@ -1506,9 +1654,39 @@
             "cozum": "Kalite sorunu: içerik ince/kopya. Derinleştir, özgünleştir, iç link ver."
           },
           {
+            "yol": "/en/blog",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/blog/is-online-therapy-effective.html",
+            "neden": "Tarandı — şu anda indekslenmedi",
+            "cozum": "Kalite sorunu: içerik ince/kopya. Derinleştir, özgünleştir, iç link ver."
+          },
+          {
+            "yol": "/en/blog/parent-counselling.html",
+            "neden": "Tarandı — şu anda indekslenmedi",
+            "cozum": "Kalite sorunu: içerik ince/kopya. Derinleştir, özgünleştir, iç link ver."
+          },
+          {
+            "yol": "/en/blog/school-refusal-in-children.html",
+            "neden": "Tarandı — şu anda indekslenmedi",
+            "cozum": "Kalite sorunu: içerik ince/kopya. Derinleştir, özgünleştir, iç link ver."
+          },
+          {
             "yol": "/en/blog/what-is-adhd-symptoms-in-children.html",
             "neden": "Tarandı — şu anda indekslenmedi",
             "cozum": "Kalite sorunu: içerik ince/kopya. Derinleştir, özgünleştir, iç link ver."
+          },
+          {
+            "yol": "/en",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/services",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
             "yol": "/blog/dehb-belirtileri-cocuk.html",
@@ -1517,8 +1695,8 @@
           },
           {
             "yol": "/blog/ogrenme-guclugu-belirtileri.html",
-            "neden": "Bulundu — şu anda indekslenmedi",
-            "cozum": "Tarama bütçesi zayıf: iç linkleme artır, sitemap'i temizle, sunucuyu hızlandır."
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
             "yol": "/blog/sinav-kaygisiyla-bas-etme.html",
@@ -1534,9 +1712,14 @@
             "yol": "/blog/universite-ogrencileri-psikolojik-destek.html",
             "neden": "Tarandı — şu anda indekslenmedi",
             "cozum": "Kalite sorunu: içerik ince/kopya. Derinleştir, özgünleştir, iç link ver."
+          },
+          {
+            "yol": "/hizmetler",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2026-12-30T10:25:15.806Z"
+        "tarih": "2026-12-31T10:26:33.039Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -1545,22 +1728,15 @@
           "kelime": "mağusa psikolog",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 47,
+          "gosterim": 49,
           "tik": 6
         },
         {
           "kelime": "psikolog",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 515,
+          "gosterim": 513,
           "tik": 5
-        },
-        {
-          "kelime": "kktc psikolog",
-          "pozisyon": 12,
-          "onceki": 47,
-          "gosterim": 11,
-          "tik": 1
         },
         {
           "kelime": "couple therapy",
@@ -1580,49 +1756,42 @@
           "kelime": "developmental trauma treatment cyprus",
           "pozisyon": 17,
           "onceki": 15,
-          "gosterim": 135,
+          "gosterim": 123,
           "tik": 0
         },
         {
           "kelime": "childhood trauma treatment cyprus",
-          "pozisyon": 25,
+          "pozisyon": 27,
           "onceki": 20,
-          "gosterim": 108,
+          "gosterim": 93,
           "tik": 0
         },
         {
           "kelime": "complex trauma treatment cyprus",
           "pozisyon": 20,
           "onceki": 19,
-          "gosterim": 61,
+          "gosterim": 53,
           "tik": 0
         },
         {
           "kelime": "emotional trauma treatment cyprus",
           "pozisyon": 35,
-          "onceki": 40,
-          "gosterim": 46,
+          "onceki": 39,
+          "gosterim": 40,
           "tik": 0
         },
         {
           "kelime": "complex ptsd treatment cyprus",
-          "pozisyon": 41,
-          "onceki": 46,
-          "gosterim": 37,
+          "pozisyon": 40,
+          "onceki": 47,
+          "gosterim": 34,
           "tik": 0
         },
         {
           "kelime": "c-ptsd treatment cyprus",
           "pozisyon": 21,
           "onceki": 21,
-          "gosterim": 23,
-          "tik": 0
-        },
-        {
-          "kelime": "anksiyete nedir",
-          "pozisyon": 50,
-          "onceki": 59,
-          "gosterim": 16,
+          "gosterim": 24,
           "tik": 0
         },
         {
@@ -1630,6 +1799,13 @@
           "pozisyon": 32,
           "onceki": 32,
           "gosterim": 15,
+          "tik": 0
+        },
+        {
+          "kelime": "anksiyete nedir",
+          "pozisyon": 52,
+          "onceki": 58,
+          "gosterim": 14,
           "tik": 0
         },
         {
@@ -1645,6 +1821,13 @@
           "onceki": 32,
           "gosterim": 12,
           "tik": 0
+        },
+        {
+          "kelime": "anx meaning",
+          "pozisyon": 10,
+          "onceki": 10,
+          "gosterim": 11,
+          "tik": 0
         }
       ],
       "rakip": [],
@@ -1652,44 +1835,38 @@
       "icerikBoslugu": [
         {
           "kelime": "developmental trauma treatment cyprus",
-          "hacim": 135,
+          "hacim": 123,
           "rakipPoz": 17,
           "tip": "firsat"
         },
         {
           "kelime": "childhood trauma treatment cyprus",
-          "hacim": 108,
-          "rakipPoz": 25,
+          "hacim": 93,
+          "rakipPoz": 27,
           "tip": "firsat"
         },
         {
           "kelime": "complex trauma treatment cyprus",
-          "hacim": 61,
+          "hacim": 53,
           "rakipPoz": 20,
           "tip": "firsat"
         },
         {
           "kelime": "emotional trauma treatment cyprus",
-          "hacim": 46,
+          "hacim": 40,
           "rakipPoz": 35,
           "tip": "firsat"
         },
         {
           "kelime": "complex ptsd treatment cyprus",
-          "hacim": 37,
-          "rakipPoz": 41,
+          "hacim": 34,
+          "rakipPoz": 40,
           "tip": "firsat"
         },
         {
           "kelime": "c-ptsd treatment cyprus",
-          "hacim": 23,
+          "hacim": 24,
           "rakipPoz": 21,
-          "tip": "firsat"
-        },
-        {
-          "kelime": "anksiyete nedir",
-          "hacim": 16,
-          "rakipPoz": 50,
           "tip": "firsat"
         },
         {
@@ -1709,20 +1886,26 @@
           "hacim": 12,
           "rakipPoz": 32,
           "tip": "firsat"
+        },
+        {
+          "kelime": "anx meaning",
+          "hacim": 11,
+          "rakipPoz": 10,
+          "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-30",
+      "siralamaTarih": "2026-12-31",
       "siralamaPencere": {
-        "baslangic": "2026-11-30",
-        "bitis": "2026-12-27"
+        "baslangic": "2026-12-01",
+        "bitis": "2026-12-28"
       },
-      "hizTarih": "2026-12-30",
+      "hizTarih": "2026-12-31",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
       "_indeksGercek": true,
       "taramaHatasi": {
-        "tarih": "2026-12-30T10:23:05.057Z",
+        "tarih": "2026-12-31T10:17:22.462Z",
         "sayfa": 1,
         "oncekiSayfa": 123,
         "neden": [
@@ -2726,51 +2909,248 @@
       "hiz": {
         "mobilPuan": 89,
         "masaustuPuan": 99,
-        "lcp": 3.5,
+        "lcp": 3.7,
         "inp": 0,
-        "cls": 0.02,
+        "cls": 0,
         "erisilebilirlik": 96,
         "enIyiUygulama": 100,
         "lighthouseSeo": 100,
         "kaynak": "lab"
       },
       "indeks": {
-        "indeksli": 149,
-        "indekssiz": 1,
-        "aksiyonGereken": 1,
+        "indeksli": 110,
+        "indekssiz": 40,
+        "aksiyonGereken": 40,
         "kontrolEdilen": 150,
         "toplamSayfa": 150,
-        "dususVar": false,
+        "dususVar": true,
         "nedenler": [
           {
             "neden": "Gönderildi ve indekslendi",
-            "adet": 149,
+            "adet": 110,
             "sorun": false,
             "cozum": "",
+            "ornekler": [
+              "/en/areas",
+              "/tr/bolge",
+              "/ru/rayony"
+            ]
+          },
+          {
+            "neden": "Google bu URL'i bilmiyor",
+            "adet": 40,
+            "sorun": true,
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver.",
             "ornekler": [
               "/en",
               "/tr",
               "/ru"
             ]
-          },
-          {
-            "neden": "Google bu URL'i bilmiyor",
-            "adet": 1,
-            "sorun": true,
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver.",
-            "ornekler": [
-              "/ru/marshruty/transfer-aeroport-pafos-lapta"
-            ]
           }
         ],
         "sorunlu": [
+          {
+            "yol": "/en",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/ru",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/book",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/rezervasyon",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/ru/bronirovanie",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/routes",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/guzergahlar",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/ru/marshruty",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/blog",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/blog",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/ru/blog",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/about",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/hakkimizda",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/ru/o-nas",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/contact",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/iletisim",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/ru/kontakty",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/faq",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/sss",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/ru/voprosy-i-otvety",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/privacy",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/gizlilik-politikasi",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/ru/politika-konfidentsialnosti",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/terms",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/kullanim-kosullari",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/ru/usloviya-ispolzovaniya",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/routes/ercan-airport-to-nicosia",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/guzergahlar/ercan-havalimani-lefkosa-transfer",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/ru/marshruty/transfer-aeroport-erdzhan-nikosiya",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/routes/ercan-airport-to-kyrenia",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/guzergahlar/ercan-havalimani-girne-transfer",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/ru/marshruty/transfer-aeroport-erdzhan-kireniya",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/en/routes/ercan-airport-to-kyrenia-hotels",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/guzergahlar/ercan-havalimani-girne-otelleri-transfer",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/ru/marshruty/transfer-aeroport-erdzhan-oteli-kirenii",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/guzergahlar/ercan-havalimani-gazimagusa-transfer",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/ru/marshruty/transfer-aeroport-erdzhan-famagusta",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
+          {
+            "yol": "/tr/guzergahlar/ercan-havalimani-iskele-long-beach-transfer",
+            "neden": "Google bu URL'i bilmiyor",
+            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
+          },
           {
             "yol": "/ru/marshruty/transfer-aeroport-pafos-lapta",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2026-12-30T10:25:15.809Z"
+        "tarih": "2026-12-31T10:28:03.745Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -2786,7 +3166,7 @@
           "kelime": "lefke taksi numarası",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 12,
+          "gosterim": 10,
           "tik": 1
         },
         {
@@ -2800,21 +3180,21 @@
           "kelime": "bostancı sınır kapısı",
           "pozisyon": 4,
           "onceki": 5,
-          "gosterim": 106,
+          "gosterim": 110,
           "tik": 0
         },
         {
           "kelime": "altınkum plajı kktc",
-          "pozisyon": 47,
-          "onceki": 48,
-          "gosterim": 103,
+          "pozisyon": 46,
+          "onceki": 50,
+          "gosterim": 102,
           "tik": 0
         },
         {
           "kelime": "girnede nerede denize girilir",
           "pozisyon": 88,
           "onceki": 88,
-          "gosterim": 41,
+          "gosterim": 39,
           "tik": 0
         },
         {
@@ -2825,31 +3205,31 @@
           "tik": 0
         },
         {
-          "kelime": "de larnaca a famagusta",
-          "pozisyon": 20,
-          "onceki": 25,
+          "kelime": "enver taksi lefke",
+          "pozisyon": 9,
+          "onceki": 8,
           "gosterim": 23,
           "tik": 0
         },
         {
-          "kelime": "enver taksi lefke",
-          "pozisyon": 9,
-          "onceki": 8,
+          "kelime": "de larnaca a famagusta",
+          "pozisyon": 20,
+          "onceki": 25,
           "gosterim": 22,
+          "tik": 0
+        },
+        {
+          "kelime": "golden beach karpaz",
+          "pozisyon": 11,
+          "onceki": 11,
+          "gosterim": 20,
           "tik": 0
         },
         {
           "kelime": "ercan airport",
           "pozisyon": 16,
           "onceki": 15,
-          "gosterim": 18,
-          "tik": 0
-        },
-        {
-          "kelime": "golden beach karpaz",
-          "pozisyon": 12,
-          "onceki": 12,
-          "gosterim": 17,
+          "gosterim": 16,
           "tik": 0
         },
         {
@@ -2867,16 +3247,16 @@
           "tik": 0
         },
         {
-          "kelime": "bostancı kıbrıs",
-          "pozisyon": 11,
-          "onceki": 11,
-          "gosterim": 5,
+          "kelime": "golden beach north cyprus",
+          "pozisyon": 52,
+          "onceki": 52,
+          "gosterim": 6,
           "tik": 0
         },
         {
-          "kelime": "esentepe taksi",
-          "pozisyon": 58,
-          "onceki": 57,
+          "kelime": "bostancı kıbrıs",
+          "pozisyon": 11,
+          "onceki": 11,
           "gosterim": 5,
           "tik": 0
         }
@@ -2886,47 +3266,47 @@
       "icerikBoslugu": [
         {
           "kelime": "altınkum plajı kktc",
-          "hacim": 103,
-          "rakipPoz": 47,
-          "tip": "firsat"
-        },
-        {
-          "kelime": "de larnaca a famagusta",
-          "hacim": 23,
-          "rakipPoz": 20,
+          "hacim": 102,
+          "rakipPoz": 46,
           "tip": "firsat"
         },
         {
           "kelime": "enver taksi lefke",
-          "hacim": 22,
+          "hacim": 23,
           "rakipPoz": 9,
           "tip": "firsat"
         },
         {
-          "kelime": "ercan airport",
-          "hacim": 18,
-          "rakipPoz": 16,
+          "kelime": "de larnaca a famagusta",
+          "hacim": 22,
+          "rakipPoz": 20,
           "tip": "firsat"
         },
         {
           "kelime": "golden beach karpaz",
-          "hacim": 17,
-          "rakipPoz": 12,
+          "hacim": 20,
+          "rakipPoz": 11,
+          "tip": "firsat"
+        },
+        {
+          "kelime": "ercan airport",
+          "hacim": 16,
+          "rakipPoz": 16,
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-30",
+      "siralamaTarih": "2026-12-31",
       "siralamaPencere": {
-        "baslangic": "2026-11-30",
-        "bitis": "2026-12-27"
+        "baslangic": "2026-12-01",
+        "bitis": "2026-12-28"
       },
-      "hizTarih": "2026-12-30",
+      "hizTarih": "2026-12-31",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
       "_indeksGercek": true,
       "taramaHatasi": {
-        "tarih": "2026-12-30T10:23:07.031Z",
+        "tarih": "2026-12-31T10:17:24.357Z",
         "sayfa": 1,
         "oncekiSayfa": 200,
         "neden": [
@@ -4057,10 +4437,10 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 78,
+        "mobilPuan": 95,
         "masaustuPuan": 97,
-        "lcp": 4.2,
-        "inp": 2,
+        "lcp": 2.6,
+        "inp": 125,
         "cls": 0,
         "erisilebilirlik": 100,
         "enIyiUygulama": 100,
@@ -4088,7 +4468,7 @@
           }
         ],
         "sorunlu": [],
-        "tarih": "2026-12-30T10:25:22.688Z"
+        "tarih": "2026-12-31T10:28:03.746Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -4118,7 +4498,7 @@
           "kelime": "coach bags cyprus",
           "pozisyon": 10,
           "onceki": 10,
-          "gosterim": 71,
+          "gosterim": 74,
           "tik": 1
         },
         {
@@ -4139,7 +4519,7 @@
           "kelime": "coach cyprus",
           "pozisyon": 10,
           "onceki": 9,
-          "gosterim": 36,
+          "gosterim": 37,
           "tik": 0
         },
         {
@@ -4150,24 +4530,17 @@
           "tik": 0
         },
         {
-          "kelime": "jwpei cyprus",
-          "pozisyon": 10,
-          "onceki": 10,
+          "kelime": "girne çanta mağazaları",
+          "pozisyon": 9,
+          "onceki": 8,
           "gosterim": 10,
           "tik": 0
         },
         {
-          "kelime": "girne çanta mağazaları",
-          "pozisyon": 9,
-          "onceki": 8,
-          "gosterim": 9,
-          "tik": 0
-        },
-        {
-          "kelime": "how do i protect a designer bag from salt air at the beach?",
-          "pozisyon": 7,
-          "onceki": 5,
-          "gosterim": 9,
+          "kelime": "jwpei cyprus",
+          "pozisyon": 10,
+          "onceki": 10,
+          "gosterim": 10,
           "tik": 0
         },
         {
@@ -4181,6 +4554,13 @@
           "kelime": "carey logo sneakers",
           "pozisyon": 4,
           "onceki": 4,
+          "gosterim": 8,
+          "tik": 0
+        },
+        {
+          "kelime": "how do i protect a designer bag from salt air at the beach?",
+          "pozisyon": 7,
+          "onceki": 5,
           "gosterim": 8,
           "tik": 0
         },
@@ -4204,13 +4584,13 @@
       "icerikBoslugu": [
         {
           "kelime": "coach bags cyprus",
-          "hacim": 71,
+          "hacim": 74,
           "rakipPoz": 10,
           "tip": "firsat"
         },
         {
           "kelime": "coach cyprus",
-          "hacim": 36,
+          "hacim": 37,
           "rakipPoz": 10,
           "tip": "firsat"
         },
@@ -4233,15 +4613,15 @@
           "tip": "firsat"
         },
         {
-          "kelime": "jwpei cyprus",
+          "kelime": "girne çanta mağazaları",
           "hacim": 10,
-          "rakipPoz": 10,
+          "rakipPoz": 9,
           "tip": "firsat"
         },
         {
-          "kelime": "girne çanta mağazaları",
-          "hacim": 9,
-          "rakipPoz": 9,
+          "kelime": "jwpei cyprus",
+          "hacim": 10,
+          "rakipPoz": 10,
           "tip": "firsat"
         },
         {
@@ -4251,18 +4631,18 @@
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-30",
+      "siralamaTarih": "2026-12-31",
       "siralamaPencere": {
-        "baslangic": "2026-11-30",
-        "bitis": "2026-12-27"
+        "baslangic": "2026-12-01",
+        "bitis": "2026-12-28"
       },
-      "hizTarih": "2026-12-30",
+      "hizTarih": "2026-12-31",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
       "_indeksGercek": true,
       "taramaHatasi": {
-        "tarih": "2026-12-30T10:23:09.832Z",
+        "tarih": "2026-12-31T10:17:26.995Z",
         "sayfa": 1,
         "oncekiSayfa": 190,
         "neden": [
@@ -4273,6 +4653,10 @@
           {
             "kod": "sitemap-bos",
             "mesaj": "sitemap.xml 190 URL yerine 0 URL verdi — XML yerine HTML donmus olabilir"
+          },
+          {
+            "kod": "robots-kayboldu",
+            "mesaj": "robots.txt duz metin yerine HTML dondu — dosya \"yok\" sayildi"
           },
           {
             "kod": "icerik-bos",
@@ -5522,7 +5906,7 @@
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2026-12-30T10:25:22.689Z"
+        "tarih": "2026-12-31T10:28:03.747Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -5530,78 +5914,78 @@
         {
           "kelime": "anadolu sigorta kktc",
           "pozisyon": 8,
-          "onceki": 25,
-          "gosterim": 32,
+          "onceki": 19,
+          "gosterim": 27,
           "tik": 2
         },
         {
           "kelime": "kktc sigorta bilgi merkezi",
           "pozisyon": 6,
           "onceki": 5,
-          "gosterim": 140,
+          "gosterim": 138,
           "tik": 1
         },
         {
           "kelime": "zirve sigorta",
           "pozisyon": 8,
           "onceki": 8,
-          "gosterim": 34,
+          "gosterim": 29,
           "tik": 1
         },
         {
           "kelime": "kktc sağlık sigortası",
           "pozisyon": 9,
           "onceki": 10,
-          "gosterim": 25,
+          "gosterim": 23,
           "tik": 1
         },
         {
           "kelime": "zurich sigorta kktc",
           "pozisyon": 6,
           "onceki": 6,
-          "gosterim": 10,
+          "gosterim": 9,
           "tik": 1
         },
         {
           "kelime": "aveon sigorta",
-          "pozisyon": 11,
+          "pozisyon": 15,
           "onceki": 3,
-          "gosterim": 3,
+          "gosterim": 2,
           "tik": 1
         },
         {
           "kelime": "creditwest pert",
           "pozisyon": 8,
           "onceki": 9,
-          "gosterim": 144,
+          "gosterim": 135,
           "tik": 0
         },
         {
           "kelime": "can sigorta kktc",
           "pozisyon": 7,
           "onceki": 7,
-          "gosterim": 40,
+          "gosterim": 41,
           "tik": 0
         },
         {
           "kelime": "ascan sigorta",
           "pozisyon": 6,
           "onceki": 7,
-          "gosterim": 33,
+          "gosterim": 32,
           "tik": 0
         },
         {
           "kelime": "bicare insurance",
-          "pozisyon": 8,
+          "pozisyon": 7,
           "onceki": 15,
-          "gosterim": 26,
+          "gosterim": 27,
           "tik": 0
         },
         {
           "kelime": "capital sigorta kktc",
           "pozisyon": 7,
           "onceki": 7,
-          "gosterim": 20,
+          "gosterim": 22,
           "tik": 0
         },
         {
@@ -5614,8 +5998,8 @@
         {
           "kelime": "commercial insurance",
           "pozisyon": 49,
-          "onceki": 46,
-          "gosterim": 18,
+          "onceki": 36,
+          "gosterim": 17,
           "tik": 0
         },
         {
@@ -5638,25 +6022,25 @@
       "icerikBoslugu": [
         {
           "kelime": "creditwest pert",
-          "hacim": 144,
+          "hacim": 135,
           "rakipPoz": 8,
           "tip": "firsat"
         },
         {
           "kelime": "zirve sigorta",
-          "hacim": 34,
+          "hacim": 29,
           "rakipPoz": 8,
           "tip": "firsat"
         },
         {
           "kelime": "anadolu sigorta kktc",
-          "hacim": 32,
+          "hacim": 27,
           "rakipPoz": 8,
           "tip": "firsat"
         },
         {
           "kelime": "kktc sağlık sigortası",
-          "hacim": 25,
+          "hacim": 23,
           "rakipPoz": 9,
           "tip": "firsat"
         },
@@ -5668,7 +6052,7 @@
         },
         {
           "kelime": "commercial insurance",
-          "hacim": 18,
+          "hacim": 17,
           "rakipPoz": 49,
           "tip": "firsat"
         },
@@ -5691,18 +6075,18 @@
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-30",
+      "siralamaTarih": "2026-12-31",
       "siralamaPencere": {
-        "baslangic": "2026-11-30",
-        "bitis": "2026-12-27"
+        "baslangic": "2026-12-01",
+        "bitis": "2026-12-28"
       },
-      "hizTarih": "2026-12-30",
+      "hizTarih": "2026-12-31",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
       "_indeksGercek": true,
       "taramaHatasi": {
-        "tarih": "2026-12-30T10:23:11.321Z",
+        "tarih": "2026-12-31T10:17:28.464Z",
         "sayfa": 1,
         "oncekiSayfa": 200,
         "neden": [
@@ -6124,7 +6508,7 @@
     {
       "seviye": "kritik",
       "site": "animare",
-      "mesaj": "Tarama basarisiz (2026-12-30): sayfa-cokusu, sitemap-bos, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
+      "mesaj": "Tarama basarisiz (2026-12-31): sayfa-cokusu, sitemap-bos, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
     },
     {
       "seviye": "uyari",
@@ -6139,7 +6523,7 @@
     {
       "seviye": "kritik",
       "site": "magusapsikoloji",
-      "mesaj": "Tarama basarisiz (2026-12-30): sayfa-cokusu, sitemap-bos, robots-kayboldu, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
+      "mesaj": "Tarama basarisiz (2026-12-31): sayfa-cokusu, sitemap-bos, robots-kayboldu, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
     },
     {
       "seviye": "bilgi",
@@ -6154,7 +6538,7 @@
     {
       "seviye": "kritik",
       "site": "taxsi",
-      "mesaj": "Tarama basarisiz (2026-12-30): sayfa-cokusu, sitemap-bos, robots-kayboldu, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
+      "mesaj": "Tarama basarisiz (2026-12-31): sayfa-cokusu, sitemap-bos, robots-kayboldu, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
     },
     {
       "seviye": "uyari",
@@ -6164,7 +6548,7 @@
     {
       "seviye": "kritik",
       "site": "luxeva",
-      "mesaj": "Tarama basarisiz (2026-12-30): sayfa-cokusu, sitemap-bos, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
+      "mesaj": "Tarama basarisiz (2026-12-31): sayfa-cokusu, sitemap-bos, robots-kayboldu, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
     },
     {
       "seviye": "uyari",
@@ -6179,7 +6563,7 @@
     {
       "seviye": "kritik",
       "site": "kktcsigorta",
-      "mesaj": "Tarama basarisiz (2026-12-30): sayfa-cokusu, sitemap-bos, robots-kayboldu, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
+      "mesaj": "Tarama basarisiz (2026-12-31): sayfa-cokusu, sitemap-bos, robots-kayboldu, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
     },
     {
       "seviye": "bilgi",
