@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-31T10:28:03.747Z",
+  "guncelleme": "2027-01-01T11:13:51.459Z",
   "ozet": {
     "toplamSite": 5,
     "ortalamaSeoPuan": 92,
     "toplamKirikLink": 3,
-    "acilUyari": 5
+    "acilUyari": 0
   },
   "siteler": [
     {
@@ -85,14 +85,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 792,
-        "sonKontrol": "2026-12-29T10:30:25.888Z",
-        "medyanMs": 365
+        "yanitMs": 1405,
+        "sonKontrol": "2027-01-01T10:45:23.422Z",
+        "medyanMs": 467
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-13",
-        "kalanGun": 46
+        "kalanGun": 43
       },
       "sayfalar": {
         "taranan": 92,
@@ -546,7 +546,7 @@
       },
       "hiz": {
         "mobilPuan": 98,
-        "masaustuPuan": 99,
+        "masaustuPuan": 100,
         "lcp": 1.1,
         "inp": 51,
         "cls": 0.08,
@@ -561,7 +561,7 @@
         "aksiyonGereken": 90,
         "kontrolEdilen": 92,
         "toplamSayfa": 92,
-        "dususVar": true,
+        "dususVar": false,
         "nedenler": [
           {
             "neden": "Google bu URL'i bilmiyor",
@@ -845,7 +845,7 @@
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2026-12-31T10:22:36.805Z"
+        "tarih": "2027-01-01T11:01:27.221Z"
       },
       "aiBotlar": null,
       "geo": {
@@ -856,10 +856,10 @@
       "siralama": [
         {
           "kelime": "nöbetçi veteriner lefkoşa",
-          "pozisyon": 2,
+          "pozisyon": 1,
           "onceki": 2,
-          "gosterim": 20,
-          "tik": 3
+          "gosterim": 23,
+          "tik": 4
         },
         {
           "kelime": "animare",
@@ -879,14 +879,14 @@
           "kelime": "veteriner",
           "pozisyon": 8,
           "onceki": 8,
-          "gosterim": 144,
+          "gosterim": 139,
           "tik": 1
         },
         {
           "kelime": "ancestral grain ne demek",
           "pozisyon": 5,
           "onceki": 6,
-          "gosterim": 86,
+          "gosterim": 92,
           "tik": 1
         },
         {
@@ -900,20 +900,20 @@
           "kelime": "nöbetçi veteriner kktc",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 20,
-          "tik": 1
-        },
-        {
-          "kelime": "animare veteriner kliniği",
-          "pozisyon": 11,
-          "onceki": 10,
-          "gosterim": 17,
+          "gosterim": 21,
           "tik": 1
         },
         {
           "kelime": "pet kuaför",
           "pozisyon": 5,
           "onceki": 5,
+          "gosterim": 19,
+          "tik": 1
+        },
+        {
+          "kelime": "animare veteriner kliniği",
+          "pozisyon": 11,
+          "onceki": 10,
           "gosterim": 17,
           "tik": 1
         },
@@ -928,7 +928,14 @@
           "kelime": "lefkoşa veteriner",
           "pozisyon": 12,
           "onceki": 12,
-          "gosterim": 13,
+          "gosterim": 15,
+          "tik": 1
+        },
+        {
+          "kelime": "7/24 veteriner",
+          "pozisyon": 1,
+          "onceki": 3,
+          "gosterim": 1,
           "tik": 1
         },
         {
@@ -947,16 +954,9 @@
         },
         {
           "kelime": "cat dental care",
-          "pozisyon": 28,
-          "onceki": 28,
-          "gosterim": 153,
-          "tik": 0
-        },
-        {
-          "kelime": "anima vet clinic",
-          "pozisyon": 8,
-          "onceki": 8,
-          "gosterim": 63,
+          "pozisyon": 29,
+          "onceki": 29,
+          "gosterim": 143,
           "tik": 0
         }
       ],
@@ -965,26 +965,32 @@
       "icerikBoslugu": [
         {
           "kelime": "cat dental care",
-          "hacim": 153,
-          "rakipPoz": 28,
+          "hacim": 143,
+          "rakipPoz": 29,
           "tip": "firsat"
         },
         {
           "kelime": "veteriner",
-          "hacim": 144,
+          "hacim": 139,
           "rakipPoz": 8,
           "tip": "firsat"
         },
         {
           "kelime": "anima vet clinic",
-          "hacim": 63,
+          "hacim": 58,
           "rakipPoz": 8,
           "tip": "firsat"
         },
         {
           "kelime": "animed vet clinic",
-          "hacim": 55,
-          "rakipPoz": 11,
+          "hacim": 49,
+          "rakipPoz": 12,
+          "tip": "firsat"
+        },
+        {
+          "kelime": "animal care",
+          "hacim": 19,
+          "rakipPoz": 17,
           "tip": "firsat"
         },
         {
@@ -994,71 +1000,41 @@
           "tip": "firsat"
         },
         {
-          "kelime": "animal care",
-          "hacim": 16,
-          "rakipPoz": 19,
-          "tip": "firsat"
-        },
-        {
           "kelime": "cat dental hygiene",
-          "hacim": 16,
-          "rakipPoz": 44,
+          "hacim": 17,
+          "rakipPoz": 45,
           "tip": "firsat"
         },
         {
           "kelime": "lefkoşa veteriner",
-          "hacim": 13,
+          "hacim": 15,
           "rakipPoz": 12,
           "tip": "firsat"
         },
         {
-          "kelime": "bladder stone removal for pets",
-          "hacim": 13,
-          "rakipPoz": 14,
+          "kelime": "cat dental cleaning",
+          "hacim": 11,
+          "rakipPoz": 22,
           "tip": "firsat"
         },
         {
           "kelime": "animalcare veterinary center",
-          "hacim": 11,
-          "rakipPoz": 12,
+          "hacim": 10,
+          "rakipPoz": 10,
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-31",
+      "siralamaTarih": "2027-01-01",
       "siralamaPencere": {
-        "baslangic": "2026-12-01",
-        "bitis": "2026-12-28"
+        "baslangic": "2026-12-02",
+        "bitis": "2026-12-29"
       },
-      "hizTarih": "2026-12-31",
+      "hizTarih": "2027-01-01",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
       "_indeksGercek": true,
-      "_geoGercek": true,
-      "taramaHatasi": {
-        "tarih": "2026-12-31T10:17:20.522Z",
-        "sayfa": 1,
-        "oncekiSayfa": 92,
-        "neden": [
-          {
-            "kod": "sayfa-cokusu",
-            "mesaj": "92 sayfadan 1 sayfaya dustu — kuyruk hic dolmamis"
-          },
-          {
-            "kod": "sitemap-bos",
-            "mesaj": "sitemap.xml 92 URL yerine 0 URL verdi — XML yerine HTML donmus olabilir"
-          },
-          {
-            "kod": "icerik-bos",
-            "mesaj": "ort. kelime 977 → 8 — govde bos geldi"
-          },
-          {
-            "kod": "link-kayboldu",
-            "mesaj": "ort. ic link 24.3 → 0 — sayfalarda hic <a> bulunamadi"
-          }
-        ],
-        "mesaj": "Tarama engellendi (muhtemelen WAF/bot dogrulamasi) — veriler son basarili taramadan."
-      }
+      "_geoGercek": true
     },
     {
       "id": "magusapsikoloji",
@@ -1098,14 +1074,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 681,
-        "sonKontrol": "2026-12-29T10:31:50.542Z",
-        "medyanMs": 212
+        "yanitMs": 861,
+        "sonKontrol": "2027-01-01T10:47:00.340Z",
+        "medyanMs": 263
       },
       "ssl": {
         "gecerli": true,
-        "bitis": "2027-01-31",
-        "kalanGun": 33
+        "bitis": "2027-03-31",
+        "kalanGun": 89
       },
       "sayfalar": {
         "taranan": 123,
@@ -1595,10 +1571,10 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 98,
+        "mobilPuan": 92,
         "masaustuPuan": 100,
         "lcp": 1.1,
-        "inp": 161,
+        "inp": 329,
         "cls": 0.02,
         "erisilebilirlik": 96,
         "enIyiUygulama": 100,
@@ -1611,7 +1587,7 @@
         "aksiyonGereken": 14,
         "kontrolEdilen": 123,
         "toplamSayfa": 123,
-        "dususVar": true,
+        "dususVar": false,
         "nedenler": [
           {
             "neden": "Gönderildi ve indekslendi",
@@ -1719,7 +1695,7 @@
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2026-12-31T10:26:33.039Z"
+        "tarih": "2027-01-01T11:01:41.616Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -1728,14 +1704,14 @@
           "kelime": "mağusa psikolog",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 49,
+          "gosterim": 48,
           "tik": 6
         },
         {
           "kelime": "psikolog",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 513,
+          "gosterim": 522,
           "tik": 5
         },
         {
@@ -1754,44 +1730,44 @@
         },
         {
           "kelime": "developmental trauma treatment cyprus",
-          "pozisyon": 17,
+          "pozisyon": 18,
           "onceki": 15,
           "gosterim": 123,
           "tik": 0
         },
         {
           "kelime": "childhood trauma treatment cyprus",
-          "pozisyon": 27,
+          "pozisyon": 29,
           "onceki": 20,
-          "gosterim": 93,
+          "gosterim": 85,
           "tik": 0
         },
         {
           "kelime": "complex trauma treatment cyprus",
-          "pozisyon": 20,
+          "pozisyon": 21,
           "onceki": 19,
-          "gosterim": 53,
+          "gosterim": 51,
           "tik": 0
         },
         {
           "kelime": "emotional trauma treatment cyprus",
-          "pozisyon": 35,
+          "pozisyon": 34,
           "onceki": 39,
-          "gosterim": 40,
+          "gosterim": 41,
           "tik": 0
         },
         {
           "kelime": "complex ptsd treatment cyprus",
-          "pozisyon": 40,
-          "onceki": 47,
-          "gosterim": 34,
+          "pozisyon": 39,
+          "onceki": 48,
+          "gosterim": 38,
           "tik": 0
         },
         {
           "kelime": "c-ptsd treatment cyprus",
           "pozisyon": 21,
           "onceki": 21,
-          "gosterim": 24,
+          "gosterim": 29,
           "tik": 0
         },
         {
@@ -1802,17 +1778,17 @@
           "tik": 0
         },
         {
-          "kelime": "anksiyete nedir",
-          "pozisyon": 52,
-          "onceki": 58,
-          "gosterim": 14,
-          "tik": 0
-        },
-        {
           "kelime": "bağlanma ne demek",
           "pozisyon": 8,
           "onceki": 8,
           "gosterim": 14,
+          "tik": 0
+        },
+        {
+          "kelime": "anksiyete nedir",
+          "pozisyon": 54,
+          "onceki": 56,
+          "gosterim": 12,
           "tik": 0
         },
         {
@@ -1825,7 +1801,7 @@
         {
           "kelime": "anx meaning",
           "pozisyon": 10,
-          "onceki": 10,
+          "onceki": 11,
           "gosterim": 11,
           "tik": 0
         }
@@ -1836,36 +1812,36 @@
         {
           "kelime": "developmental trauma treatment cyprus",
           "hacim": 123,
-          "rakipPoz": 17,
+          "rakipPoz": 18,
           "tip": "firsat"
         },
         {
           "kelime": "childhood trauma treatment cyprus",
-          "hacim": 93,
-          "rakipPoz": 27,
+          "hacim": 85,
+          "rakipPoz": 29,
           "tip": "firsat"
         },
         {
           "kelime": "complex trauma treatment cyprus",
-          "hacim": 53,
-          "rakipPoz": 20,
+          "hacim": 51,
+          "rakipPoz": 21,
           "tip": "firsat"
         },
         {
           "kelime": "emotional trauma treatment cyprus",
-          "hacim": 40,
-          "rakipPoz": 35,
+          "hacim": 41,
+          "rakipPoz": 34,
           "tip": "firsat"
         },
         {
           "kelime": "complex ptsd treatment cyprus",
-          "hacim": 34,
-          "rakipPoz": 40,
+          "hacim": 38,
+          "rakipPoz": 39,
           "tip": "firsat"
         },
         {
           "kelime": "c-ptsd treatment cyprus",
-          "hacim": 24,
+          "hacim": 29,
           "rakipPoz": 21,
           "tip": "firsat"
         },
@@ -1894,44 +1870,16 @@
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-31",
+      "siralamaTarih": "2027-01-01",
       "siralamaPencere": {
-        "baslangic": "2026-12-01",
-        "bitis": "2026-12-28"
+        "baslangic": "2026-12-02",
+        "bitis": "2026-12-29"
       },
-      "hizTarih": "2026-12-31",
+      "hizTarih": "2027-01-01",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
-      "_indeksGercek": true,
-      "taramaHatasi": {
-        "tarih": "2026-12-31T10:17:22.462Z",
-        "sayfa": 1,
-        "oncekiSayfa": 123,
-        "neden": [
-          {
-            "kod": "sayfa-cokusu",
-            "mesaj": "123 sayfadan 1 sayfaya dustu — kuyruk hic dolmamis"
-          },
-          {
-            "kod": "sitemap-bos",
-            "mesaj": "sitemap.xml 123 URL yerine 0 URL verdi — XML yerine HTML donmus olabilir"
-          },
-          {
-            "kod": "robots-kayboldu",
-            "mesaj": "robots.txt duz metin yerine HTML dondu — dosya \"yok\" sayildi"
-          },
-          {
-            "kod": "icerik-bos",
-            "mesaj": "ort. kelime 868 → 8 — govde bos geldi"
-          },
-          {
-            "kod": "link-kayboldu",
-            "mesaj": "ort. ic link 28.1 → 0 — sayfalarda hic <a> bulunamadi"
-          }
-        ],
-        "mesaj": "Tarama engellendi (muhtemelen WAF/bot dogrulamasi) — veriler son basarili taramadan."
-      }
+      "_indeksGercek": true
     },
     {
       "id": "taxsi",
@@ -2089,14 +2037,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 1170,
-        "sonKontrol": "2026-12-29T10:33:38.239Z",
-        "medyanMs": 364
+        "yanitMs": 1434,
+        "sonKontrol": "2027-01-01T10:49:05.084Z",
+        "medyanMs": 443
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-14",
-        "kalanGun": 47
+        "kalanGun": 44
       },
       "sayfalar": {
         "taranan": 200,
@@ -2907,9 +2855,9 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 89,
+        "mobilPuan": 91,
         "masaustuPuan": 99,
-        "lcp": 3.7,
+        "lcp": 3.3,
         "inp": 0,
         "cls": 0,
         "erisilebilirlik": 96,
@@ -2923,7 +2871,7 @@
         "aksiyonGereken": 40,
         "kontrolEdilen": 150,
         "toplamSayfa": 150,
-        "dususVar": true,
+        "dususVar": false,
         "nedenler": [
           {
             "neden": "Gönderildi ve indekslendi",
@@ -3150,7 +3098,7 @@
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2026-12-31T10:28:03.745Z"
+        "tarih": "2027-01-01T11:05:55.017Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -3177,17 +3125,24 @@
           "tik": 1
         },
         {
+          "kelime": "güzelyurt odtü arası shuttle durağı kiralıklar",
+          "pozisyon": 28,
+          "onceki": 28,
+          "gosterim": 122,
+          "tik": 0
+        },
+        {
           "kelime": "bostancı sınır kapısı",
           "pozisyon": 4,
           "onceki": 5,
-          "gosterim": 110,
+          "gosterim": 108,
           "tik": 0
         },
         {
           "kelime": "altınkum plajı kktc",
           "pozisyon": 46,
-          "onceki": 50,
-          "gosterim": 102,
+          "onceki": 52,
+          "gosterim": 101,
           "tik": 0
         },
         {
@@ -3205,13 +3160,6 @@
           "tik": 0
         },
         {
-          "kelime": "enver taksi lefke",
-          "pozisyon": 9,
-          "onceki": 8,
-          "gosterim": 23,
-          "tik": 0
-        },
-        {
           "kelime": "de larnaca a famagusta",
           "pozisyon": 20,
           "onceki": 25,
@@ -3219,24 +3167,31 @@
           "tik": 0
         },
         {
-          "kelime": "golden beach karpaz",
-          "pozisyon": 11,
-          "onceki": 11,
-          "gosterim": 20,
+          "kelime": "enver taksi lefke",
+          "pozisyon": 8,
+          "onceki": 9,
+          "gosterim": 21,
           "tik": 0
         },
         {
-          "kelime": "ercan airport",
-          "pozisyon": 16,
-          "onceki": 15,
-          "gosterim": 16,
+          "kelime": "golden beach karpaz",
+          "pozisyon": 12,
+          "onceki": 12,
+          "gosterim": 19,
           "tik": 0
         },
         {
           "kelime": "bülent taksi lefke",
           "pozisyon": 6,
           "onceki": 6,
-          "gosterim": 13,
+          "gosterim": 15,
+          "tik": 0
+        },
+        {
+          "kelime": "ercan airport",
+          "pozisyon": 16,
+          "onceki": 15,
+          "gosterim": 14,
           "tik": 0
         },
         {
@@ -3247,16 +3202,9 @@
           "tik": 0
         },
         {
-          "kelime": "golden beach north cyprus",
-          "pozisyon": 52,
-          "onceki": 52,
-          "gosterim": 6,
-          "tik": 0
-        },
-        {
-          "kelime": "bostancı kıbrıs",
-          "pozisyon": 11,
-          "onceki": 11,
+          "kelime": "esentepe taksi",
+          "pozisyon": 58,
+          "onceki": 57,
           "gosterim": 5,
           "tik": 0
         }
@@ -3265,15 +3213,15 @@
       "kanibalizasyon": [],
       "icerikBoslugu": [
         {
-          "kelime": "altınkum plajı kktc",
-          "hacim": 102,
-          "rakipPoz": 46,
+          "kelime": "güzelyurt odtü arası shuttle durağı kiralıklar",
+          "hacim": 122,
+          "rakipPoz": 28,
           "tip": "firsat"
         },
         {
-          "kelime": "enver taksi lefke",
-          "hacim": 23,
-          "rakipPoz": 9,
+          "kelime": "altınkum plajı kktc",
+          "hacim": 101,
+          "rakipPoz": 46,
           "tip": "firsat"
         },
         {
@@ -3283,56 +3231,34 @@
           "tip": "firsat"
         },
         {
+          "kelime": "enver taksi lefke",
+          "hacim": 21,
+          "rakipPoz": 8,
+          "tip": "firsat"
+        },
+        {
           "kelime": "golden beach karpaz",
-          "hacim": 20,
-          "rakipPoz": 11,
+          "hacim": 19,
+          "rakipPoz": 12,
           "tip": "firsat"
         },
         {
           "kelime": "ercan airport",
-          "hacim": 16,
+          "hacim": 14,
           "rakipPoz": 16,
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-31",
+      "siralamaTarih": "2027-01-01",
       "siralamaPencere": {
-        "baslangic": "2026-12-01",
-        "bitis": "2026-12-28"
+        "baslangic": "2026-12-02",
+        "bitis": "2026-12-29"
       },
-      "hizTarih": "2026-12-31",
+      "hizTarih": "2027-01-01",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
-      "_indeksGercek": true,
-      "taramaHatasi": {
-        "tarih": "2026-12-31T10:17:24.357Z",
-        "sayfa": 1,
-        "oncekiSayfa": 200,
-        "neden": [
-          {
-            "kod": "sayfa-cokusu",
-            "mesaj": "200 sayfadan 1 sayfaya dustu — kuyruk hic dolmamis"
-          },
-          {
-            "kod": "sitemap-bos",
-            "mesaj": "sitemap.xml 444 URL yerine 0 URL verdi — XML yerine HTML donmus olabilir"
-          },
-          {
-            "kod": "robots-kayboldu",
-            "mesaj": "robots.txt duz metin yerine HTML dondu — dosya \"yok\" sayildi"
-          },
-          {
-            "kod": "icerik-bos",
-            "mesaj": "ort. kelime 547 → 8 — govde bos geldi"
-          },
-          {
-            "kod": "link-kayboldu",
-            "mesaj": "ort. ic link 28.5 → 0 — sayfalarda hic <a> bulunamadi"
-          }
-        ],
-        "mesaj": "Tarama engellendi (muhtemelen WAF/bot dogrulamasi) — veriler son basarili taramadan."
-      }
+      "_indeksGercek": true
     },
     {
       "id": "luxeva",
@@ -3510,14 +3436,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 713,
-        "sonKontrol": "2026-12-29T10:36:54.616Z",
-        "medyanMs": 210
+        "yanitMs": 834,
+        "sonKontrol": "2027-01-01T10:52:47.032Z",
+        "medyanMs": 252
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-26",
-        "kalanGun": 59
+        "kalanGun": 56
       },
       "sayfalar": {
         "taranan": 190,
@@ -4437,10 +4363,10 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 95,
+        "mobilPuan": 93,
         "masaustuPuan": 97,
-        "lcp": 2.6,
-        "inp": 125,
+        "lcp": 3.1,
+        "inp": 77,
         "cls": 0,
         "erisilebilirlik": 100,
         "enIyiUygulama": 100,
@@ -4468,7 +4394,7 @@
           }
         ],
         "sorunlu": [],
-        "tarih": "2026-12-31T10:28:03.746Z"
+        "tarih": "2027-01-01T11:09:47.315Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -4490,8 +4416,8 @@
         {
           "kelime": "jw pei cyprus",
           "pozisyon": 12,
-          "onceki": 9,
-          "gosterim": 10,
+          "onceki": 8,
+          "gosterim": 11,
           "tik": 2
         },
         {
@@ -4499,6 +4425,13 @@
           "pozisyon": 10,
           "onceki": 10,
           "gosterim": 74,
+          "tik": 1
+        },
+        {
+          "kelime": "kıbrıs ta marka çantalar",
+          "pozisyon": 4,
+          "onceki": 5,
+          "gosterim": 10,
           "tik": 1
         },
         {
@@ -4523,17 +4456,17 @@
           "tik": 0
         },
         {
-          "kelime": "coach bag cyprus",
+          "kelime": "girne çanta mağazaları",
           "pozisyon": 10,
-          "onceki": 9,
-          "gosterim": 16,
+          "onceki": 8,
+          "gosterim": 15,
           "tik": 0
         },
         {
-          "kelime": "girne çanta mağazaları",
-          "pozisyon": 9,
-          "onceki": 8,
-          "gosterim": 10,
+          "kelime": "coach bag cyprus",
+          "pozisyon": 10,
+          "onceki": 9,
+          "gosterim": 14,
           "tik": 0
         },
         {
@@ -4559,14 +4492,7 @@
         },
         {
           "kelime": "how do i protect a designer bag from salt air at the beach?",
-          "pozisyon": 7,
-          "onceki": 5,
-          "gosterim": 8,
-          "tik": 0
-        },
-        {
-          "kelime": "kıbrıs ta marka çantalar",
-          "pozisyon": 4,
+          "pozisyon": 8,
           "onceki": 5,
           "gosterim": 7,
           "tik": 0
@@ -4601,21 +4527,21 @@
           "tip": "firsat"
         },
         {
+          "kelime": "girne çanta mağazaları",
+          "hacim": 15,
+          "rakipPoz": 10,
+          "tip": "firsat"
+        },
+        {
           "kelime": "coach bag cyprus",
-          "hacim": 16,
+          "hacim": 14,
           "rakipPoz": 10,
           "tip": "firsat"
         },
         {
           "kelime": "jw pei cyprus",
-          "hacim": 10,
+          "hacim": 11,
           "rakipPoz": 12,
-          "tip": "firsat"
-        },
-        {
-          "kelime": "girne çanta mağazaları",
-          "hacim": 10,
-          "rakipPoz": 9,
           "tip": "firsat"
         },
         {
@@ -4631,44 +4557,16 @@
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-31",
+      "siralamaTarih": "2027-01-01",
       "siralamaPencere": {
-        "baslangic": "2026-12-01",
-        "bitis": "2026-12-28"
+        "baslangic": "2026-12-02",
+        "bitis": "2026-12-29"
       },
-      "hizTarih": "2026-12-31",
+      "hizTarih": "2027-01-01",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
-      "_indeksGercek": true,
-      "taramaHatasi": {
-        "tarih": "2026-12-31T10:17:26.995Z",
-        "sayfa": 1,
-        "oncekiSayfa": 190,
-        "neden": [
-          {
-            "kod": "sayfa-cokusu",
-            "mesaj": "190 sayfadan 1 sayfaya dustu — kuyruk hic dolmamis"
-          },
-          {
-            "kod": "sitemap-bos",
-            "mesaj": "sitemap.xml 190 URL yerine 0 URL verdi — XML yerine HTML donmus olabilir"
-          },
-          {
-            "kod": "robots-kayboldu",
-            "mesaj": "robots.txt duz metin yerine HTML dondu — dosya \"yok\" sayildi"
-          },
-          {
-            "kod": "icerik-bos",
-            "mesaj": "ort. kelime 336 → 8 — govde bos geldi"
-          },
-          {
-            "kod": "link-kayboldu",
-            "mesaj": "ort. ic link 18.6 → 0 — sayfalarda hic <a> bulunamadi"
-          }
-        ],
-        "mesaj": "Tarama engellendi (muhtemelen WAF/bot dogrulamasi) — veriler son basarili taramadan."
-      }
+      "_indeksGercek": true
     },
     {
       "id": "kktcsigorta",
@@ -4909,14 +4807,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 422,
-        "sonKontrol": "2026-12-29T10:39:19.267Z",
-        "medyanMs": 371
+        "yanitMs": 521,
+        "sonKontrol": "2027-01-01T10:55:28.915Z",
+        "medyanMs": 465
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-27",
-        "kalanGun": 60
+        "kalanGun": 57
       },
       "sayfalar": {
         "taranan": 200,
@@ -5906,7 +5804,7 @@
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2026-12-31T10:28:03.747Z"
+        "tarih": "2027-01-01T11:13:51.459Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -5914,29 +5812,22 @@
         {
           "kelime": "anadolu sigorta kktc",
           "pozisyon": 8,
-          "onceki": 19,
-          "gosterim": 27,
+          "onceki": 17,
+          "gosterim": 22,
           "tik": 2
-        },
-        {
-          "kelime": "kktc sigorta bilgi merkezi",
-          "pozisyon": 6,
-          "onceki": 5,
-          "gosterim": 138,
-          "tik": 1
         },
         {
           "kelime": "zirve sigorta",
           "pozisyon": 8,
           "onceki": 8,
-          "gosterim": 29,
+          "gosterim": 31,
           "tik": 1
         },
         {
           "kelime": "kktc sağlık sigortası",
           "pozisyon": 9,
           "onceki": 10,
-          "gosterim": 23,
+          "gosterim": 22,
           "tik": 1
         },
         {
@@ -5964,21 +5855,21 @@
           "kelime": "can sigorta kktc",
           "pozisyon": 7,
           "onceki": 7,
-          "gosterim": 41,
+          "gosterim": 43,
+          "tik": 0
+        },
+        {
+          "kelime": "bicare insurance",
+          "pozisyon": 7,
+          "onceki": 14,
+          "gosterim": 33,
           "tik": 0
         },
         {
           "kelime": "ascan sigorta",
           "pozisyon": 6,
           "onceki": 7,
-          "gosterim": 32,
-          "tik": 0
-        },
-        {
-          "kelime": "bicare insurance",
-          "pozisyon": 7,
-          "onceki": 15,
-          "gosterim": 27,
+          "gosterim": 28,
           "tik": 0
         },
         {
@@ -5999,6 +5890,13 @@
           "kelime": "commercial insurance",
           "pozisyon": 49,
           "onceki": 36,
+          "gosterim": 17,
+          "tik": 0
+        },
+        {
+          "kelime": "dağlı sigorta",
+          "pozisyon": 7,
+          "onceki": 7,
           "gosterim": 17,
           "tik": 0
         },
@@ -6028,19 +5926,13 @@
         },
         {
           "kelime": "zirve sigorta",
-          "hacim": 29,
-          "rakipPoz": 8,
-          "tip": "firsat"
-        },
-        {
-          "kelime": "anadolu sigorta kktc",
-          "hacim": 27,
+          "hacim": 31,
           "rakipPoz": 8,
           "tip": "firsat"
         },
         {
           "kelime": "kktc sağlık sigortası",
-          "hacim": 23,
+          "hacim": 22,
           "rakipPoz": 9,
           "tip": "firsat"
         },
@@ -6070,49 +5962,27 @@
         },
         {
           "kelime": "anadolu hayat sağlık sigortası kktc",
-          "hacim": 10,
-          "rakipPoz": 13,
+          "hacim": 8,
+          "rakipPoz": 11,
+          "tip": "firsat"
+        },
+        {
+          "kelime": "güven sigorta kktc",
+          "hacim": 8,
+          "rakipPoz": 9,
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2026-12-31",
+      "siralamaTarih": "2027-01-01",
       "siralamaPencere": {
-        "baslangic": "2026-12-01",
-        "bitis": "2026-12-28"
+        "baslangic": "2026-12-02",
+        "bitis": "2026-12-29"
       },
-      "hizTarih": "2026-12-31",
+      "hizTarih": "2027-01-01",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
-      "_indeksGercek": true,
-      "taramaHatasi": {
-        "tarih": "2026-12-31T10:17:28.464Z",
-        "sayfa": 1,
-        "oncekiSayfa": 200,
-        "neden": [
-          {
-            "kod": "sayfa-cokusu",
-            "mesaj": "200 sayfadan 1 sayfaya dustu — kuyruk hic dolmamis"
-          },
-          {
-            "kod": "sitemap-bos",
-            "mesaj": "sitemap.xml 247 URL yerine 0 URL verdi — XML yerine HTML donmus olabilir"
-          },
-          {
-            "kod": "robots-kayboldu",
-            "mesaj": "robots.txt duz metin yerine HTML dondu — dosya \"yok\" sayildi"
-          },
-          {
-            "kod": "icerik-bos",
-            "mesaj": "ort. kelime 613 → 8 — govde bos geldi"
-          },
-          {
-            "kod": "link-kayboldu",
-            "mesaj": "ort. ic link 23.9 → 0 — sayfalarda hic <a> bulunamadi"
-          }
-        ],
-        "mesaj": "Tarama engellendi (muhtemelen WAF/bot dogrulamasi) — veriler son basarili taramadan."
-      }
+      "_indeksGercek": true
     }
   ],
   "degisiklikler": [],
@@ -6506,11 +6376,6 @@
   ],
   "uyarilar": [
     {
-      "seviye": "kritik",
-      "site": "animare",
-      "mesaj": "Tarama basarisiz (2026-12-31): sayfa-cokusu, sitemap-bos, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
-    },
-    {
       "seviye": "uyari",
       "site": "animare",
       "mesaj": "7/11 AI botu robots.txt ile engelli (GPTBot, ClaudeBot, Google-Extended, Applebot-Extended…) — AI cevaplarinda kaynak gosterilemezsin"
@@ -6519,11 +6384,6 @@
       "seviye": "uyari",
       "site": "animare",
       "mesaj": "3 sayfa 200 kelimenin altinda (ince icerik)"
-    },
-    {
-      "seviye": "kritik",
-      "site": "magusapsikoloji",
-      "mesaj": "Tarama basarisiz (2026-12-31): sayfa-cokusu, sitemap-bos, robots-kayboldu, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
     },
     {
       "seviye": "bilgi",
@@ -6536,19 +6396,9 @@
       "mesaj": "2 sayfa 200 kelimenin altinda (ince icerik)"
     },
     {
-      "seviye": "kritik",
-      "site": "taxsi",
-      "mesaj": "Tarama basarisiz (2026-12-31): sayfa-cokusu, sitemap-bos, robots-kayboldu, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
-    },
-    {
       "seviye": "uyari",
       "site": "taxsi",
       "mesaj": "200 sayfada schema alani eksik (LocalBusiness.telephone) — zengin sonuc cikmaz"
-    },
-    {
-      "seviye": "kritik",
-      "site": "luxeva",
-      "mesaj": "Tarama basarisiz (2026-12-31): sayfa-cokusu, sitemap-bos, robots-kayboldu, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
     },
     {
       "seviye": "uyari",
@@ -6559,11 +6409,6 @@
       "seviye": "uyari",
       "site": "luxeva",
       "mesaj": "121 sayfa 200 kelimenin altinda (ince icerik)"
-    },
-    {
-      "seviye": "kritik",
-      "site": "kktcsigorta",
-      "mesaj": "Tarama basarisiz (2026-12-31): sayfa-cokusu, sitemap-bos, robots-kayboldu, icerik-bos, link-kayboldu — veriler son basarili taramadan, puan guncellenmedi"
     },
     {
       "seviye": "bilgi",
