@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T11:13:51.459Z",
+  "guncelleme": "2027-01-02T10:15:28.460Z",
   "ozet": {
     "toplamSite": 5,
     "ortalamaSeoPuan": 92,
@@ -85,14 +85,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 1405,
-        "sonKontrol": "2027-01-01T10:45:23.422Z",
-        "medyanMs": 467
+        "yanitMs": 664,
+        "sonKontrol": "2027-01-02T09:57:35.105Z",
+        "medyanMs": 305
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-13",
-        "kalanGun": 43
+        "kalanGun": 42
       },
       "sayfalar": {
         "taranan": 92,
@@ -545,10 +545,10 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 98,
+        "mobilPuan": 96,
         "masaustuPuan": 100,
-        "lcp": 1.1,
-        "inp": 51,
+        "lcp": 2.4,
+        "inp": 62,
         "cls": 0.08,
         "erisilebilirlik": 95,
         "enIyiUygulama": 100,
@@ -845,7 +845,7 @@
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2027-01-01T11:01:27.221Z"
+        "tarih": "2027-01-02T10:11:39.856Z"
       },
       "aiBotlar": null,
       "geo": {
@@ -858,15 +858,8 @@
           "kelime": "nöbetçi veteriner lefkoşa",
           "pozisyon": 1,
           "onceki": 2,
-          "gosterim": 23,
-          "tik": 4
-        },
-        {
-          "kelime": "animare",
-          "pozisyon": 7,
-          "onceki": 6,
-          "gosterim": 11,
-          "tik": 2
+          "gosterim": 20,
+          "tik": 3
         },
         {
           "kelime": "animare veteriner",
@@ -879,7 +872,7 @@
           "kelime": "veteriner",
           "pozisyon": 8,
           "onceki": 8,
-          "gosterim": 139,
+          "gosterim": 130,
           "tik": 1
         },
         {
@@ -890,20 +883,6 @@
           "tik": 1
         },
         {
-          "kelime": "gönyeli veteriner",
-          "pozisyon": 2,
-          "onceki": 2,
-          "gosterim": 21,
-          "tik": 1
-        },
-        {
-          "kelime": "nöbetçi veteriner kktc",
-          "pozisyon": 2,
-          "onceki": 2,
-          "gosterim": 21,
-          "tik": 1
-        },
-        {
           "kelime": "pet kuaför",
           "pozisyon": 5,
           "onceki": 5,
@@ -911,10 +890,31 @@
           "tik": 1
         },
         {
+          "kelime": "gönyeli veteriner",
+          "pozisyon": 2,
+          "onceki": 2,
+          "gosterim": 18,
+          "tik": 1
+        },
+        {
+          "kelime": "nöbetçi veteriner",
+          "pozisyon": 2,
+          "onceki": 2,
+          "gosterim": 18,
+          "tik": 1
+        },
+        {
+          "kelime": "lefkoşa veteriner",
+          "pozisyon": 11,
+          "onceki": 11,
+          "gosterim": 17,
+          "tik": 1
+        },
+        {
           "kelime": "animare veteriner kliniği",
           "pozisyon": 11,
           "onceki": 10,
-          "gosterim": 17,
+          "gosterim": 15,
           "tik": 1
         },
         {
@@ -925,10 +925,10 @@
           "tik": 1
         },
         {
-          "kelime": "lefkoşa veteriner",
-          "pozisyon": 12,
-          "onceki": 12,
-          "gosterim": 15,
+          "kelime": "animare",
+          "pozisyon": 7,
+          "onceki": 5,
+          "gosterim": 10,
           "tik": 1
         },
         {
@@ -954,9 +954,9 @@
         },
         {
           "kelime": "cat dental care",
-          "pozisyon": 29,
-          "onceki": 29,
-          "gosterim": 143,
+          "pozisyon": 30,
+          "onceki": 30,
+          "gosterim": 135,
           "tik": 0
         }
       ],
@@ -965,71 +965,71 @@
       "icerikBoslugu": [
         {
           "kelime": "cat dental care",
-          "hacim": 143,
-          "rakipPoz": 29,
+          "hacim": 135,
+          "rakipPoz": 30,
           "tip": "firsat"
         },
         {
           "kelime": "veteriner",
-          "hacim": 139,
+          "hacim": 130,
           "rakipPoz": 8,
           "tip": "firsat"
         },
         {
           "kelime": "anima vet clinic",
-          "hacim": 58,
+          "hacim": 48,
           "rakipPoz": 8,
           "tip": "firsat"
         },
         {
           "kelime": "animed vet clinic",
-          "hacim": 49,
-          "rakipPoz": 12,
-          "tip": "firsat"
-        },
-        {
-          "kelime": "animal care",
-          "hacim": 19,
-          "rakipPoz": 17,
-          "tip": "firsat"
-        },
-        {
-          "kelime": "animare veteriner kliniği",
-          "hacim": 17,
+          "hacim": 48,
           "rakipPoz": 11,
           "tip": "firsat"
         },
         {
+          "kelime": "animal care",
+          "hacim": 22,
+          "rakipPoz": 16,
+          "tip": "firsat"
+        },
+        {
           "kelime": "cat dental hygiene",
-          "hacim": 17,
+          "hacim": 18,
           "rakipPoz": 45,
           "tip": "firsat"
         },
         {
           "kelime": "lefkoşa veteriner",
+          "hacim": 17,
+          "rakipPoz": 11,
+          "tip": "firsat"
+        },
+        {
+          "kelime": "animare veteriner kliniği",
           "hacim": 15,
-          "rakipPoz": 12,
+          "rakipPoz": 11,
           "tip": "firsat"
         },
         {
           "kelime": "cat dental cleaning",
-          "hacim": 11,
+          "hacim": 10,
           "rakipPoz": 22,
           "tip": "firsat"
         },
         {
           "kelime": "animalcare veterinary center",
-          "hacim": 10,
-          "rakipPoz": 10,
+          "hacim": 9,
+          "rakipPoz": 9,
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2027-01-01",
+      "siralamaTarih": "2027-01-02",
       "siralamaPencere": {
-        "baslangic": "2026-12-02",
-        "bitis": "2026-12-29"
+        "baslangic": "2026-12-03",
+        "bitis": "2026-12-30"
       },
-      "hizTarih": "2027-01-01",
+      "hizTarih": "2027-01-02",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
@@ -1074,14 +1074,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 861,
-        "sonKontrol": "2027-01-01T10:47:00.340Z",
-        "medyanMs": 263
+        "yanitMs": 558,
+        "sonKontrol": "2027-01-02T09:58:52.554Z",
+        "medyanMs": 178
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-03-31",
-        "kalanGun": 89
+        "kalanGun": 88
       },
       "sayfalar": {
         "taranan": 123,
@@ -1571,10 +1571,10 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 92,
-        "masaustuPuan": 100,
-        "lcp": 1.1,
-        "inp": 329,
+        "mobilPuan": 82,
+        "masaustuPuan": 76,
+        "lcp": 3,
+        "inp": 292,
         "cls": 0.02,
         "erisilebilirlik": 96,
         "enIyiUygulama": 100,
@@ -1695,7 +1695,7 @@
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2027-01-01T11:01:41.616Z"
+        "tarih": "2027-01-02T10:11:53.714Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -1704,14 +1704,14 @@
           "kelime": "mağusa psikolog",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 48,
+          "gosterim": 49,
           "tik": 6
         },
         {
           "kelime": "psikolog",
           "pozisyon": 2,
           "onceki": 2,
-          "gosterim": 522,
+          "gosterim": 497,
           "tik": 5
         },
         {
@@ -1732,13 +1732,13 @@
           "kelime": "developmental trauma treatment cyprus",
           "pozisyon": 18,
           "onceki": 15,
-          "gosterim": 123,
+          "gosterim": 122,
           "tik": 0
         },
         {
           "kelime": "childhood trauma treatment cyprus",
-          "pozisyon": 29,
-          "onceki": 20,
+          "pozisyon": 28,
+          "onceki": 21,
           "gosterim": 85,
           "tik": 0
         },
@@ -1759,36 +1759,29 @@
         {
           "kelime": "complex ptsd treatment cyprus",
           "pozisyon": 39,
-          "onceki": 48,
-          "gosterim": 38,
+          "onceki": 47,
+          "gosterim": 37,
           "tik": 0
         },
         {
           "kelime": "c-ptsd treatment cyprus",
           "pozisyon": 21,
           "onceki": 21,
-          "gosterim": 29,
-          "tik": 0
-        },
-        {
-          "kelime": "bilişsel davranışçı terapi nedir",
-          "pozisyon": 32,
-          "onceki": 32,
-          "gosterim": 15,
+          "gosterim": 30,
           "tik": 0
         },
         {
           "kelime": "bağlanma ne demek",
           "pozisyon": 8,
-          "onceki": 8,
-          "gosterim": 14,
+          "onceki": 9,
+          "gosterim": 13,
           "tik": 0
         },
         {
-          "kelime": "anksiyete nedir",
-          "pozisyon": 54,
-          "onceki": 56,
-          "gosterim": 12,
+          "kelime": "bilişsel davranışçı terapi nedir",
+          "pozisyon": 34,
+          "onceki": 22,
+          "gosterim": 13,
           "tik": 0
         },
         {
@@ -1804,6 +1797,13 @@
           "onceki": 11,
           "gosterim": 11,
           "tik": 0
+        },
+        {
+          "kelime": "anksiyete nedir",
+          "pozisyon": 57,
+          "onceki": 56,
+          "gosterim": 10,
+          "tik": 0
         }
       ],
       "rakip": [],
@@ -1811,14 +1811,14 @@
       "icerikBoslugu": [
         {
           "kelime": "developmental trauma treatment cyprus",
-          "hacim": 123,
+          "hacim": 122,
           "rakipPoz": 18,
           "tip": "firsat"
         },
         {
           "kelime": "childhood trauma treatment cyprus",
           "hacim": 85,
-          "rakipPoz": 29,
+          "rakipPoz": 28,
           "tip": "firsat"
         },
         {
@@ -1835,26 +1835,26 @@
         },
         {
           "kelime": "complex ptsd treatment cyprus",
-          "hacim": 38,
+          "hacim": 37,
           "rakipPoz": 39,
           "tip": "firsat"
         },
         {
           "kelime": "c-ptsd treatment cyprus",
-          "hacim": 29,
+          "hacim": 30,
           "rakipPoz": 21,
           "tip": "firsat"
         },
         {
-          "kelime": "bilişsel davranışçı terapi nedir",
-          "hacim": 15,
-          "rakipPoz": 32,
+          "kelime": "bağlanma ne demek",
+          "hacim": 13,
+          "rakipPoz": 8,
           "tip": "firsat"
         },
         {
-          "kelime": "bağlanma ne demek",
-          "hacim": 14,
-          "rakipPoz": 8,
+          "kelime": "bilişsel davranışçı terapi nedir",
+          "hacim": 13,
+          "rakipPoz": 34,
           "tip": "firsat"
         },
         {
@@ -1870,12 +1870,12 @@
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2027-01-01",
+      "siralamaTarih": "2027-01-02",
       "siralamaPencere": {
-        "baslangic": "2026-12-02",
-        "bitis": "2026-12-29"
+        "baslangic": "2026-12-03",
+        "bitis": "2026-12-30"
       },
-      "hizTarih": "2027-01-01",
+      "hizTarih": "2027-01-02",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
@@ -2037,14 +2037,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 1434,
-        "sonKontrol": "2027-01-01T10:49:05.084Z",
-        "medyanMs": 443
+        "yanitMs": 1081,
+        "sonKontrol": "2027-01-02T10:00:37.999Z",
+        "medyanMs": 327
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-14",
-        "kalanGun": 44
+        "kalanGun": 43
       },
       "sayfalar": {
         "taranan": 200,
@@ -2856,8 +2856,8 @@
       },
       "hiz": {
         "mobilPuan": 91,
-        "masaustuPuan": 99,
-        "lcp": 3.3,
+        "masaustuPuan": 97,
+        "lcp": 3.4,
         "inp": 0,
         "cls": 0,
         "erisilebilirlik": 96,
@@ -2866,16 +2866,16 @@
         "kaynak": "lab"
       },
       "indeks": {
-        "indeksli": 110,
-        "indekssiz": 40,
-        "aksiyonGereken": 40,
+        "indeksli": 111,
+        "indekssiz": 39,
+        "aksiyonGereken": 39,
         "kontrolEdilen": 150,
         "toplamSayfa": 150,
         "dususVar": false,
         "nedenler": [
           {
             "neden": "Gönderildi ve indekslendi",
-            "adet": 110,
+            "adet": 111,
             "sorun": false,
             "cozum": "",
             "ornekler": [
@@ -2886,7 +2886,7 @@
           },
           {
             "neden": "Google bu URL'i bilmiyor",
-            "adet": 40,
+            "adet": 39,
             "sorun": true,
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver.",
             "ornekler": [
@@ -3091,14 +3091,9 @@
             "yol": "/tr/guzergahlar/ercan-havalimani-iskele-long-beach-transfer",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/ru/marshruty/transfer-aeroport-pafos-lapta",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2027-01-01T11:05:55.017Z"
+        "tarih": "2027-01-02T10:12:22.086Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -3107,7 +3102,7 @@
           "kelime": "lefke taksi",
           "pozisyon": 3,
           "onceki": 3,
-          "gosterim": 14,
+          "gosterim": 13,
           "tik": 1
         },
         {
@@ -3128,28 +3123,28 @@
           "kelime": "güzelyurt odtü arası shuttle durağı kiralıklar",
           "pozisyon": 28,
           "onceki": 28,
-          "gosterim": 122,
+          "gosterim": 124,
           "tik": 0
         },
         {
           "kelime": "bostancı sınır kapısı",
           "pozisyon": 4,
           "onceki": 5,
-          "gosterim": 108,
+          "gosterim": 107,
           "tik": 0
         },
         {
           "kelime": "altınkum plajı kktc",
           "pozisyon": 46,
-          "onceki": 52,
-          "gosterim": 101,
+          "onceki": 54,
+          "gosterim": 102,
           "tik": 0
         },
         {
           "kelime": "girnede nerede denize girilir",
           "pozisyon": 88,
           "onceki": 88,
-          "gosterim": 39,
+          "gosterim": 38,
           "tik": 0
         },
         {
@@ -3160,13 +3155,6 @@
           "tik": 0
         },
         {
-          "kelime": "de larnaca a famagusta",
-          "pozisyon": 20,
-          "onceki": 25,
-          "gosterim": 22,
-          "tik": 0
-        },
-        {
           "kelime": "enver taksi lefke",
           "pozisyon": 8,
           "onceki": 9,
@@ -3174,10 +3162,24 @@
           "tik": 0
         },
         {
+          "kelime": "de larnaca a famagusta",
+          "pozisyon": 20,
+          "onceki": 25,
+          "gosterim": 20,
+          "tik": 0
+        },
+        {
           "kelime": "golden beach karpaz",
           "pozisyon": 12,
           "onceki": 12,
           "gosterim": 19,
+          "tik": 0
+        },
+        {
+          "kelime": "güzelyurt taksi",
+          "pozisyon": 11,
+          "onceki": 12,
+          "gosterim": 18,
           "tik": 0
         },
         {
@@ -3191,7 +3193,7 @@
           "kelime": "ercan airport",
           "pozisyon": 16,
           "onceki": 15,
-          "gosterim": 14,
+          "gosterim": 13,
           "tik": 0
         },
         {
@@ -3200,13 +3202,6 @@
           "onceki": 76,
           "gosterim": 12,
           "tik": 0
-        },
-        {
-          "kelime": "esentepe taksi",
-          "pozisyon": 58,
-          "onceki": 57,
-          "gosterim": 5,
-          "tik": 0
         }
       ],
       "rakip": [],
@@ -3214,20 +3209,14 @@
       "icerikBoslugu": [
         {
           "kelime": "güzelyurt odtü arası shuttle durağı kiralıklar",
-          "hacim": 122,
+          "hacim": 124,
           "rakipPoz": 28,
           "tip": "firsat"
         },
         {
           "kelime": "altınkum plajı kktc",
-          "hacim": 101,
+          "hacim": 102,
           "rakipPoz": 46,
-          "tip": "firsat"
-        },
-        {
-          "kelime": "de larnaca a famagusta",
-          "hacim": 22,
-          "rakipPoz": 20,
           "tip": "firsat"
         },
         {
@@ -3237,24 +3226,36 @@
           "tip": "firsat"
         },
         {
+          "kelime": "de larnaca a famagusta",
+          "hacim": 20,
+          "rakipPoz": 20,
+          "tip": "firsat"
+        },
+        {
           "kelime": "golden beach karpaz",
           "hacim": 19,
           "rakipPoz": 12,
           "tip": "firsat"
         },
         {
+          "kelime": "güzelyurt taksi",
+          "hacim": 18,
+          "rakipPoz": 11,
+          "tip": "firsat"
+        },
+        {
           "kelime": "ercan airport",
-          "hacim": 14,
+          "hacim": 13,
           "rakipPoz": 16,
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2027-01-01",
+      "siralamaTarih": "2027-01-02",
       "siralamaPencere": {
-        "baslangic": "2026-12-02",
-        "bitis": "2026-12-29"
+        "baslangic": "2026-12-03",
+        "bitis": "2026-12-30"
       },
-      "hizTarih": "2027-01-01",
+      "hizTarih": "2027-01-02",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
@@ -3436,14 +3437,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 834,
-        "sonKontrol": "2027-01-01T10:52:47.032Z",
-        "medyanMs": 252
+        "yanitMs": 559,
+        "sonKontrol": "2027-01-02T10:03:46.686Z",
+        "medyanMs": 177
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-26",
-        "kalanGun": 56
+        "kalanGun": 55
       },
       "sayfalar": {
         "taranan": 190,
@@ -4363,10 +4364,10 @@
         "orphan": []
       },
       "hiz": {
-        "mobilPuan": 93,
-        "masaustuPuan": 97,
-        "lcp": 3.1,
-        "inp": 77,
+        "mobilPuan": 89,
+        "masaustuPuan": 96,
+        "lcp": 3.5,
+        "inp": 5,
         "cls": 0,
         "erisilebilirlik": 100,
         "enIyiUygulama": 100,
@@ -4394,7 +4395,7 @@
           }
         ],
         "sorunlu": [],
-        "tarih": "2027-01-01T11:09:47.315Z"
+        "tarih": "2027-01-02T10:14:07.227Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -4410,7 +4411,7 @@
           "kelime": "kıbrıs ta çanta nereden alınır",
           "pozisyon": 5,
           "onceki": 6,
-          "gosterim": 16,
+          "gosterim": 15,
           "tik": 3
         },
         {
@@ -4424,7 +4425,7 @@
           "kelime": "coach bags cyprus",
           "pozisyon": 10,
           "onceki": 10,
-          "gosterim": 74,
+          "gosterim": 70,
           "tik": 1
         },
         {
@@ -4452,14 +4453,14 @@
           "kelime": "coach cyprus",
           "pozisyon": 10,
           "onceki": 9,
-          "gosterim": 37,
+          "gosterim": 36,
           "tik": 0
         },
         {
           "kelime": "girne çanta mağazaları",
           "pozisyon": 10,
           "onceki": 8,
-          "gosterim": 15,
+          "gosterim": 16,
           "tik": 0
         },
         {
@@ -4492,16 +4493,16 @@
         },
         {
           "kelime": "how do i protect a designer bag from salt air at the beach?",
-          "pozisyon": 8,
+          "pozisyon": 9,
           "onceki": 5,
-          "gosterim": 7,
+          "gosterim": 8,
           "tik": 0
         },
         {
-          "kelime": "coach bileklik",
-          "pozisyon": 4,
-          "onceki": 4,
-          "gosterim": 6,
+          "kelime": "hakiki deri nasıl anlaşılır",
+          "pozisyon": 24,
+          "onceki": 50,
+          "gosterim": 7,
           "tik": 0
         }
       ],
@@ -4510,13 +4511,13 @@
       "icerikBoslugu": [
         {
           "kelime": "coach bags cyprus",
-          "hacim": 74,
+          "hacim": 70,
           "rakipPoz": 10,
           "tip": "firsat"
         },
         {
           "kelime": "coach cyprus",
-          "hacim": 37,
+          "hacim": 36,
           "rakipPoz": 10,
           "tip": "firsat"
         },
@@ -4528,7 +4529,7 @@
         },
         {
           "kelime": "girne çanta mağazaları",
-          "hacim": 15,
+          "hacim": 16,
           "rakipPoz": 10,
           "tip": "firsat"
         },
@@ -4555,14 +4556,20 @@
           "hacim": 9,
           "rakipPoz": 10,
           "tip": "firsat"
+        },
+        {
+          "kelime": "how do i protect a designer bag from salt air at the beach?",
+          "hacim": 8,
+          "rakipPoz": 9,
+          "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2027-01-01",
+      "siralamaTarih": "2027-01-02",
       "siralamaPencere": {
-        "baslangic": "2026-12-02",
-        "bitis": "2026-12-29"
+        "baslangic": "2026-12-03",
+        "bitis": "2026-12-30"
       },
-      "hizTarih": "2027-01-01",
+      "hizTarih": "2027-01-02",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
@@ -4807,14 +4814,14 @@
       ],
       "uptime": {
         "durum": "up",
-        "yanitMs": 521,
-        "sonKontrol": "2027-01-01T10:55:28.915Z",
-        "medyanMs": 465
+        "yanitMs": 341,
+        "sonKontrol": "2027-01-02T10:06:20.646Z",
+        "medyanMs": 324
       },
       "ssl": {
         "gecerli": true,
         "bitis": "2027-02-27",
-        "kalanGun": 57
+        "kalanGun": 56
       },
       "sayfalar": {
         "taranan": 200,
@@ -5504,27 +5511,27 @@
         "kaynak": "lab"
       },
       "indeks": {
-        "indeksli": 99,
-        "indekssiz": 51,
-        "aksiyonGereken": 50,
+        "indeksli": 132,
+        "indekssiz": 18,
+        "aksiyonGereken": 17,
         "kontrolEdilen": 150,
         "toplamSayfa": 150,
         "dususVar": false,
         "nedenler": [
           {
             "neden": "Gönderildi ve indekslendi",
-            "adet": 99,
+            "adet": 132,
             "sorun": false,
             "cozum": "",
             "ornekler": [
-              "/tr/sirketler/akfinans-sigorta/ferdi-kaza",
-              "/tr/sirketler/akfinans-sigorta/hirsizlik",
-              "/tr/sirketler/akfinans-sigorta/isletme"
+              "/tr/sirketler/karsilastirma/anadolu-sigorta-kktc-turkiye",
+              "/tr/sirketler/karsilastirma/axa-sigorta-kktc-kibris-subesi",
+              "/tr/sirketler/karsilastirma/can-sigorta-as-can-sigorta"
             ]
           },
           {
             "neden": "Google bu URL'i bilmiyor",
-            "adet": 49,
+            "adet": 16,
             "sorun": true,
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver.",
             "ornekler": [
@@ -5629,182 +5636,17 @@
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           },
           {
-            "yol": "/tr/sirketler/karsilastirma/anadolu-sigorta-kktc-turkiye",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/axa-sigorta-kktc-kibris-subesi",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/can-sigorta-as-can-sigorta",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/creditwest-sigorta-creditwest-bank",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/eurocity-sigorta-eig-sigorta",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/gig-sigorta-kktc",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/guven-sigorta-kibris-turkiye",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/kibris-iktisat-sigorta-iktisatbank",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/kibris-sigorta-iktisat-kapital",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/limasol-sigorta-limasol-bankasi",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/london-insurance-birlesik-krallik",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/mapfree-insurance-mapfre",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/seker-sigorta-kibris-turkiye",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/turk-sigorta-turkiye-sigorta",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/karsilastirma/zurich-sigorta-kktc",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/akfinans-sigorta",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/alfa-sigorta",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/allsafe-insurance",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/anadolu-sigorta",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/as-can-sigorta",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/aveon-sigorta",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
             "yol": "/tr/sirketler/aveon-sigorta/kredi-karti",
             "neden": "Bulundu — şu anda indekslenmedi",
             "cozum": "Tarama bütçesi zayıf: iç linkleme artır, sitemap'i temizle, sunucuyu hızlandır."
           },
           {
-            "yol": "/tr/sirketler/axa-sigorta",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/bicare-insurance",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/can-sigorta",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/commercial-insurance",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/commercial-insurance/nakliyat",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/commercial-insurance/seyahat-saglik",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/commercial-insurance/sorumluluk",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/commercial-insurance/yangin",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/correct-choice-insurance",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/creditwest-sigorta",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
             "yol": "/tr/sirketler/dagli-sigorta",
-            "neden": "Google bu URL'i bilmiyor",
-            "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
-          },
-          {
-            "yol": "/tr/sirketler/dagli-sigorta/acil-saglik",
             "neden": "Google bu URL'i bilmiyor",
             "cozum": "Sitemap'e ekle ve bir yerden iç link ver."
           }
         ],
-        "tarih": "2027-01-01T11:13:51.459Z"
+        "tarih": "2027-01-02T10:15:28.460Z"
       },
       "aiBotlar": null,
       "geo": null,
@@ -5813,21 +5655,14 @@
           "kelime": "anadolu sigorta kktc",
           "pozisyon": 8,
           "onceki": 17,
-          "gosterim": 22,
+          "gosterim": 21,
           "tik": 2
-        },
-        {
-          "kelime": "zirve sigorta",
-          "pozisyon": 8,
-          "onceki": 8,
-          "gosterim": 31,
-          "tik": 1
         },
         {
           "kelime": "kktc sağlık sigortası",
           "pozisyon": 9,
           "onceki": 10,
-          "gosterim": 22,
+          "gosterim": 24,
           "tik": 1
         },
         {
@@ -5848,28 +5683,35 @@
           "kelime": "creditwest pert",
           "pozisyon": 8,
           "onceki": 9,
-          "gosterim": 135,
+          "gosterim": 129,
           "tik": 0
         },
         {
           "kelime": "can sigorta kktc",
           "pozisyon": 7,
           "onceki": 7,
-          "gosterim": 43,
+          "gosterim": 44,
           "tik": 0
         },
         {
           "kelime": "bicare insurance",
           "pozisyon": 7,
-          "onceki": 14,
-          "gosterim": 33,
+          "onceki": 15,
+          "gosterim": 37,
           "tik": 0
         },
         {
           "kelime": "ascan sigorta",
           "pozisyon": 6,
+          "onceki": 6,
+          "gosterim": 26,
+          "tik": 0
+        },
+        {
+          "kelime": "dağlı sigorta",
+          "pozisyon": 7,
           "onceki": 7,
-          "gosterim": 28,
+          "gosterim": 26,
           "tik": 0
         },
         {
@@ -5883,20 +5725,13 @@
           "kelime": "anadolu sigorta kktc telefon",
           "pozisyon": 10,
           "onceki": 10,
-          "gosterim": 19,
+          "gosterim": 18,
           "tik": 0
         },
         {
           "kelime": "commercial insurance",
           "pozisyon": 49,
           "onceki": 36,
-          "gosterim": 17,
-          "tik": 0
-        },
-        {
-          "kelime": "dağlı sigorta",
-          "pozisyon": 7,
-          "onceki": 7,
           "gosterim": 17,
           "tik": 0
         },
@@ -5913,32 +5748,27 @@
           "onceki": 7,
           "gosterim": 16,
           "tik": 0
+        },
+        {
+          "kelime": "can sigortası nedir",
+          "pozisyon": 41,
+          "onceki": 41,
+          "gosterim": 16,
+          "tik": 0
         }
       ],
       "rakip": [],
       "kanibalizasyon": [],
       "icerikBoslugu": [
         {
-          "kelime": "creditwest pert",
-          "hacim": 135,
-          "rakipPoz": 8,
-          "tip": "firsat"
-        },
-        {
-          "kelime": "zirve sigorta",
-          "hacim": 31,
-          "rakipPoz": 8,
-          "tip": "firsat"
-        },
-        {
           "kelime": "kktc sağlık sigortası",
-          "hacim": 22,
+          "hacim": 24,
           "rakipPoz": 9,
           "tip": "firsat"
         },
         {
           "kelime": "anadolu sigorta kktc telefon",
-          "hacim": 19,
+          "hacim": 18,
           "rakipPoz": 10,
           "tip": "firsat"
         },
@@ -5973,12 +5803,12 @@
           "tip": "firsat"
         }
       ],
-      "siralamaTarih": "2027-01-01",
+      "siralamaTarih": "2027-01-02",
       "siralamaPencere": {
-        "baslangic": "2026-12-02",
-        "bitis": "2026-12-29"
+        "baslangic": "2026-12-03",
+        "bitis": "2026-12-30"
       },
-      "hizTarih": "2027-01-01",
+      "hizTarih": "2027-01-02",
       "_hizGercek": true,
       "_siralamaGercek": true,
       "_gapGercek": true,
